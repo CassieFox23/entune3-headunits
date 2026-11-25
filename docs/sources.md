@@ -16,6 +16,9 @@ Everything here was opened on 24 Nov 2026. For the bulletins, that means the app
 | T-SB-0053-21 | 9 Jul 2021 | Panasonic | Camry, Sienna | [MC-10201368](https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf) |
 | T-SB-0161-19 Rev1 | 20 Nov 2019 | Panasonic | 4Runner, Camry, Sequoia and others | [MC-10171442](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf) |
 | T-SB-0146-19 | 16 Oct 2019 | Denso-Ten | includes Tundra Audio Plus | [MC-10168522](https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf) |
+| T-SB-0274-17 Rev1 | 18 Aug 2017, revised 4 Jan 2018 | Pioneer | 2018 Camry: `17TDT0NA-EA00_1021.kwi` | [MC-10129201](https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf) |
+| T-SB-0052-18 | 22 Jun 2018 | Pioneer | 2018 Camry: `17TDT0NA-EA00_1022.kwi` | [MC-10142907](https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf) |
+| T-SB-0055-19 Rev1 | 6 May 2019 | Pioneer | 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20 | [MC-10161542](https://static.nhtsa.gov/odi/tsbs/2019/MC-10161542-9999.pdf) |
 | T-SB-0008-19 | 7 Jan 2019 | — | Entune 3.0 App Suite Connect setup | [MC-10153269](https://static.nhtsa.gov/odi/tsbs/2019/MC-10153269-9999.pdf) |
 
 These were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist. Model coverage above is from each bulletin's applicability box or, where that wasn't read, its file table.

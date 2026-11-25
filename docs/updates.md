@@ -1,6 +1,6 @@
 # Updates
 
-There are two ways to get Toyota's head unit software: the owner portal, which is free, and the dealer system, which takes a login. Neither gives you a full system image. You get one update file for one head unit.
+There are two ways to get Toyota's head unit software: the owner portal, which is free, and the dealer system, which takes a login. Either way you get one update file for one head unit. The one file read here carries the bootloader, kernel and system image, but that half of it looks encrypted ([inside one update file](#inside-one-update-file)).
 
 ## The owner portal
 
@@ -47,7 +47,9 @@ No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audi
 
 ### Inside one update file
 
-On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. Its Model ID ends in `EA00`, not the car's `EA12`, and why isn't known. It was read here without being run or installed, with `xxd`, `binwalk` (signature scan only) and a short entropy script. The file isn't in this repo.
+On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. It was read here without being run or installed, with `xxd`, `binwalk` 3.1.0 (signature scan only) and a short entropy script. It wasn't checked against a checksum, and it isn't in this repo.
+
+**It may not be the Corolla's file.** Its Model ID is `17TDT0NA-EA00`, not the car's `EA12`. In Toyota's bulletins, `EA00` is the **2018 Camry's** Entune 3.0 Audio unit: [T-SB-0274-17](sources.md#bulletins) (`_1021`), [T-SB-0052-18](sources.md#bulletins) (`_1022`), and the Phase 3 zip `17TDT0NA-EA00_1990.zip` in T-SB-0055-19 and T-SB-0044-20. T-SB-0044-20 also lists 1030 among the versions those Camry and Sienna units ran before Phase 3. Why the portal offered it for this car isn't known, and the VIN that was typed in hasn't been double-checked. Version numbers also aren't one sequence across units: this 1030 is older than the Camry's Phase 3 version 1990.
 
 **A plain header.** The first 516 bytes are readable. Strings carry their length in front (4 bytes, big-endian). The header holds:
 
@@ -74,12 +76,12 @@ A U-Boot bootloader, a kernel, a ramdisk and a system image is the usual layout 
 
 From `0x204` to `0x105bbdd4` (about 262 MiB) the bytes look random all the way through:
 
-- Entropy is 7.99999 bits per byte in every 16 MiB block, and above 7.99 in every 64 KiB block. There's no padding or header between the parts.
+- Entropy is 7.99997 bits per byte or more in every 16 MiB block, and above 7.99 in every 64 KiB block. There's no padding or header between the parts.
 - Chi-square (a test of how evenly the 256 byte values turn up) is between 216 and 290 per 16 MiB block. Random bytes from `/dev/urandom` gave 237–297 in the same script.
-- binwalk finds no known format in it.
+- binwalk finds 109 matches across the whole file and none in this section.
 
-That points to encryption, but these tests can't prove it. In a control run on the same machine, gzip, zstd and bzip2 output scored chi-square from about 22,000 to 368,000, far from random. xz output scored 256–293, which looks just like random. What argues against plain xz or LZMA is the missing headers: there's no xz magic, and a raw LZMA1 or LZMA2 decoder rejects the data at both `0x204` and `0x304`. The six system parts' numbers add up to 627,015,443, more than twice this section's size, so if those numbers are sizes, the parts are compressed as well.
+That points to encryption, but these tests can't prove it. In a control run on the same machine, gzip, zstd and bzip2 output scored chi-square from about 22,000 to 368,000, far from random. xz output scored 256–293, which looks just like random. What argues against plain xz or LZMA is the missing headers: there's no xz magic, and a raw LZMA1 or LZMA2 decoder (Python's, default settings) rejects the data at both `0x204` and `0x304`. The six system parts' numbers add up to 627,015,443, more than twice this section's size, so if those numbers are sizes, the parts are compressed as well.
 
-**Section two: voice data, readable.** From `0x105bbdd4` to the end (about 516 MiB) is `EXTVDATA`. It starts with the magic `CWYLZXLC`, the name `EXTVDATA`, the version and a table of little-endian offsets. The contents are in the clear: voice-recognition and text-to-speech files with Nuance copyright lines, voice files named after the voices Ava, Chantal and Paulina, `VBT_Grammar.fsth`, small ZIP archives, and settings files with paths like `/data/vr/data`.
+**Section two: voice data, readable.** From `0x105bbdd4` to the end (about 516 MiB) is `EXTVDATA`. It starts with the magic `CWYLZXLC`, the name `EXTVDATA`, the version and a table of little-endian offsets. The contents are in the clear: voice-recognition and text-to-speech files with Nuance copyright lines, voice files named after the voices Ava, Chantal and Paulina, `VBT_Grammar.fsth`, small ZIP archives, settings files with paths like `/data/vr/data`, and one self-signed root certificate ("CCTSL Root Authority", Kirkland, Washington, valid 2016–2066) whose owner isn't known. The header's size for `EXTVDATA` leaves 90,169 bytes of the file unaccounted for.
 
 So the voice data can be read straight from the update file. The kernel and system can't be read with these tools, and if they're encrypted, no public key or tool for them turned up.

@@ -12,7 +12,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 
 - **Every unit shows a Model ID.** Menu → Setup → General → Software Update. The first eight characters give the tier: `17TDT0NA` is Audio, `17TDT1NA` Audio Plus, `17TDT2NA` Premium Audio. See [identify](docs/identify.md).
 - **All three 2020 Corolla tiers are in Toyota's Pioneer bulletin**, so they're most likely all Pioneer-built. Wikipedia's "Audio Plus and Premium are Panasonic" matches the Camry's bulletins, not the Corolla's.
-- **Owners can get updates free, one at a time.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives the update file for that car, if there is one. There's no full system image to download. See [updates](docs/updates.md).
+- **Owners can get updates free, one at a time.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives the update file for that car, if there is one. That file carries the bootloader, kernel and system, but that half looks encrypted; the voice data in it is plain. One file it gave for a 2020 Corolla's VIN carried a 2018 Camry's Model ID, so check yours before installing. See [updates](docs/updates.md).
 - **It's meant to be Linux.** Toyota and the Linux Foundation said in 2017 that this generation runs Automotive Grade Linux. Wikipedia says Entune before it ran QNX. But one Pioneer-built Camry unit studied on GitHub runs Android 7.1.2. See [software](docs/software.md).
 - **Nobody has cracked it open in public**, as far as a search could find. The closest projects are in [related](docs/related.md).
 
@@ -21,7 +21,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | Path | What it is |
 |---|---|
 | [`docs/identify.md`](docs/identify.md) | Reading the Model ID, and the Model ID tables for the Corolla, Corolla Hatchback and 2019 RAV4 |
-| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car and the warnings |
+| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, and what's inside one update file |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, and open source notices |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, with links |
@@ -40,7 +40,7 @@ I'm not affiliated with Toyota at all. Nobody there asked for this, helped with 
 
 Toyota and Entune are Toyota's trademarks. The names are only here because that's what this is about.
 
-There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site.
+There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From one update file, only part names, version strings, a release note and a few file names are quoted. No update file is in here.
 
 ## Help
 
