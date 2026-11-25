@@ -182,3 +182,42 @@ That file went onto the 2020 Corolla's unit ([identify](identify.md#seen-on-a-re
 - **After.** When the unit's clock read 11:20, Software Update showed Current `1010` and New `–`, and Update History listed Audio, `1010`, 11/24/2026.
 
 The copy on the stick was checked against the download before it went to the car: the same SHA-256, and `cmp` found no difference.
+
+## The navigation (MEU) update
+
+A car with navigation has a second unit beside the Audio DCU: the Multimedia Extension Unit (MEU), which holds the map data ([inside a related unit](software.md#inside-a-related-unit)). It has its own `.kwi`, built very differently from the Audio update — the short version is that its "encryption" is a repeating-key XOR that comes apart in one pass, where the Audio system image does not.
+
+The file read here is `17TMT2NA-DA02_0055.kwi` (368,982,482 bytes), from the owner portal's "With Navigation" page for a 2020 Corolla Premium Audio unit. That page offers two Model IDs, the Audio DCU `17TDT2NA-EA02` and this maps unit `17TMT2NA-DA02` ([identify](identify.md#2020-corolla)), and says this file sets the Navigation version to 1050/1055. It was read without being run or installed, on 25 Nov 2026. It isn't in this repo. SHA-256 `e611076bb414853a70b7a46fb792e63285e13c266d2b2c72f8aa3bc89d2bd742`.
+
+### The MEU header
+
+Same layout as the Audio file ([above](#the-header-byte-by-byte)), shorter at 466 bytes. The readable fields hold the Model ID `17TMT2NA-DA02` twice, `Navigation`, `program`, the version `1055`, two release notes (`Navigation : Improved stability` and `Various bug fixes`), and a single component record — `Navigation`, version `01055`. Then a 256-byte block (`0xd2`–`0x1d1`, signature-sized like the Audio file's), and the payload from `0x1d2` (466).
+
+### Its payload is a repeating-key XOR
+
+The payload opens, in the clear, with an `RPRO` container header: the magic `RPRO`, a version (`0x200`), and a short index. Below that, the map body is **not** strongly encrypted:
+
+- About **41% of its 16-byte blocks are exact repeats** (the Audio payload had none). Two blocks alone each occur more than a million times.
+- A period scan (the entropy of `byte[i] ^ byte[i+P]`) dips at **every multiple of 32 bytes** and nowhere else — the signature of a 32-byte repeating key.
+- About **1,300 block pairs differ in exactly one byte**, where a real block cipher (which avalanches) gives essentially none. So the transform preserves structure; it is not AES or any strong cipher.
+
+Because the map data is full of zero-padding, the keystream shows through wherever the plaintext is zero (that is what those two million-hit blocks are). That makes the key recoverable with no prior knowledge, by taking the most common byte at each position modulo 32. The recovered 32-byte key is:
+
+```
+(left out)
+```
+
+XOR-decrypting with it is self-checking: a region a quarter of the way into the file turns into **97% zero bytes** (entropy 0.35). So the navigation update's "encryption" is a worthless repeating XOR. This is the exact weakness the Audio file was tested for and did not have ([what the encryption protects](#what-the-encryption-protects)): the Audio system image has no repeated blocks, no period, and no recoverable key.
+
+### Under the XOR: a proprietary KIWI container
+
+Stripping the XOR exposes the map data but does not open it. It is the Denso/Aisin **KIWI** format (what the `.kwi` extension meant originally), which has no public reader. Everything thrown at the de-XOR'd data came back empty:
+
+- **unblob** 26.6.4, a thorough firmware carver, recognised nothing — it treated the whole 352 MB as one unknown chunk and extracted nothing.
+- Six standard decompressors (zlib, raw inflate, gzip, bzip2, xz/lzma and lzma-alone) fail at every module boundary.
+- zlib and gzip magic bytes turn up only at random-chance frequency, so there is no embedded standard compression.
+- The bulk reads as high-entropy with no plaintext strings.
+
+What is readable is the structure, not the content: the plaintext `RPRO` directory, and index tables of repeated 4-byte record IDs followed by little-endian offsets (a map-tile catalogue), with zero-padding between the modules. Reading actual map data from it would be a dedicated reverse-engineering job — anchoring on those index tables and the archived KIWI 1.22 format description, and writing a custom parser. No public tool does it; an [XDA thread](https://xdaforums.com/t/toyota-map-update-hacking-help.4534131/) of people trying to crack these map updates concluded they could not.
+
+So the navigation update has two layers: a repeating-XOR obfuscation, which is broken, over a proprietary compressed or packed KIWI container, which is characterised here but not parsed.

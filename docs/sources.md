@@ -128,6 +128,8 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
   Used for: the flat-file sweep of Toyota's head unit bulletins. The field layout is at https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS.txt
+- onekey-sec. (2026). *unblob* (Version 26.6.4) [Computer software]. GitHub. https://github.com/onekey-sec/unblob  
+  Used for: the attempt to carve the de-XOR'd navigation data; it recognised no standard format. Run 25 Nov 2026.
 - optskug. (2026). *openpilot/etc. on Toyota/Lexus/Subaru with TSK/ECU Security Key/SecOC* [Source code]. GitHub. https://github.com/optskug/docs  
   Used for: the SecOC / ECU Security Key notes, including that the control-ECU protection is authentication rather than encryption. Read 25 Nov 2026.
 - Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 24, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
@@ -178,3 +180,4 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - Photos of the same unit during and after the update to 1010, 24 Nov 2026: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
 - Three photos and a two-minute video of that unit's Software Information screen, 24 Nov 2026. They aren't in this repo.
 - Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, 24 Nov 2026. They aren't in this repo.
+- The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it on 25 Nov 2026. The file isn't in this repo.
