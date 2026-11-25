@@ -6,7 +6,11 @@ Everything here was opened on 24 Nov 2026, unless its entry says otherwise. The 
 
 Model coverage in the Covers lines is from each bulletin's applicability box or, where that wasn't read, its file table. The date in each reference is the one printed at the top of the bulletin. Where a bulletin has a revision notice, its date is in the Covers line.
 
-- Toyota Motor Sales, USA. (2017, August 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0274-17 Rev1). https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf  
+- Toyota Motor Sales, USA. (2016, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0035-16). https://static.nhtsa.gov/odi/tsbs/2016/MC-10140580-9999.pdf  
+  Covers: Panasonic, earlier head units. 2014–2015 4Runner, Highlander, Highlander HV, Sequoia, Tacoma, Tundra; 2015 Avalon, Avalon HV, Prius V, Sienna, Venza. Its files are named `13T…-DA…`. Opened 25 Nov 2026.
+- Toyota Motor Sales, USA. (2017a, July 7). *Entune Audio head unit software update (Fujitsu Ten)* (Technical Service Bulletin T-SB-0234-17 Rev2). https://static.nhtsa.gov/odi/tsbs/2018/MC-10143941-9999.pdf  
+  Covers: Fujitsu Ten, earlier head units. 2016–2017 Camry, Camry HV; 2016–2018 Corolla, Prius C, RAV4, RAV4 HV. Its files are named `15T…-CA…`. Revised 20 Jul 2018. Opened 25 Nov 2026.
+- Toyota Motor Sales, USA. (2017b, August 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0274-17 Rev1). https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf  
   Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1021.kwi`. Revised 4 Jan 2018.
 - Toyota Motor Sales, USA. (2018a, June 22). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0052-18). https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf  
   Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1022.kwi`.
@@ -83,6 +87,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer
 - Exemptions to Prohibition Against Circumvention, 37 C.F.R. § 201.40 (2024). https://www.ecfr.gov/current/title-37/section-201.40  
   Used for: the vehicle repair, vehicle data and security research exemptions as they stood on 25 Nov 2026, and the section's history note.
+- fail0verflow. (2014, May 12). *Enhancing the AVIC-5000NEX*. https://fail0verflow.com/blog/2014/enhancing-the-avic-5000nex/  
+  Used for: an older aftermarket Pioneer unit's chip, system and locked card. Read 25 Nov 2026.
 - Free Software Foundation. (1991). *GNU General Public License, version 2*. https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt  
   Used for: sections 0 to 3 and 6. Read 25 Nov 2026.
 - Free Software Foundation. (1999). *GNU Lesser General Public License, version 2.1*. https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt  
@@ -91,7 +97,7 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Used for: the platform notes, https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/docs/PIONEER_HEADUNITS.md
 - JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/
 - LennartF22. (2025). *Pioneer AVH/AVIC firmware tools* [Source code]. GitHub. https://github.com/LennartF22/pioneer-firmware  
-  Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. Read 25 Nov 2026.
+  Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. Read 25 Nov 2026. One package its README links, https://pioneer03.s3.amazonaws.com/firmware/AVH-Z9200BT_DAB_FW_Ver_107.zip, was read in place the same day (SHA-256 `a1ebe0e2ec8aa7ee8708152ef1541bccb3438293c1398cb88b7f7f2ca212d7d2`). It isn't in this repo.
 - Library of Congress, Copyright Office. (2024, October 28). Exemption to prohibition on circumvention of copyright protection systems for access control technologies. *Federal Register, 89*, 85437–85450. https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control  
   Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes. Read 25 Nov 2026.
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
@@ -116,6 +122,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Used for: the talk's listing. The page timed out when opened, so whether slides or a video exist is unknown.
 - U.S. Copyright Office. (n.d.). *Chapter 12: Copyright protection and management systems* (Circular 92). Retrieved November 25, 2026, from https://www.copyright.gov/title17/92chap12.html  
   Used for: 17 U.S.C. 1201, sections (a), (f) and (j).
+- Zero Day Initiative. (2025, January 20). *Looking at the attack surfaces of the Pioneer DMH-WT7600NEX IVI*. https://www.thezdi.com/blog/2025/1/16/looking-at-the-attack-surfaces-of-the-pioneer-dmh-wt7600nex-ivi  
+  Used for: an aftermarket Pioneer unit's storage layout and update format. Read 25 Nov 2026.
 
 ## FCC filings
 

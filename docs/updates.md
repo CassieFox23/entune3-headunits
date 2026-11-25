@@ -23,7 +23,7 @@ The first box's four screens line up with the four 2020 Corolla Audio Model IDs 
 
 ## The dealer route
 
-The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
+The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. On Toyota's service site the same path answers with a redirect to the login page (checked 25 Nov 2026). Two bulletins for earlier head units, from 2016 and 2017, list `.kwi` files the same way: Panasonic's as `13T…-DA…` ([T-SB-0035-16](sources.md#bulletins)) and Fujitsu Ten's as `15T…-CA…` ([T-SB-0234-17 Rev2](sources.md#bulletins)). So the `.kwi` name is older than Entune 3.0. None of those files was fetched. For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
 
 ## The steps in the car
 
@@ -170,6 +170,8 @@ The lock is on the *update file*, not on the running system.
 Keen Security Lab's teardown of a same-era R-Car unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). So the encryption here guards the copy Toyota hands out, not the software once it's installed. The realistic way to read a unit's actual software is a hardware dump of its own eMMC or NOR flash — Keen desoldered the SPI-NOR and read it with `flashrom` — not decrypting a `.kwi`.
 
 One Toyota firmware's obfuscation has been broken in public, but it was a different, weaker thing: a reversible scramble on an ECU calibration file, breakable because equal input blocks gave equal output blocks ([related](related.md#other-toyota-firmware-reverse-engineered)). This file's payload shows none of that — no repeated 16-byte blocks in 287 MB — so that method doesn't apply, and no public tool decrypts a head-unit `.kwi`.
+
+The nearest public account of a Pioneer update format is for an aftermarket unit, and it has the same outline as a `.kwi`: a plain header, 256-byte RSA blocks, then AES-encrypted data ([related](related.md#pioneer-aftermarket-head-units)). That fits the 256 unexplained bytes here being an RSA block. It doesn't show that they are.
 
 ### Installing it on a real unit
 
