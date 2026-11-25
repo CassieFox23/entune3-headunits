@@ -117,7 +117,7 @@ Past the header it looks as random as the Camry file's system section. Entropy i
 
 Both update files' unreadable parts are exact multiples of 16 bytes: 287,178,000 here (17,948,625 blocks of 16) and 274,447,056 in the Camry file. A cipher that works 16 bytes at a time, such as AES, leaves lengths like that. Two samples aren't proof, and 287,178,000 is also a round thousand, but the Camry number isn't.
 
-Cut into those 16-byte blocks, this file's payload has no block that turns up twice. A cipher that scrambles each block the same way every time (ECB mode) repeats wherever the plain data repeats, and a system image usually has long runs of the same bytes. So either the cipher chains its blocks, or the data was compressed first, or both. Chi-square over the whole payload in one go is 255.3, right where random bytes sit.
+Cut into those 16-byte blocks, this file's payload has no block that turns up twice. A cipher that scrambles each block the same way every time (ECB mode) repeats wherever the plain data repeats, and a system image usually has long runs of the same bytes. So this rules out one thing: plain ECB over raw data. A cipher that chains its blocks, a stream or counter-mode cipher, or compression before any of them would all give no repeats, and so would compressed data with no cipher at all (xz output looks random too, above). Chi-square over the whole payload in one go is 255.3, right where random bytes sit.
 
 Those two checks were run on 24 Nov 2026 with a short Python script, reading a copy of the download in a scratch folder. The file's SHA-256 is `ffbe96fc2d0dc8e1bd07ba5065900577c7f43cfa330f472894f03d62929c76ff`.
 
