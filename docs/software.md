@@ -12,7 +12,7 @@ From the Linux Foundation's [announcement](https://www.linuxfoundation.org/press
 
 [Wikipedia's Entune page](https://en.wikipedia.org/wiki/Toyota_Entune) says Entune 3.0 is based on AGL, and that earlier Entune versions ran BlackBerry's QNX.
 
-AGL's own code is public and free to download. It's the shared base, though, not Toyota's build of it.
+AGL's own code is public and free to download. The main code is on AGL's [Gerrit server](https://gerrit.automotivelinux.org/gerrit/). Its [GitHub organisation](https://github.com/automotive-grade-linux) holds side projects and a few development mirrors, and its description there points back to Gerrit. It's the shared base, though, not Toyota's build of it.
 
 ## An Android exception
 
