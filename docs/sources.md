@@ -153,6 +153,35 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Zero Day Initiative. (2025, January 20). *Looking at the attack surfaces of the Pioneer DMH-WT7600NEX IVI*. https://www.thezdi.com/blog/2025/1/16/looking-at-the-attack-surfaces-of-the-pioneer-dmh-wt7600nex-ivi  
   Used for: an aftermarket Pioneer unit's storage layout and update format. Read 25 Nov 2026.
 
+## Chip manuals
+
+Used on the [chips](chips.md) page, and all opened on 25 Nov 2026. The documents themselves aren't kept in this repo. The letters after a year follow APA's title order. Documents that couldn't be opened have no entry of their own; the page that lists each one is cited instead.
+
+- Linux kernel contributors. (2026). *Linux* (Commit 4dce97c) [Source code]. GitHub. https://github.com/torvalds/linux/tree/4dce97c6c265544342e716e62fd24bbb232590c5  
+  Used for: which chips share a pin-control file (`drivers/pinctrl/renesas/Makefile`), the chip names in `drivers/pinctrl/renesas/Kconfig` and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`. Read from the master branch through GitHub's API; `4dce97c` was its newest commit when checked.
+- NXP Semiconductors. (n.d.-a). *i.MX 6DualLite* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6DL  
+  Used for: the reference manual IMX6SDLRM, Rev 5, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
+- NXP Semiconductors. (n.d.-b). *i.MX 6Quad* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6Q  
+  Used for: the reference manual IMX6DQRM, Rev 6, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
+- NXP Semiconductors. (2018a, November). *i.MX 6Dual/6Quad automotive and infotainment applications processors* (Document No. IMX6DQAEC, Rev. 6) [Data sheet]. https://www.nxp.com/docs/en/data-sheet/IMX6DQAEC.pdf  
+  Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 170 pages.
+- NXP Semiconductors. (2018b, November). *i.MX 6Solo/6DualLite automotive and infotainment applications processors* (Document No. IMX6SDLAEC, Rev. 9) [Data sheet]. https://www.nxp.com/docs/en/data-sheet/IMX6SDLAEC.pdf  
+  Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 169 pages.
+- Renesas Electronics Corporation. (n.d.-a). *R-Car E2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-e2  
+  Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
+- Renesas Electronics Corporation. (n.d.-b). *R-Car M2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-m2  
+  Used for: "Product No.: R8A7791". Its HTML links no documents.
+- Renesas Electronics Corporation. (2015, October 1). *R-Car E2 user's manual: Hardware* (Document No. R01UH0609EJ0110, Rev. 1.10). https://www.renesas.com/en/document/mah/r-car-e2-users-manual-hardware  
+  Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
+- Renesas Electronics Corporation. (2016a, September 30). *RZ/G series user's manual: Hardware* (Document No. R01UH0543EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg-series-users-manual-hardware  
+  Used for: the contents and section 18, booting. It comes as a zip holding one 4,019-page PDF.
+- Renesas Electronics Corporation. (2016b, September 30). *RZ/G1E user's manual: Hardware* (Document No. R01UH0544EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1e-users-manual-hardware  
+  Used for: the block diagram, the CPU entry, the ball map's existence and the mode-pin table. 141 pages.
+- Renesas Electronics Corporation. (2016c, September 30). *RZ/G1M user's manual: Hardware* (Document No. R01UH0626EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1m-users-manual-hardware  
+  Used for: the block diagram and the package. 184 pages.
+- Renesas Electronics Corporation. (2016d, September 30). *RZ/G1N user's manual: Hardware* (Document No. R01UH0628EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1n-users-manual-hardware  
+  Used for: its number and date. Only the cover was read. 172 pages.
+
 ## FCC filings
 
 Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit.

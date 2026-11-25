@@ -27,6 +27,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside one update file, and one real install |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |
+| [`docs/chips.md`](docs/chips.md) | The Renesas and NXP chips, which of their manuals are open, and what the open ones say, with two diagrams |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/rights.md`](docs/rights.md) | What the open source licences, Toyota's own licence and the US law on digital locks each say you can and can't do |
 | [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |

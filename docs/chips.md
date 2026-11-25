@@ -1,0 +1,130 @@
+# The chips and their manuals
+
+Which chips run these head units, what their makers publish about them, and what those documents say. Everything here was read on 25 Nov 2026. Citations are APA 7 author–date with page or section numbers, and the full references are in [sources](sources.md#chip-manuals).
+
+The manuals themselves aren't in this repo. Renesas's notice says its documents may not be "reproduced or duplicated in any form, in whole or in part, without prior written consent" (Renesas Electronics Corporation [Renesas], 2015, Notice, item 11). The links are in the references.
+
+## Which chip
+
+- Nothing read here ties a chip to `AJDK101` or `AJDK102`. The board photos in both FCC filings are too small to read a chip marking ([identify](identify.md#fcc-ids)).
+- Pioneer's source release has four boards on three Renesas chips ([software](software.md#pioneers-source-release)). Renesas sells them as R-Car Gen2 parts, and each has a sibling in Renesas's RZ/G1 line:
+
+| Board | Chip | Renesas name | Sibling |
+|---|---|---|---|
+| Dione | R8A7794 | R-Car E2 | RZ/G1E (R8A7745) |
+| Mimas, Rhea | R8A7793 | R-Car M2-N | RZ/G1N (R8A7744) |
+| Titan | R8A7791 | R-Car M2-W | RZ/G1M (R8A7743) |
+
+The names come from Renesas's product pages and the Linux kernel's own lists (Renesas, n.d.-a, n.d.-b; Linux kernel contributors, 2026). Why the RZ/G1 parts count as siblings is [below](#the-rzg1-siblings). The RZ/G1N goes with the M2-N by name only.
+
+- The Corolla's Audio unit is probably Dione, so probably an E2 ([software](software.md#which-board-is-the-corollas-audio-unit)).
+- NXP's i.MX 6 chips turn up only in relatives: the Android Camry unit DiPlay-Pioneer describes ([software](software.md#an-android-exception)), aftermarket Pioneer units ([related](related.md#pioneer-aftermarket-head-units)) and a CarPlay dongle ([related](related.md#wireless-carplay-and-android-auto-dongles)). Nothing read ties one to a Toyota FCC ID.
+
+## Five kinds of document
+
+| Kind | Who it's for | What's in it |
+|---|---|---|
+| Datasheet (NXP) | Circuit board designers | What's inside, power and timing numbers, the pins, how it boots |
+| Individual manual (Renesas) | Board designers | One chip's overview and its pins |
+| Common manual (Renesas) | Programmers | How every built-in block works, register by register, for a whole family |
+| Electrical characteristics (Renesas) | Board designers | Voltages and timings. For R-Car it's a separate document |
+| Reference manual (NXP) | Programmers | NXP's version of the common manual |
+
+The E2 manual lays out the Renesas set itself: its own pages, the R-Car Gen2 common manual, and electrical characteristics "provided as separate technical information" (Renesas, 2015, How to Use This Manual).
+
+## What's open and what isn't
+
+![A tree from the chips to their manuals: Renesas R-Car Gen2, the RZ/G1 siblings and NXP i.MX 6, with each document marked open, behind a login, under NDA or not found](diagrams/chip-manuals.png)
+
+Each document's status is what was found on 25 Nov 2026. The login wall on the Gen2 common manual is at a guessed address, as the notes under the table say. The electrical characteristics are "separate technical information" in the E2 manual, and nobody searched for them. The RZ/G1N's link to the M2-N is by name only.
+
+[Explorable version](diagrams/chip-manuals.html)
+
+| Document | Number and revision | Pages | Open? |
+|---|---|---|---|
+| R-Car E2 hardware manual | R01UH0609EJ0110, Rev 1.10, Oct 2015 | 138 | Yes |
+| R-Car Gen2 common manual | R01UH0501EJ0102, Rev 1.02 when the E2 manual was printed | – | Login wall |
+| R-Car Gen2 electrical characteristics | none given | – | Not found |
+| R-Car M2-N and M2-W manuals | – | – | None found |
+| RZ/G series common manual | R01UH0543EJ0100, Rev 1.00, Sep 2016 | 4,019 | Yes, as a zip |
+| RZ/G1E hardware manual | R01UH0544EJ0100, Rev 1.00, Sep 2016 | 141 | Yes |
+| RZ/G1M hardware manual | R01UH0626EJ0100, Rev 1.00, Sep 2016 | 184 | Yes |
+| RZ/G1N hardware manual | R01UH0628EJ0100, Rev 1.00, Sep 2016 | 172 | Yes |
+| i.MX 6Solo/6DualLite automotive datasheet | IMX6SDLAEC, Rev 9, Nov 2018 | 169 | Yes |
+| i.MX 6Dual/6Quad automotive datasheet | IMX6DQAEC, Rev 6, Nov 2018 | 170 | Yes |
+| i.MX 6 reference manuals | IMX6SDLRM Rev 5 and IMX6DQRM Rev 6, May 2020 | – | NXP account |
+
+- **The Gen2 common manual.** The E2 manual lists it by number and says more detail "may" need a non-disclosure agreement (Renesas, 2015, How to Use This Manual). A renesas.com address built from the manual's name, `https://www.renesas.com/en/document/mah/r-car-series-2nd-generation-users-manual-hardware`, sends you to a myRenesas login, while the same kind of address for the M2-N and M2-W manuals answers 404. That address was guessed, so which document sits behind it isn't confirmed, and whether a free account opens it isn't known.
+- **M2-N and M2-W.** Renesas's M2 page lists no document in its HTML (Renesas, n.d.-b), two guessed addresses answered 404, and two web searches found none.
+- **NXP.** The reference manuals are marked "Account Required" on NXP's product pages, which were read through a fetch tool, not directly (NXP Semiconductors [NXP], n.d.-a, n.d.-b). `curl` got NXP's "page not available" for the datasheet PDFs while the fetch tool got the files. Why isn't known.
+
+## The R-Car E2, from its own manual
+
+The public E2 manual is an overview, then pin functions. What it says, by job:
+
+- **Processors.** Two Arm Cortex-A7 cores at up to 1.0 GHz, with 512 KB of level 2 cache, NEON and Arm's security extension. The second core is marked "option". There's also an optional SuperH SH-4A core at up to 780 MHz (Renesas, 2015, p. 1-3). Pioneer's source release lists two Cortex-A7 cores for Dione ([software](software.md#pioneers-source-release)), which fits a part with the second core.
+- **Memory.** One 32-bit DDR3 or DDR3L channel at up to DDR3-1333, holding up to 2 GB. On-chip RAM of 72 KB and 4 KB, and an optional 256 KB Secure RAM (pp. 1-6, 1-8). Dione's device tree gives 1013 MiB, inside that limit.
+- **Graphics and display.** A PowerVR SGX540 at 260 MHz. A display unit with two RGB888 outputs, up to 4095 × 2047. A timing controller for an LCD panel, two video inputs and a distortion-correction engine (pp. 1-9, 1-10).
+- **Video.** The VCP3 codec encodes and decodes H.264 up to 1920 × 1080 at 60 frames a second, and decodes MPEG-2, MPEG-4, VC-1 and VP8 (p. 1-12).
+- **Sound.** An optional Audio DSP, six sample-rate converters, ten serial sound ports, MediaLB+ for a MOST audio network, and optional DTCP copy protection (pp. 1-13 to 1-15). Dione's device tree keeps 16 MB back for an audio signal processor ([software](software.md#where-the-parts-live)), and Pioneer's layer has an `adsp-module` recipe ([software](software.md#pioneers-source-release)). That fits the Audio DSP, though nothing read names it.
+- **Storage.** Two USB 2.0 ports, one host only and one host or device. Three SD ports, an option. An MMC interface that can drive eMMC (p. 1-16).
+- **Car and network.** Two CAN channels, IEBus, Ethernet AVB and an Ethernet MAC (p. 1-17), plus speed-pulse and gyro inputs, DARC, an IR receiver and a TS interface (p. 1-2). Pioneer's published kernel has no CAN support switched on, and Keen Lab found CAN on a separate board of small controllers in a Lexus unit ([software](software.md#what-the-kernel-is-set-up-for)). So the chip has CAN controllers that the published kernel doesn't drive.
+- **Security.** An optional crypto engine: RSA and Diffie-Hellman, SHA-1, SHA-256 and MD5, and DES, 3DES and AES (p. 1-19). An optional secure watchdog, secure timer and secure up-time clock, and TrustZone in the interrupt controller (pp. 1-8, 1-18). The manual doesn't mention secure boot. Whether Pioneer's part has these options, or uses them, isn't known.
+- **Boot.** The pin notes say the boot pins are "LBSC area 0 or QSPI", that is a ROM on the external bus or a serial flash, and send you to a Booting section in the common manual (p. 4-18). Pioneer's U-Boot names an S25FL164K serial flash ([software](software.md#where-the-parts-live)), which fits the QSPI route.
+- **Package and power.** `FC-BGA2121-501`, made on a 28 nm process. The core runs at 1.03 V, and the chip is rated for –40 to 85 °C around it (p. 1-23).
+- **What it leaves out.** Section 3, the pin assignment and mode-pin settings, says an NDA is required, and every pin number in the tables is "omitted" for the same reason (pp. 3-1, 4-1). So the public E2 manual tells you which jobs share a pin, but not where that pin is on the chip.
+
+![The R-Car E2's blocks grouped by job, with the ones the RZ/G1E lacks and the ones Renesas marks optional picked out](diagrams/e2-blocks.png)
+
+The E2's blocks grouped by job, drawn from its manual's section 1. This isn't Renesas's own layout. An arrow only means "on the bus", not a direction data flows. The colours:
+
+| Colour | Meaning |
+|---|---|
+| Green | In both the E2 and the RZ/G1E |
+| Lavender | In both, and the E2 manual marks it "option" |
+| Pink | E2 only, not in the RZ/G1E |
+| Peach | E2 only, and marked "option" |
+
+[Explorable version](diagrams/e2-blocks.html)
+
+## The RZ/G1 siblings
+
+The RZ/G1 chips are a second Renesas line, "for Rich Graphics Applications" on their covers, and their manuals are free.
+
+- **Why they count as siblings.** The Linux kernel builds one pin-control file, `pfc-r8a7794.c`, for both the E2 and the RZ/G1E, and another, `pfc-r8a7791.c`, for the M2-W, M2-N, RZ/G1M and RZ/G1N (Linux kernel contributors, 2026, `drivers/pinctrl/renesas/Makefile`). The first lines of those files name two pairs: r8a7794 with r8a7745, the E2 with the RZ/G1E, and r8a7791 with r8a7743, the M2-W with the RZ/G1M. Nothing read pairs the M2-N with the RZ/G1N; that pairing is by name only.
+- **The E2 minus its car parts.** Side by side, the RZ/G1E's block diagram is the E2's with 18 blocks gone: the SH-4A, Secure RAM, MediaLB+ and its buffer memory, IEBus, the TS interface, the secure watchdog, timer and up-time clock, the distortion-correction engine, the Audio DSP, DTCP, the gyro and speed-pulse inputs, DARC, the timing controller, the crypto engine and the IR receiver. Every other block has the same name (Renesas, 2015, p. 1-2; Renesas, 2016b, p. 1-2). Its CPU entry matches the E2's, security extension included, but without the "option" note on the second core (Renesas, 2016b, p. 1-3).
+- **A trap in the PDFs.** The text layer of the RZ/G1 manuals still holds words for blocks their pages don't show, so text copied out of them gives the wrong answer. Everything here was checked on the rendered page.
+- **The pin map.** The RZ/G1E manual prints what the E2's withholds: a ball-by-ball top view and the mode-pin table (Renesas, 2016b, pp. 3-1 to 3-3). Both chips' package is printed `FC-BGA2121-501`, and the E2's pin notes use the same mode-pin names, MD0 to MD14, MD18 to MD21, MDT0 and MDT1 (Renesas, 2015, p. 4-27). Whether the balls sit in the same places isn't said anywhere read.
+- **Booting.** On the RZ/G1 chips, pins MD7 and MD6 pick the processor that boots, and MD3 to MD1 pick the boot device: a ROM on the external bus, or a serial flash on QSPI at 39 or 48.75 MHz, and on the RZ/G1E also 78 MHz. For the flash, the chip's own ROM copies the first 16 or 4 KB into on-chip RAM and jumps to it. The table has no SD or eMMC choice (Renesas, 2016a, sec. 18; Renesas, 2016b, p. 3-3). The E2's own pin notes name the same two sources, and Keen Lab found U-Boot in an 8 MB SPI NOR flash on its Lexus unit ([software](software.md#inside-a-related-unit)). That fits, but the table is the sibling's, not the E2's.
+- **The common manual.** 4,019 pages in 63 sections, covering the RZ/G1H, G1M, G1N and G1E: clocks, reset, booting, memory, display, video, audio, CAN, Ethernet, SD and MMC, USB, timers, a thermal sensor and electrical characteristics (Renesas, 2016a). It's likely the nearest free stand-in for the locked R-Car Gen2 manual, since the chips share kernel drivers, but how near isn't known. It has no text on secure boot, which says nothing either way about the E2.
+- **RZ/G1M.** Two Cortex-A15 cores, two DDR3L memory controllers, package `FC-BGA2727-831` (Renesas, 2016c, pp. 1-2, 1-22). Pioneer's Titan board, on the M2-W, has a second memory bank ([software](software.md#pioneers-source-release)), which fits a chip with two controllers.
+- **RZ/G1N.** Downloaded, and only its cover was read (Renesas, 2016d).
+
+## The i.MX 6 datasheets
+
+- **DualLite or Quad?** The i.MX 6DualLite has two Cortex-A9 cores and the 6Solo one (NXP, 2018b, p. 3). The 6Quad has four and the 6Dual two (NXP, 2018a, p. 5). DiPlay-Pioneer's notes call its Camry unit's chip an "NXP i.MX6 DualLite" with "4× Cortex-A9" (gggggggg9910, 2026). Those two don't fit together, so that chip may be a 6Quad. The table in [software](software.md#an-android-exception) quotes the notes as written.
+- **Package.** Both are 21 × 21 mm ball-grid parts with a 0.8 mm pitch (NXP, 2018a, p. 1; NXP, 2018b, p. 1).
+- **Boot.** Both list the same boot sources: SPI flash, NOR or OneNAND, NAND, SD and MMC at 1, 4 or 8 bits, I2C and USB. The 6Dual/6Quad adds SATA (NXP, 2018a, sec. 5.2; NXP, 2018b, sec. 5.2). The SD route fits fail0verflow's AVIC-5000NEX, whose software sits on an internal microSD card ([related](related.md#pioneer-aftermarket-head-units)).
+- **Secure boot.** Both have a boot ROM "including HAB", NXP's High Assurance Boot, and the 6Dual/6Quad datasheet's entry for that ROM reads "Supports secure and regular Boot Modes" (NXP, 2018a, pp. 7, 17; NXP, 2018b, p. 7). Whether any of these units turns it on isn't known.
+- **Not covered.** The Carlinkit dongle in [related](related.md#wireless-carplay-and-android-auto-dongles) uses an i.MX6 UltraLite, which neither datasheet covers.
+
+## What these don't settle
+
+- Which chip `AJDK101` and `AJDK102` carry.
+- Which of the E2's "option" blocks Pioneer's part has.
+- Whether the E2 has secure boot, and whether it's used.
+- Whether the E2's balls sit where the RZ/G1E's do.
+- What the R-Car Gen2 common manual adds over the RZ/G one.
+
+## What was read
+
+| Document | What was read |
+|---|---|
+| R-Car E2 manual | Front matter. Section 1: the overview, the block diagram (as a picture) and the specification list, most in full and the rest by search. Sections 2 and 3, one page each. Section 4's legends and notes; its pin tables were searched, not read line by line. Section 5, the pin controller's registers, wasn't read. |
+| RZ/G1E manual | The block diagram, CPU and mode-pin pages, as pictures. The rest searched. |
+| RZ/G1M manual | The block diagram and package pages, as pictures. |
+| RZ/G1N manual | The cover. |
+| RZ/G common manual | The contents. Section 18, booting, with pages 18-2, 18-3 and 18-5 as pictures. The whole text searched for "secure boot". |
+| IMX6SDLAEC | Cover, contents, ordering table, features, section 5.2. |
+| IMX6DQAEC | Cover, contents, features, section 5.2. |
+| Linux kernel | `drivers/pinctrl/renesas/Makefile` and `Kconfig`, the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`, and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`. |
