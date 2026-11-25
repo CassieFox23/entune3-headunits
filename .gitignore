@@ -1,0 +1,6 @@
+*.pdf
+*.kwi
+*.zip
+/out/
+*.log
+.env*

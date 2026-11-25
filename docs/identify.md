@@ -1,0 +1,122 @@
+# Which head unit do I have?
+
+Every Entune 3.0 head unit shows a **Model ID** on its Software Update screen. That ID tells you the tier, and Toyota's service bulletins tell you who built it and which update file goes with it.
+
+## Read the Model ID
+
+These are the steps from Toyota's own update procedure ([T-SB-0071-20 Rev1](sources.md#bulletins)), steps 1 to 5:
+
+1. Start the engine.
+2. Press the **Menu** button on the radio's faceplate, then select **Setup**.
+3. Select **General**.
+4. Scroll down and select **Software Update**.
+5. Write down the **Model ID**. The software version is on the same screen.
+
+The Model ID is the start of the update file's name. An ID of `17TDT0NA-EA62` takes a file like `17TDT0NA-EA62_1010.kwi`, where `1010` is the software version.
+
+## What the ID means
+
+The first eight characters give the tier. This is how the bulletins pair IDs with head units:
+
+| ID starts with | Head unit |
+|---|---|
+| `17TDT0NA` | Entune 3.0 Audio |
+| `17TDT1NA` | Entune 3.0 Audio Plus |
+| `17TDT2NA` | Entune 3.0 Premium Audio |
+| `17TMT2NA` | A second file that Premium Audio units take as well |
+| `19TDT0NA` | Audio (2020–2021 units, after the "Entune" name was dropped) |
+| `19TDT1NA` | Audio **with SiriusXM**, or Audio Plus |
+| `19TDT2NA` | Premium Audio |
+
+Two things to know:
+
+- On the newer `19` units, a `1` doesn't always mean Audio Plus. [T-SB-0025-21](sources.md#bulletins) gives "Audio w/XM" units a `19TDT1NA` ID too.
+- The Panasonic bulletins label the `17TDT…` file **DCU** and the `17TMT2NA` file **MEU** ([T-SB-0161-19 Rev1](sources.md#bulletins)). What the two letters stand for isn't spelled out in anything read here.
+
+### Who built it
+
+The bulletins are titled by maker: Pioneer, Panasonic or Denso-Ten. In every one read for this repo, the head unit file's next two letters follow the maker:
+
+| After the dash | Bulletin it appears in |
+|---|---|
+| `EA…` | Pioneer |
+| `DA…` | Panasonic |
+| `CA…` | Denso-Ten |
+
+That's a pattern seen across [these bulletins](sources.md#bulletins), not something Toyota states. One exception: the `17TMT2NA-DA…` Premium file turns up in the Pioneer bulletins too.
+
+## 2020 Corolla
+
+From [T-SB-0071-20 Rev1](sources.md#bulletins) (Pioneer, July 2020, revised May 2021). All three tiers are in the Pioneer bulletin, so a 2020 Corolla's head unit is Pioneer-built, whatever its tier.
+
+| Head unit | Model ID | Notes from the bulletin |
+|---|---|---|
+| Audio | `17TDT0NA-EA02` | 7-inch, with DCM |
+| Audio | `17TDT0NA-EA12` | 8-inch, with DCM |
+| Audio | `17TDT0NA-EA52` | 7-inch, without DCM |
+| Audio | `17TDT0NA-EA62` | 8-inch, without DCM |
+| Audio Plus | `17TDT1NA-EA02` | USA |
+| Premium Audio | `17TDT2NA-EA02` and `17TMT2NA-DA02` | two files |
+
+DCM is the built-in cellular module. Toyota's [2020 connected-services table](sources.md#toyota-pages) lists all three tiers for the 2020 Corolla, but not which trim got which.
+
+## 2021 Corolla
+
+From [T-SB-0025-21](sources.md#bulletins) (Pioneer, May 2021).
+
+| Head unit | Model ID |
+|---|---|
+| Audio | `19TDT0NA-EAP7` |
+| Audio with SiriusXM | `19TDT1NA-EAP7` |
+| Audio Plus | `19TDT1NA-EAP8` |
+| Premium Audio | `19TDT2NA-EAP7` and `17TMT2NA-DA50` |
+
+## Corolla Hatchback
+
+2019, from [T-SB-0071-20 Rev1](sources.md#bulletins):
+
+| Head unit | Model ID | Notes |
+|---|---|---|
+| Audio | `17TDT0NA-EA22` | single mic |
+| Audio | `17TDT0NA-EA72` | array mic |
+| Audio Plus | `17TDT1NA-EA12` | USA, single mic |
+| Audio Plus | `17TDT1NA-EA72` | USA, array mic |
+| Premium Audio | `17TDT2NA-EA22` | USA, single mic |
+| Premium Audio | `17TDT2NA-EA72` | USA, array mic |
+| Premium Audio | `17TMT2NA-DA02` | the second file |
+
+2020–2021, from [T-SB-0025-21](sources.md#bulletins):
+
+| Head unit | Model ID |
+|---|---|
+| Audio | `19TDT0NA-EAP4` |
+| Audio with SiriusXM | `19TDT1NA-EAP4` |
+| Audio Plus | `19TDT1NA-EAP5` |
+| Premium Audio | `19TDT2NA-EAP4` and `17TMT2NA-DA50` |
+
+## 2019 RAV4
+
+From [T-SB-0071-20 Rev1](sources.md#bulletins), Audio only:
+
+| Model ID | Notes |
+|---|---|
+| `17TDT0NA-EA06` | 8-inch, without DCM |
+| `17TDT0NA-EA16` | 7-inch, without DCM |
+| `17TDT0NA-EA26` | 8-inch, with DCM |
+| `17TDT0NA-EA36` | 7-inch, with DCM |
+
+## Other models
+
+The same bulletins cover the Avalon, C-HR, Camry, Highlander, Prius, RAV4 Prime, Sequoia, Sienna, Tacoma, Tundra and 4Runner. Those tables aren't copied here yet. In a few of them the PDF's layout makes it unclear which row belongs to which model, so check the bulletin itself. They're listed in [sources](sources.md#bulletins).
+
+## Telling them apart by eye
+
+[Wikipedia's Entune page](sources.md#other-pages) has this table for the three Entune 3.0 tiers:
+
+| | Audio | Audio Plus | Premium Audio |
+|---|---|---|---|
+| What you can see | no CD player | CD player, no MAP button | CD player and MAP button |
+| Built by | Pioneer | Panasonic | Panasonic |
+| Built-in cellular (DCM) | no | yes | yes |
+
+That table matches the Camry bulletins. It doesn't match the Corolla: Corolla Audio units come with or without DCM, and all three Corolla tiers are Pioneer. The Software Update screen is the reliable way.

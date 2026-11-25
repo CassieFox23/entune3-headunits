@@ -1,0 +1,33 @@
+# Sources
+
+Everything here was read on 24 Nov 2026. Toyota's service bulletins are public on NHTSA's site, and each one names its market (all of these say USA).
+
+## Bulletins
+
+| Bulletin | Date | Maker | Models | PDF |
+|---|---|---|---|---|
+| T-SB-0071-20 Rev1 | 23 Jul 2020, revised 19 May 2021 | Pioneer | 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna | [MC-10198135](https://static.nhtsa.gov/odi/tsbs/2021/MC-10198135-9999.pdf) |
+| T-SB-0025-21 | 3 May 2021 | Pioneer | 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime | [MC-10198104](https://static.nhtsa.gov/odi/tsbs/2021/MC-10198104-9999.pdf) |
+| T-SB-0160-19 and Rev1 | 18 Nov 2019 | Pioneer | includes 2020 Corolla and 2019 Corolla Hatchback; replaced by T-SB-0071-20 | [MC-10169333](https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf), [MC-10171450](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf) |
+| T-SB-0143-18 Rev1 and Rev2 | 28 Nov 2018 | Pioneer | includes 2020 Corolla | [MC-10162252](https://static.nhtsa.gov/odi/tsbs/2019/MC-10162252-9999.pdf), [MC-10162742](https://static.nhtsa.gov/odi/tsbs/2019/MC-10162742-9999.pdf) |
+| T-SB-0044-20 | 1 May 2020 | Pioneer | 2018 Camry, Sienna: the "Phase 3" reformat | [MC-10176281](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176281-9999.pdf) |
+| T-SB-0046-20 | 11 May 2020 | Panasonic | 2018–2019 Camry, Sienna | [MC-10176349](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176349-9999.pdf) |
+| T-SB-0041-19 Rev1 and Rev2 | 10 Apr 2019 | Panasonic | Camry, Sienna | [MC-10173742](https://static.nhtsa.gov/odi/tsbs/2020/MC-10173742-9999.pdf), [MC-10173989](https://static.nhtsa.gov/odi/tsbs/2020/MC-10173989-9999.pdf) |
+| T-SB-0053-21 | 9 Jul 2021 | Panasonic | Camry, Sienna | [MC-10201368](https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf) |
+| T-SB-0161-19 Rev1 | 20 Nov 2019 | Panasonic | 4Runner, Camry, Sequoia and others | [MC-10171442](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf) |
+| T-SB-0146-19 | 16 Oct 2019 | Denso-Ten | includes Tundra Audio Plus | [MC-10168522](https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf) |
+| T-SB-0008-19 | 7 Jan 2019 | — | Entune 3.0 App Suite Connect setup | [MC-10153269](https://static.nhtsa.gov/odi/tsbs/2019/MC-10153269-9999.pdf) |
+
+These were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist. Model coverage above is from each bulletin's applicability box or, where that wasn't read, its file table.
+
+## Toyota pages
+
+- [Audio Multimedia System Updates](https://www.toyota.com/firmware-updates), the owner portal, and its [download guide](https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf)
+- [Vehicle software end user licence agreement](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf)
+- [2020 connected services table](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf) and [2021](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf): which tiers each model came with
+
+## Other pages
+
+- [Linux Foundation: AGL platform debuts on the 2018 Toyota Camry](https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry) (31 May 2017)
+- [Wikipedia: Toyota Entune](https://en.wikipedia.org/wiki/Toyota_Entune)
+- The GitHub projects in [related](related.md)
