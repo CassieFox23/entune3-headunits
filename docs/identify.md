@@ -351,8 +351,9 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | That a 2020 Corolla's unit is Pioneer-built | Worked out | the bulletin's title |
 | Which trim got which tier | Read in a document | Toyota's 2018 press release for the 2020 car, and its connected-services table for 2021 |
 | That Android Auto came with the 2021 cars | Read in a document | Toyota's July 2020 announcement |
+| Which maker built which tier, under "What the tables show" | Worked out | the bulletins' titles and their tables |
 | The rows under "Seen on real cars" | Seen on a real unit | each row's own reading |
-| The FCC ID table, the test reports and the board photos | Read in a document | Pioneer's filings, in the copies fccid.io hosts, and one owner's manual |
+| The FCC ID table, the test reports and the board photos | Read in a document | Pioneer's filings, in the copies fccid.io hosts, and three owner's manuals, one of them read from the owner's photos of its pages |
 | The radio bands and the kind of part that fccid.io gives for an FCC ID | Secondhand | fccid.io's own listing; for the two Corolla IDs the test reports say the same |
 | The labels on two used `86140-12350` units | Seen on a real unit | two sellers' photos; neither is the car's own unit |
 | That the Corolla's Audio unit is `AJDK102` | Worked out | those labels, and the Parts No. on the car's own screen |
