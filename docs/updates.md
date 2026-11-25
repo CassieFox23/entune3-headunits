@@ -1,6 +1,6 @@
 # Updates
 
-There are two ways to get Toyota's head unit software: the owner portal, which is free, and the dealer system, which takes a login. Either way you get one update file for one head unit. The one file read here carries the bootloader, kernel and system image, but that half of it looks encrypted ([inside one update file](#inside-one-update-file)).
+There are two ways to get Toyota's head unit software: the owner portal, which is free, and the dealer system, which takes a login. Either way you get one update file for one head unit. The two Audio files read here carry the bootloader, kernel and system image, but that half of each looks encrypted ([inside one update file](#inside-one-update-file)).
 
 ## The owner portal
 

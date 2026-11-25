@@ -6,7 +6,7 @@ Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: 
 
 <sub>Drawn with [archify](https://github.com/tt-a1i/archify) (MIT). Each diagram has an explorable version on the [diagrams](docs/diagrams.md) page.</sub>
 
-**What's in**: Model ID tables for the Corolla and fourteen other models, the update path, what's inside two update files, Pioneer's source release, the chips, and what the licences and the law say. What's still open is under [open questions](#open-questions) and in the [roadmap](ROADMAP.md).
+**What's in**: Model ID tables for the Corolla and fourteen other models, the update path, what's inside three update files, Pioneer's source release, the chips, and what the licences and the law say. What's still open is under [open questions](#open-questions) and in the [roadmap](ROADMAP.md).
 
 The short of it: you can update the unit yourself for free, but you can't read most of what you install. The system half of the update file looks encrypted, and as far as a search found, nobody has opened one of these units up in public.
 
