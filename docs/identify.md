@@ -73,6 +73,7 @@ Read off the screens of one 2020 Corolla on 24 Nov 2026:
 | Software | Audio `1005`, then `1010` after the update that night ([updates](updates.md#installing-it-on-a-real-unit)) |
 | Update History, afterwards | the row shown: Audio, New `1010`, 11/24/2026 |
 | Faceplate buttons | HOME, MENU, AUDIO, MAP, POWER VOLUME |
+| Wi-Fi | Setup has a Wi-Fi option (seen by the owner on 25 Nov 2026) |
 
 Version 1005 is older than every Audio file in these bulletins: `_1008` in T-SB-0143-18 and T-SB-0160-19, then `_1010` in T-SB-0071-20. Those bulletins list fixes for Audio units on 1007, 1008 and 1009 or earlier, among them Apple CarPlay problems and the radio rebooting.
 
@@ -262,7 +263,7 @@ Panasonic's units are filed differently. A 2018 multimedia manual, [OM52L19U](so
 
 One is the last photo of an [AH Parts listing](sources.md#parts-for-sale), the other a photo on a [CD4Car listing](sources.md#parts-for-sale), watermarked "Original Car Audio". The AH Parts listing's title gives `86140-02A50`, but its label photo shows `86140-12350`. The photos aren't in this repo.
 
-fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels. So the Audio unit's filing covers Wi-Fi. Whether its screens offer Wi-Fi to the driver hasn't been checked. Which tier `AJDK101` went into isn't known.
+fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels. So the Audio unit's filing covers Wi-Fi, and the 2020 Corolla's own unit has a Wi-Fi option in Setup ([above](#seen-on-a-real-unit)), which fits. What that Wi-Fi is used for wasn't checked. Which tier `AJDK101` went into isn't known.
 
 ### What the test reports say
 

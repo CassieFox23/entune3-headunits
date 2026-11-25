@@ -45,7 +45,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 - What unpacks a `.kwi`? Nothing in the platform half of Pioneer's source release mentions one, and the apps half wasn't opened ([software](docs/software.md#quick-boot-what-snapshot-is)).
 - Can the navigation unit's KIWI map data be read? The XOR over it is broken, but the KIWI container underneath has no public reader; getting at the maps would mean writing a custom parser ([updates](docs/updates.md#under-the-xor-a-proprietary-kiwi-container)).
 - Where is the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
-- The Corolla's Audio unit is `AJDK102` by two used units' labels ([identify](docs/identify.md#which-one-the-audio-unit-is)). Which tier is `AJDK101`, and does the Audio unit offer Wi-Fi, which its filing covers?
+- The Corolla's Audio unit is `AJDK102` by two used units' labels ([identify](docs/identify.md#which-one-the-audio-unit-is)). Its filing covers Wi-Fi, and the real unit has a Wi-Fi option in Setup. Which tier is `AJDK101`?
 - Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)); 2021's trims are in [identify](docs/identify.md#2021-corolla) too.
 - Are the slides or a video from the 2019 "Tuning Entune" talk online?
 
