@@ -19,7 +19,7 @@ Each category has a short form that asks for these.
 
 ## How a post becomes a change
 
-A post with a source can turn into a line in the notes, with the source in [sources](docs/sources.md) and a link back to the post. A post without one can still help: it becomes an open question until something backs it up. Facts from your own car are fine as a source; say how you read them.
+A post with a source can turn into a line in the notes, with the source in [sources](docs/sources.md) and a link back to the post. A Model ID post becomes a row in the table of [units seen on real cars](docs/identify.md#seen-on-real-cars). A post without one can still help: it becomes an open question until something backs it up. Facts from your own car are fine as a source; say how you read them.
 
 If you used an AI tool to write or check a post, say so ([AI_POLICY.md](AI_POLICY.md)).
 

@@ -53,7 +53,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 
 | Path | What it is |
 |---|---|
-| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, which 2020 Corolla trim got which tier, the Model ID tables for the Corolla and fourteen other models, and Pioneer's FCC IDs |
+| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, which 2020 Corolla trim got which tier, the Model ID tables for the Corolla and fourteen other models, the units seen on real cars, and Pioneer's FCC IDs |
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside the Audio and navigation update files, one real install, and Toyota's sunset notices |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |

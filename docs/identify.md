@@ -238,6 +238,18 @@ From [T-SB-0146-19 Rev2](sources.md#bulletins), for 2020–2021 cars.
 - **Audio is always Pioneer** in these bulletins. Audio Plus and Premium Audio are Pioneer's in some cars (Avalon, C-HR, the Corollas) and Panasonic's or Denso-Ten's in others.
 - More bulletins exist than were opened. They're listed in [sources](sources.md#the-flat-file-sweep).
 
+## Seen on real cars
+
+The tables above are what Toyota's bulletins say. This one is for units a person has read off a real car's own screens, so each row is a reading. New rows come from Model IDs posts in [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions). A row from a post links to the post and names nobody. Every row matches a bulletin's table unless it's also listed under the next heading.
+
+| Car | Sold in | Model ID | Software | Parts No. | Built with this unit? | Read |
+|---|---|---|---|---|---|---|
+| 2020 Corolla | not recorded | `17TDT0NA-EA12` (Audio) | `1005`, then `1010` after an update | `86140-12350` | not recorded | 24 Nov 2026, by the repo's owner ([more](#seen-on-a-real-unit)) |
+
+### Screen readings that don't match a bulletin
+
+None so far. A reading goes here when a car's screen shows a Model ID that the bulletins give to another model or tier, or don't list at all. One mismatch of another kind is already on record: an update file the owner portal gave for a Corolla carried a Camry's Model ID ([DISCLAIMER](../DISCLAIMER.md#it-might-be-wrong)).
+
 ## FCC IDs
 
 A head unit with Bluetooth or Wi-Fi needs an FCC ID, and the filing behind one is public: test reports, a label, and photos of the outside and the circuit board. Here are four of Pioneer's filings for Toyota units, read on [fccid.io](sources.md#fcc-filings), a mirror of the FCC's records. Pioneer has others that weren't opened:
