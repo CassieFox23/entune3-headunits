@@ -377,7 +377,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 ## Trademark records
 
 - United States Patent and Trademark Office. (n.d.). *Trademark Status and Document Retrieval* [Database]. Retrieved November 25, 2026, from https://tsdr.uspto.gov/  
-  Read 2026-11-25 between 19:42 and 20:25 UTC, one status page per record. The table gives each time and links each page. Each record was found by a web search for the mark and its owner, then read on the register itself. The register wasn't searched by name, so other records for the same word, live or dead, may exist. Owners are as the register prints them, and addresses and representatives are left out.
+  Read 2026-11-25 between 19:42 and 20:25 UTC, one status page per record. The table gives each time and links each page. Each record was found by a web search for the mark and its owner, or in one case from the TMview list, then read on the register itself. The register wasn't searched by name, so other records for the same word, live or dead, may exist. Owners are as the register prints them, and addresses and representatives are left out.
 
 | Mark | Record | Owner as printed | Status | Read (UTC) | Notes |
 |---|---|---|---|---|---|
@@ -390,7 +390,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 | CLARION | [Reg. 5759348](https://tsdr.uspto.gov/statusview/rn5759348) | FAURECIA CLARION ELECTRONICS CO., LTD. | Live, registered 21 May 2019 | 19:42 |  |
 | CORTEX | [Reg. 3336098](https://tsdr.uspto.gov/statusview/rn3336098) | ARM Limited | Live, registered 13 November 2007 | 20:22 |  |
 | DENSO | [Reg. 3963936](https://tsdr.uspto.gov/statusview/rn3963936) | Denso Corporation | Live, registered 24 May 2011 | 20:21 |  |
-| ENTUNE | [Reg. 4094402](https://tsdr.uspto.gov/statusview/rn4094402) | Toyota Jidosha Kabushiki Kaisha | Cancelled 12 August 2022, registered 31 January 2012 | 20:20 | Applied for 23 September 2010. Cancelled because no Section 8 declaration was filed. |
+| ENTUNE | [Reg. 4094402](https://tsdr.uspto.gov/statusview/rn4094402) | Toyota Jidosha Kabushiki Kaisha | Cancelled 12 August 2022, registered 31 January 2012 | 20:20 | Applied for 23 September 2010. Cancelled because no acceptable Section 8 declaration was filed. |
 | FAURECIA | [Reg. 6920280](https://tsdr.uspto.gov/statusview/rn6920280) | FORVIA | Live, registered 13 December 2022 | 19:42 | A drawing that includes the word. The record gives the owner no legal form. |
 | I.MX | [Serial 90406764](https://tsdr.uspto.gov/statusview/sn90406764) | NXP B.V. | Abandoned 3 September 2024 | 20:22 | An application, never registered. Abandoned after an appeal of the final refusal. |
 | LEXUS | [Reg. 1574718](https://tsdr.uspto.gov/statusview/rn1574718) | TOYOTA JIDOSHA KABUSHIKI KAISHA | Live, registered 2 January 1990 | 20:20 |  |
@@ -400,7 +400,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 | PIONEER | [Reg. 1957015](https://tsdr.uspto.gov/statusview/rn1957015) | PIONEER CORPORATION | Live, registered 20 February 1996 | 20:20 |  |
 | QNX | [Reg. 6805782](https://tsdr.uspto.gov/statusview/rn6805782) | BlackBerry Limited | Live, registered 2 August 2022 | 20:25 |  |
 | QT | [Reg. 5127272](https://tsdr.uspto.gov/statusview/rn5127272) | The Qt Company Ltd | Live, registered 24 January 2017 | 20:25 |  |
-| R-CAR | [Reg. 4716625](https://tsdr.uspto.gov/statusview/rn4716625) | RENESAS ELECTRONICS CORPORATION | Cancelled 17 October 2025, registered 7 April 2015 | 20:21 | Cancelled because no Section 8 declaration was filed. |
+| R-CAR | [Reg. 4716625](https://tsdr.uspto.gov/statusview/rn4716625) | RENESAS ELECTRONICS CORPORATION | Cancelled 17 October 2025, registered 7 April 2015 | 20:21 | Cancelled because no acceptable Section 8 declaration was filed. |
 | RENESAS | [Reg. 5903568](https://tsdr.uspto.gov/statusview/rn5903568) | RENESAS ELECTRONICS CORPORATION | Live, registered 5 November 2019 | 20:21 |  |
 | SUZUKI | [Reg. 1854587](https://tsdr.uspto.gov/statusview/rn1854587) | SUZUKI MOTOR CORPORATION (SUZUKI KABUSHIKI KAISHA) | Live, registered 20 September 1994 | 19:43 | For all-terrain four-wheeled motorcycles and their parts. |
 | TELECHIPS | [Reg. 3499126](https://tsdr.uspto.gov/statusview/rn3499126) | Telechips Inc. | Live, registered 9 September 2008 | 19:43 |  |

@@ -77,7 +77,7 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 
 ## Trademarks
 
-- Toyota and Lexus are trademarks of Toyota Motor Corporation. Entune is the name Toyota gave these systems. Toyota applied for it as a US trademark in 2010, and the one registration read here was cancelled on 12 August 2022, when the filing that keeps a registration alive wasn't made. No register was searched for the name, so other records may exist.
+- Toyota and Lexus are trademarks of Toyota Motor Corporation. Entune is the name Toyota gave these systems. Toyota applied for it as a US trademark in 2010, and the one registration read here was cancelled on 12 August 2022, because no acceptable declaration to keep it alive was filed. No register was searched for the name, so other records may exist.
 - Pioneer is a trademark of Pioneer Corporation.
 - Panasonic is a trademark of Panasonic Holdings Corporation.
 - DENSO is a trademark of DENSO Corporation.
