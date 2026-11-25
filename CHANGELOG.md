@@ -34,6 +34,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/sources.md`: three more DENSO-related archives saved by hand (the 2016 Navigation-named source pack and the CCU 2022 source and licence files), with SHA-256s and read times. Their page entries weren't stated.
 - `docs/software.md`: three more DENSO archives. A Linux 3.8.0 Intel Bay Trail pack that names DENSO tickets, and a 2022 set with QNX hypervisor patches and Yocto-style Linux names on Intel x86-64. Neither is Renesas R-Car or AGL, and the 2022 set is later than the Entune 3.0 years.
 - `docs/sources.md`: the Prius Prime and Prius Navigation licence list `license_to16003_00.txt`, with its read time and SHA-256.
+- `docs/software.md`: the Prius Prime and Prius Navigation licence list, the one DENSO list that names Entune (an `Entune_Service` label with SmartDeviceLink). It describes the same Intel Bay Trail platform as the 2016 pack, not the Renesas units.
 
 ### Changed
 
