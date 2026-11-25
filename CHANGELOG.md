@@ -29,6 +29,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/sources.md` gives each source the UTC time it was read, taken from the research sessions' logs, and writes document dates one way.
 - The navigation file's XOR value is left out, here and in the history. The method that finds it stays in `docs/updates.md`.
 - The README and `CONTRIBUTING.md` said the maintainer writes every change. They now say what `AI_POLICY.md` says: Claude writes each change for the maintainer, who owns it.
+- `docs/updates.md` and `docs/related.md` use no em dashes, like the other pages, and the navigation section's tone is plainer: no "worthless", no scare quotes around "encryption".
 
 ### Fixed
 

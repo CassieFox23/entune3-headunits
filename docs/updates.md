@@ -78,7 +78,7 @@ Top of the header:
 
 Then an index into the part records:
 
-- `0x97`: `00 00 00 05` — five components, followed by five 4-byte offsets: `0xAF`, `0xDC`, `0x10A`, `0x137`, `0x166`. Each points at one part's record.
+- `0x97`: `00 00 00 05`, five components, followed by five 4-byte offsets: `0xAF`, `0xDC`, `0x10A`, `0x137`, `0x166`. Each points at one part's record.
 
 Each part record is, in order: a name string, then `Audio`, then `update`, then a 4-byte size, then a version string.
 
@@ -90,9 +90,9 @@ Each part record is, in order: a name string, then `Audio`, then `update`, then 
 | `0x137` | `SNAPSHOT` | 149,713,408 | `08 ec 72 00` | `01202300` |
 | `0x166` | `UBOOT` | 651,776 | `00 09 f2 00` | `01000200` |
 
-The readable fields run out at `0x192`. From `0x192` to `0x291` are 256 bytes that don't decode as anything here — the right size for an RSA-2048 signature, but that's unproven. At `0x292` (658) the encrypted payload begins and stays high-entropy to the end of the file ([what the encryption protects](#what-the-encryption-protects)). It opens on `8c 0a` with none of the usual compression or container magics — no gzip (`1f 8b`), xz (`fd 37 7a 58 5a`), zstd (`28 b5 2f fd`), bzip2 (`BZh`), or LZF (`ZV`) — which a bare compressed stream almost always carries up front. The file also ends on random bytes with no trailer: the 658-byte header plus the 287,178,000-byte payload account for every byte of the 287,178,658-byte file, so nothing is appended. If there is a signature or checksum, it is the 256-byte block up front, not at the end.
+The readable fields run out at `0x192`. From `0x192` to `0x291` are 256 bytes that don't decode as anything here. That's the right size for an RSA-2048 signature, but it's unproven. At `0x292` (658) the encrypted payload begins and stays high-entropy to the end of the file ([what the encryption protects](#what-the-encryption-protects)). It opens on `8c 0a` with none of the usual compression or container magics: no gzip (`1f 8b`), xz (`fd 37 7a 58 5a`), zstd (`28 b5 2f fd`), bzip2 (`BZh`) or LZF (`ZV`). A bare compressed stream almost always carries one up front. The file also ends on random bytes with no trailer: the 658-byte header plus the 287,178,000-byte payload account for every byte of the 287,178,658-byte file, so nothing is appended. If there is a signature or checksum, it is the 256-byte block up front, not at the end.
 
-The five part sizes add up to 634,218,504 bytes, more than twice the 287,178,000-byte payload. So the sizes are the unpacked sizes and the payload holds them compressed, encrypted, or both — the same conclusion as the Camry file. How a loader turns this into a flash write — read the index, cut each part's slice out of the payload by size, decrypt, write it to its partition — is the usual pattern for a layout like this, but that's inferred; nothing here shows the unit's own code doing it.
+The five part sizes add up to 634,218,504 bytes, more than twice the 287,178,000-byte payload. So the sizes are the unpacked sizes and the payload holds them compressed, encrypted, or both. That's the same conclusion as the Camry file. A loader would usually turn this into a flash write in four steps: read the index, cut each part's slice out of the payload by size, decrypt, write it to its partition. That's the usual pattern for a layout like this, but it's inferred; nothing here shows the unit's own code doing it.
 
 ### Inside one update file
 
@@ -167,9 +167,9 @@ Those two checks were run on 24 Nov 2026 with a short Python script, reading a c
 
 The lock is on the *update file*, not on the running system.
 
-Keen Security Lab's teardown of a same-era R-Car unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). So the encryption here guards the copy Toyota hands out, not the software once it's installed. The realistic way to read a unit's actual software is a hardware dump of its own eMMC or NOR flash — Keen desoldered the SPI-NOR and read it with `flashrom` — not decrypting a `.kwi`.
+Keen Security Lab's teardown of a same-era R-Car unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). So the encryption here guards the copy Toyota hands out, not the software once it's installed. The realistic way to read a unit's actual software is a hardware dump of its own eMMC or NOR flash, not decrypting a `.kwi`. Keen desoldered the SPI-NOR and read it with `flashrom`.
 
-One Toyota firmware's obfuscation has been broken in public, but it was a different, weaker thing: a reversible scramble on an ECU calibration file, breakable because equal input blocks gave equal output blocks ([related](related.md#other-toyota-firmware-reverse-engineered)). This file's payload shows none of that — no repeated 16-byte blocks in 287 MB — so that method doesn't apply, and no public tool decrypts a head-unit `.kwi`.
+One Toyota firmware's obfuscation has been broken in public, but it was a different, weaker thing: a reversible scramble on an ECU calibration file, breakable because equal input blocks gave equal output blocks ([related](related.md#other-toyota-firmware-reverse-engineered)). This file's payload shows none of that (no repeated 16-byte blocks in 287 MB), so that method doesn't apply, and no public tool decrypts a head-unit `.kwi`.
 
 The nearest public account of a Pioneer update format is for an aftermarket unit, and it has the same outline as a `.kwi`: a plain header, 256-byte RSA blocks, then AES-encrypted data ([related](related.md#pioneer-aftermarket-head-units)). That fits the 256 unexplained bytes here being an RSA block. It doesn't show that they are.
 
@@ -185,20 +185,20 @@ The copy on the stick was checked against the download before it went to the car
 
 ## The navigation (MEU) update
 
-A car with navigation has a second unit beside the Audio DCU: the Multimedia Extension Unit (MEU), which holds the map data ([inside a related unit](software.md#inside-a-related-unit)). It has its own `.kwi`, built very differently from the Audio update — the short version is that its payload is only scrambled, with a repeating-key XOR that comes apart in one pass, where the Audio system image does not.
+A car with navigation has a second unit beside the Audio DCU: the Multimedia Extension Unit (MEU), which holds the map data ([inside a related unit](software.md#inside-a-related-unit)). It has its own `.kwi`, built very differently from the Audio update. The short version is that its payload is only scrambled, with a repeating-key XOR that comes apart in one pass, where the Audio system image does not.
 
 The file read here is `17TMT2NA-DA02_0055.kwi` (368,982,482 bytes), from the owner portal's "With Navigation" page for a 2020 Corolla Premium Audio unit. That page offers two Model IDs, the Audio DCU `17TDT2NA-EA02` and this maps unit `17TMT2NA-DA02` ([identify](identify.md#2020-corolla)), and says this file sets the Navigation version to 1050/1055. It was read without being run or installed, on 25 Nov 2026. It isn't in this repo. SHA-256 `e611076bb414853a70b7a46fb792e63285e13c266d2b2c72f8aa3bc89d2bd742`.
 
 ### The MEU header
 
-Same layout as the Audio file ([above](#the-header-byte-by-byte)), shorter at 466 bytes. The readable fields hold the Model ID `17TMT2NA-DA02` twice, `Navigation`, `program`, the version `1055`, two release notes (`Navigation : Improved stability` and `Various bug fixes`), and a single component record — `Navigation`, version `01055`. Then a 256-byte block (`0xd2`–`0x1d1`, signature-sized like the Audio file's), and the payload from `0x1d2` (466).
+Same layout as the Audio file ([above](#the-header-byte-by-byte)), shorter at 466 bytes. The readable fields hold the Model ID `17TMT2NA-DA02` twice, `Navigation`, `program`, the version `1055`, two release notes (`Navigation : Improved stability` and `Various bug fixes`), and a single component record (`Navigation`, version `01055`). Then a 256-byte block (`0xd2`–`0x1d1`, signature-sized like the Audio file's), and the payload from `0x1d2` (466).
 
 ### Its payload is a repeating-key XOR
 
 The payload opens, in the clear, with an `RPRO` container header: the magic `RPRO`, a version (`0x200`), and a short index. Below that, the rest is **not** strongly encrypted:
 
 - About **41% of its 16-byte blocks are exact repeats** (the Audio payload had none). Two blocks alone each occur more than a million times.
-- A period scan (the entropy of `byte[i] ^ byte[i+P]`) dips at **every multiple of 32 bytes** and nowhere else — the signature of a 32-byte repeating key.
+- A period scan (the entropy of `byte[i] ^ byte[i+P]`) dips at **every multiple of 32 bytes** and nowhere else. That's the signature of a 32-byte repeating key.
 - About **1,300 block pairs differ in exactly one byte**, where a real block cipher (which avalanches) gives essentially none. So the transform preserves structure; it is not AES or any strong cipher.
 
 Because the payload is full of zero-padding, the keystream shows through wherever the plaintext is zero (that is what those two million-hit blocks are). That makes the key recoverable with no prior knowledge, by taking the most common byte at each position modulo 32. The recovered 32 bytes aren't printed here.
@@ -213,7 +213,7 @@ It may be KIWI, a map format for car navigation that Toyota and several navigati
 
 Nothing tried on the data with the XOR undone got anywhere:
 
-- **unblob** 26.6.4, a thorough firmware carver, recognised nothing — it treated the whole 352 MB as one unknown chunk and extracted nothing.
+- **unblob** 26.6.4, a thorough firmware carver, recognised nothing. It treated the whole 352 MB as one unknown chunk and extracted nothing.
 - Six standard decompressors (zlib, raw inflate, gzip, bzip2, xz/lzma and lzma-alone) fail at every module boundary.
 - zlib and gzip magic bytes turn up only at random-chance frequency, so there is no embedded standard compression.
 - The bulk reads as high-entropy with no plaintext strings.
