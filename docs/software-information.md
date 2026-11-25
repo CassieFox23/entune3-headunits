@@ -1,0 +1,75 @@
+# What the Software Information screen lists
+
+This is a partial reading of the Software Information screen on one 2020 Corolla's Entune 3.0 Audio unit (`17TDT0NA-EA12`, software 1010), from 24 Nov 2026.
+
+The screen is one long scroll. It was read by OCR from a two-minute video of it, at four frames a second. The scroll moves too fast in places, so entries are missing, a few names didn't read, and anything unsure is marked. Nothing here was typed off the unit by hand, and the video isn't in this repo.
+
+## How the screen is laid out
+
+1. **A heading in three languages**, English, Spanish and French. The English and Spanish say the licences for the open source software used in the product are shown below. The Spanish goes on to say the original English texts are included; the matching English line didn't read past "For accuracy purposes".
+2. **A list of parts**, headed "GNU General Public License and GNU Lesser General Public License" and "for use under the terms of GNU General Public License v2, GNU Lesser General Public License v2.1". Each entry is a name, sometimes a version, its copyright lines, and "Licensed under" a licence.
+3. **Where to get the source.** "You can get corresponding open source code and software license information from the following URL. http://www.oss-pioneer.com/car2/nt/0003/". Then two pointers to gnu.org, for the GPL version 2 and for what the screen calls the "GNU Library General Public License Version 2.1". What's at that address is in [software](software.md#pioneers-source-release).
+4. **Licence text**, starting with the GNU General Public License, version 2. The video ends in its opening lines.
+
+## The parts it names
+
+In the order they scroll past. "Not read" means the OCR didn't get it, not that the screen leaves it out.
+
+| Part, as shown | Version shown | Licence shown | Copyright line, in part |
+|---|---|---|---|
+| Avahi | 0.6 | not read | the Avahi developers |
+| libwebsockets | | LGPL, version not read | Andy Green |
+| libusb | | LGPL v2.1 | Johannes Erdfelt |
+| libmtp | 1.1.8 | not read | Linus Walleij |
+| libfuse | 2.9.3 | LGPL, version not read | Miklos Szeredi |
+| simple-mtpfs | | not read | |
+| name not read | | GPLv2 | Wolfgang Denk, DENX Software Engineering |
+| dhd | | GPLv2 | Broadcom Corporation |
+| s3ctl | | GPLv2 | Renesas Electronics Corporation |
+| mmngr | | GPLv2 | Renesas Electronics Corporation |
+| uvcs | | GPLv2 | Renesas Electronics Corporation |
+| vspm | | GPLv2 (unsure) | Renesas |
+| sliptty | | GPLv2 | PIONEER CORPORATION, 2015 |
+| SGX Embedded Systems DDK | | GPLv2 | Imagination Technologies Ltd. |
+| util-linux | | not read | |
+| faad2 | | GPLv2 | M. Bakker, Nero AG |
+| libdaemon | | LGPL v2.1 | |
+| libusb-compat | | LGPL v2.1 | Johannes Erdfelt |
+| eglibc | | not read | |
+| ladspa.h | 1.1 (unsure) | LGPL v2.1 | Richard W.E. Furse and others |
+| glib | 2.38.2 | LGPL v2.0 | a long list of names |
+| libusb | 1.0.9 | LGPL v2.1 or later | Daniel Drake and others |
+| udev | 1.8.2 as read (unsure) | GPLv2 | Kay Sievers |
+| media-ctl | | GPLv2 or later | Ideas on board SPRL |
+| iptables | 1.4.21 | not read | the netfilter coreteam |
+| iproute2 | 3.17.0 | GPLv2 | |
+| TagLib | 1.9.1 | LGPL v2.0 | Scott Wheeler |
+| libsndfile | 1.0.25 | LGPL v2.1 | Erik de Castro Lopo |
+| gstreamer | 1.2.3, marked "Vendor (Renesas)" | LGPL v2.0 | Wim Taymans and others |
+| pulseaudio | 5.0 | LGPL v2.1 | a long list of names |
+| libdaemon | 0.14 | LGPL v2.1 | Lennart Poettering |
+| xdg_mime | chrome-38 | not read | |
+| ffmpeg | chrome-38 | LGPL v2.1 | The Chromium Authors |
+| npapi | chrome-38 | LGPL v2.1 | |
+| libusb | 1.0 | not read | Daniel Drake and others |
+| libdatrie | 0.2.8 | LGPL v2.1 | |
+| libthai | 0.1.21 | LGPL v2.1 | |
+| qrencode | 3.4.4 | LGPL v2.1 or later | Kentaro Fukuchi |
+| soxr | 0.1.2 | LGPL, version not read | |
+| libsoup | 2.45.3 | LGPL, version not read | Collabora Ltd. and others |
+| a Thai font file, name partly read | | GPLv2, if the line after it belongs to this entry | Thai government bodies, then PIONEER CORPORATION, 2016 |
+| xtensa proxy-driver | | not read | Tensilica |
+
+Left out because too little of them read: an entry ending in "Bagnara" (LGPL v2.1), one with Thomas Graf's name (LGPL v2.1), one from Discretix Technologies, one mentioning gettext, and a few lines that could be a `libmemcpy`.
+
+## What it tells us
+
+- **The source page fits this unit.** Seven versions here match the build notes in Pioneer's ReadMe archive: iptables 1.4.21, iproute2 3.17.0, TagLib 1.9.1, libdatrie 0.2.8, qrencode 3.4.4, soxr 0.1.2 and libsoup 2.45.3. One differs: the screen shows libthai 0.1.21, and the ReadMe names a 0.1.20 download.
+- **Renesas.** `s3ctl`, `mmngr` and `vspm` are Renesas's, and all three have kernel module recipes in the platform source ([software](software.md#pioneers-source-release)).
+- **Graphics.** "SGX Embedded Systems DDK" is Imagination Technologies' driver kit, so the graphics core is one of theirs.
+- **Wireless.** `dhd` is a Broadcom driver, which points to a Broadcom wireless chip. Keen Lab found a Broadcom BCM4339 in a Lexus unit ([software](software.md#inside-a-related-unit)).
+- **A browser engine.** Three parts are tagged `chrome-38`, and Pioneer's ReadMes build a "WebService" from Blink's content shell.
+
+## Filling in the gaps
+
+A slower video would do it: each screenful held still for about a second before the next swipe.

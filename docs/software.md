@@ -80,7 +80,7 @@ On one 2020 Corolla's Audio unit, it does. The screen is titled Software Informa
 > You can get corresponding open source code and software license information from the following URL.
 > http://www.oss-pioneer.com/car2/nt/0003/
 
-Then it points to gnu.org for the GNU General Public License version 2 and, as the screen words it, the "GNU Library General Public License Version 2.1". After that it lists the open source parts with their versions and licences (one line reads `TagLib(1.9.1) Copyright (C) 2002-2008 Scott Wheeler ... Licensed under LGPL v2.0`) and carries licence text, the GPL version 2 among it.
+Then it points to gnu.org for the GNU General Public License version 2 and, as the screen words it, the "GNU Library General Public License Version 2.1". After that it lists the open source parts with their versions and licences (one line reads `TagLib(1.9.1) Copyright (C) 2002-2008 Scott Wheeler ... Licensed under LGPL v2.0`) and carries licence text, the GPL version 2 among it. A partial reading of the whole list is in [software-information](software-information.md).
 
 ## Pioneer's source release
 

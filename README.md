@@ -26,6 +26,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla, Corolla Hatchback and 2019 RAV4, and Pioneer's FCC IDs |
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside one update file, and one real install |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
+| [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
 
@@ -45,7 +46,7 @@ I'm not affiliated with Toyota at all. Nobody there asked for this, helped with 
 
 Toyota and Entune are Toyota's trademarks. The names are only here because that's what this is about.
 
-There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From one update file, only part names, version strings, a release note and a few file names are quoted. No update file is in here.
+There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From one update file, only part names, version strings, a release note and a few file names are quoted. No update file is in here. From one unit's Software Information screen, what's listed is the names, versions and licences of its open source parts.
 
 ## Help
 
