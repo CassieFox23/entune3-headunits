@@ -2,7 +2,7 @@
 
 This is a partial reading of the Software Information screen on one 2020 Corolla's Entune 3.0 Audio unit (`17TDT0NA-EA12`, software 1010), from 24 Nov 2026.
 
-The screen is one long scroll. It was read by OCR from a two-minute video of it, first at four frames a second and then at twenty. The scroll moves too fast in places, so entries are missing, a few names didn't read, and anything unsure is marked. Nothing here was typed off the unit by hand, and the video isn't in this repo.
+The screen is one long scroll. It was read by OCR from a two-minute video of it, first at four frames a second, then at twenty, then every frame around the gaps. The scroll moves too fast in places, so entries are missing, a few names didn't read, and anything unsure is marked. Nothing here was typed off the unit by hand, and the video isn't in this repo.
 
 ## How the screen is laid out
 
@@ -17,27 +17,28 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 
 | Part, as shown | Version shown | Licence shown | Copyright line, in part |
 |---|---|---|---|
-| Avahi | 0.6 | not read | the Avahi developers |
-| libwebsockets | | LGPL, version not read | Andy Green |
+| Avahi | 0.6 | LGPL v2.1 (unsure, few clean frames) | the Avahi developers |
+| libwebsockets | | LGPL v2.1 (unsure) | Andy Green |
 | libusb | | LGPL v2.1 | Johannes Erdfelt |
-| libmtp | 1.1.8 | not read | Linus Walleij |
-| libfuse | 2.9.3 | LGPL, version not read | Miklos Szeredi |
+| libmtp | 1.1.8 | LGPL v2.1 (unsure, one frame) | Linus Walleij |
+| libfuse | 2.9.3 | LGPL v2.1 | Miklos Szeredi |
 | simple-mtpfs | | not read | |
 | U-Boot | 2013.01 | GPLv2 | Wolfgang Denk, DENX Software Engineering |
 | dhd | | GPLv2 | Broadcom Corporation |
-| linux kernel | 3.10 | not read | |
+| linux kernel | 3.10 | GPLv2 (unsure, one frame) | Linus, the rest not read |
 | fdpm | | GPLv2 | Renesas Electronics Corporation |
 | s3ctl | | GPLv2 | Renesas Electronics Corporation |
 | mmngr | | GPLv2 | Renesas Electronics Corporation |
 | uvcs | | GPLv2 | Renesas Electronics Corporation |
-| vspm | | GPLv2 (unsure) | Renesas |
+| vspm | | GPLv2 | Renesas |
 | sliptty | | GPLv2 | PIONEER CORPORATION, 2015 |
 | SGX Embedded Systems DDK | | GPLv2 | Imagination Technologies Ltd. |
 | alsa-lib | 1.0.27.2 | LGPL v2.1 | Abramo Bagnara |
 | libmemcpy | | LGPL v2.1 | Free Software Foundation |
-| util-linux | | not read | |
+| util-linux | | LGPL v2.1 | Theodore Ts'o |
 | faad2 | | GPLv2 | M. Bakker, Nero AG |
 | libdaemon | | LGPL v2.1 | |
+| mwatp | | LGPL v2.1 | Discretix Technologies Ltd. |
 | libusb-compat | | LGPL v2.1 | Johannes Erdfelt |
 | eglibc | | LGPL v2.1 | Free Software Foundation |
 | libcap | | GPLv2 | Andrew G Morgan |
@@ -52,7 +53,7 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | libsndfile | 1.0.25 | LGPL v2.1 | Erik de Castro Lopo |
 | gstreamer | 1.2.3, marked "Vendor (Renesas)" | LGPL v2.0 | Wim Taymans and others |
 | pulseaudio | 5.0 | LGPL v2.1 | a long list of names |
-| Avahi | 0.6.31, the rest unsure | LGPL v2.1 | |
+| Avahi | 0.6.31-r11.1 (unsure of the ending) | LGPL v2.1 | |
 | libdaemon | 0.14 | LGPL v2.1 | Lennart Poettering |
 | xdg_mime | chrome-38 | LGPL v2.0 | Lawrence E. Rosen |
 | ffmpeg | chrome-38 | LGPL v2.1 | The Chromium Authors |
@@ -61,20 +62,21 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | qt | 5.4.2 | LGPL v2.1 | Digia Plc |
 | libdatrie | 0.2.8 | LGPL v2.1 | Theppitak Karoonboonyanan |
 | libthai | 0.1.21 | LGPL v2.1 | |
+| libnl (read as `libni`) | 3.2.21 | LGPL v2.1 | Thomas Graf |
 | qrencode | 3.4.4 | LGPL v2.1 or later | Kentaro Fukuchi |
 | soxr | 0.1.2 | LGPL, version not read | |
 | libsoup | 2.45.3 | LGPL, version not read | Collabora Ltd. and others |
-| a Thai font file, name partly read | | GPLv2, if the line after it belongs to this entry | Thai government bodies, then PIONEER CORPORATION, 2016 |
-| xtensa proxy-driver | | not read | Tensilica |
+| a Thai font file, `THSarabun Bold_20160719_1505.ttf` | | GPLv2, if the line after it belongs to this entry | Thai government bodies, then PIONEER CORPORATION, 2016 |
+| xtensa proxy-driver | | GPLv2 (unsure, first letter cut in every frame) | Tensilica |
 
-Left out because too little of them read: an entry with Thomas Graf's name (LGPL v2.1), and one from Discretix Technologies (LGPL v2.1) whose name didn't read.
+Left out because its name never showed in a readable frame: the entry just before SGX Embedded Systems DDK, which ends "CORPORATION. Licensed under GPLv2."
 
 Eight rows were also checked by eye on frames of the video: U-Boot, dhd, linux kernel, SGX Embedded Systems DDK, alsa-lib, TagLib, libusb 1.0 and qt.
 
 ## What it tells us
 
 - **It's the platform in Pioneer's source release.** The screen lists U-Boot 2013.01 and linux kernel 3.10. The platform source has U-Boot v2013.01 and Linux 3.10.31 ([software](software.md#pioneers-source-release)).
-- **The source page fits this unit.** Eight versions here match the build notes in Pioneer's ReadMe archive: iptables 1.4.21, iproute2 3.17.0, TagLib 1.9.1, libdatrie 0.2.8, qrencode 3.4.4, soxr 0.1.2, libsoup 2.45.3 and Qt 5.4.2. One differs: the screen shows libthai 0.1.21, and the ReadMe names a 0.1.20 download.
+- **The source page fits this unit.** Nine versions here match the build notes in Pioneer's ReadMe archive: iptables 1.4.21, iproute2 3.17.0, TagLib 1.9.1, libdatrie 0.2.8, qrencode 3.4.4, soxr 0.1.2, libsoup 2.45.3, Qt 5.4.2 and libnl 3.2.21. One differs: the screen shows libthai 0.1.21, and the ReadMe names a 0.1.20 download.
 - **Renesas.** `fdpm`, `s3ctl`, `mmngr` and `vspm` are Renesas's, and all four have kernel module recipes in the platform source ([software](software.md#pioneers-source-release)).
 - **Graphics.** "SGX Embedded Systems DDK" is Imagination Technologies' driver kit, so the graphics core is one of theirs.
 - **Wireless.** `dhd` is a Broadcom driver, which points to a Broadcom wireless chip. Keen Lab found a Broadcom BCM4339 in a Lexus unit ([software](software.md#inside-a-related-unit)).
@@ -82,4 +84,4 @@ Eight rows were also checked by eye on frames of the video: U-Boot, dhd, linux k
 
 ## Filling in the gaps
 
-The second pass, at twenty frames a second, added four rows and filled in three licences. What's still missing is mostly text that only shows mid-swipe, where every frame is blurred. A slower video would get it: each screenful held still for about a second before the next swipe.
+The second pass, at twenty frames a second, added four rows and filled in three licences. The third read every frame in the 46 seconds around the gaps: it added two rows and settled or half-settled ten licences. Still missing: the licences for simple-mtpfs and iptables, the licence versions for soxr and libsoup, one part's name, the English heading, and everything past the GPL's opening lines, which the video never reaches. A slower video would get it: each screenful held still for about a second before the next swipe.
