@@ -42,7 +42,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/updates.md` and `docs/related.md` use no em dashes, like the other pages, and the navigation section's tone is plainer: no "worthless", no scare quotes around "encryption".
 - `LEGAL.md` links more of what it names: the repo page behind each row, the licence texts, and each project's own licence file. The trademark list is as it was.
 - `docs/sources.md` opens like a reference list: a short lead that links each section, then its conventions as a list. The notes that are only about bulletins moved under Bulletins. Nothing was dropped.
-- `LEGAL.md`'s trademark list no longer leaves the portal note's names unchecked. Suzuki, Clarion, Faurecia and Telechips each have a line with the owner the US trademark register lists, Kirloskar has its owner's own statement, and the page says no record was found for the full names Toyota Kirloskar Motor and Toyota Tsusho. Eight entries in `docs/sources.md`.
+- `LEGAL.md`'s trademark list no longer leaves the portal note's names unchecked. Suzuki, Clarion, Faurecia and Telechips each have a line with the owner the US trademark register lists, Kirloskar has its owner's own statement, and the page says no register was searched for the full names Toyota Kirloskar Motor and Toyota Tsusho. Eight entries in `docs/sources.md`.
 
 ### Fixed
 

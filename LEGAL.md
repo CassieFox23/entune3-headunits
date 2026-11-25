@@ -97,9 +97,9 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 - Clarion is a trademark of Faurecia Clarion Electronics Co., Ltd.
 - Faurecia is a trademark of FORVIA.
 - Telechips is a trademark of Telechips Inc.
-- Kirloskar is a mark of Kirloskar Proprietary Limited, by that company's own website. Toyota Kirloskar Motor Private Limited is a company name, and no trademark record for that full name was found.
-- Toyota Tsusho Corporation is a company name. A red shield design is registered to it in the US, and no trademark record for the words "Toyota Tsusho" was found.
+- Kirloskar is a mark of Kirloskar Proprietary Limited, by that company's own website. Toyota Kirloskar Motor Private Limited is a company name. No register was searched for that full name, so who holds marks in it isn't checked.
+- Toyota Tsusho Corporation is a company name. A red shield design is registered to it in the US. No register was searched for the words "Toyota Tsusho", so that part isn't checked.
 
-The last six lines cover names in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md#toyota-head-units)). The owners of Suzuki, Clarion, Faurecia, Telechips and the shield design are as the US trademark register listed them on 25 Nov 2026, one registration each. The records and the two company pages are in [sources](docs/sources.md#other-pages).
+The last six lines cover names in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md#toyota-head-units)). The owners of Suzuki, Clarion, Faurecia, Telechips and the shield design are as the US trademark register listed them on 25 Nov 2026, one registration each. The US register was read by registration number only, and India's and Japan's registers weren't tried. The records and Kirloskar's page are in [sources](docs/sources.md#other-pages), and the two company pages are under [Toyota pages](docs/sources.md#toyota-pages).
 
 Other names in these notes, of carmakers, chip and part makers, websites and projects, belong to their owners. They're used only to say what's being talked about. None of these companies made, checked or endorses this repo.
