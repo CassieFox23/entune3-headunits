@@ -34,9 +34,9 @@ The E2 manual lays out the Renesas set itself: its own pages, the R-Car Gen2 com
 
 ## What's open and what isn't
 
-![A tree from the chips to their manuals: Renesas R-Car Gen2, the RZ/G1 siblings and NXP i.MX 6, with each document marked open, behind a login, under NDA or not found](diagrams/chip-manuals.png)
+![A tree from the chips to their manuals: Renesas R-Car Gen2, the RZ/G1 siblings and NXP i.MX 6, with each document marked open, under NDA or not found](diagrams/chip-manuals.png)
 
-Each document's status is what was found on 25 Nov 2026. The login wall on the Gen2 common manual is at a guessed address, as the notes under the table say. The electrical characteristics are "separate technical information" in the E2 manual, and nobody searched for them. The RZ/G1N's link to the M2-N is by name only.
+Each document's status is what was found on 25 Nov 2026. Documents behind a login are left out of the picture; the table below still lists them. The electrical characteristics are "separate technical information" in the E2 manual, and nobody searched for them. The RZ/G1N's link to the M2-N is by name only.
 
 [Explorable version](diagrams/chip-manuals.html)
 
