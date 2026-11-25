@@ -221,3 +221,19 @@ Stripping the XOR exposes the map data but does not open it. It is the Denso/Ais
 What is readable is the structure, not the content: the plaintext `RPRO` directory, and index tables of repeated 4-byte record IDs followed by little-endian offsets (a map-tile catalogue), with zero-padding between the modules. Reading actual map data from it would be a dedicated reverse-engineering job — anchoring on those index tables and the archived KIWI 1.22 format description, and writing a custom parser. No public tool does it; an [XDA thread](https://xdaforums.com/t/toyota-map-update-hacking-help.4534131/) of people trying to crack these map updates concluded they could not.
 
 So the navigation update has two layers: a repeating-XOR obfuscation, which is broken, over a proprietary compressed or packed KIWI container, which is characterised here but not parsed.
+
+## Toyota's sunset notices
+
+A search on 25 Nov 2026 found no official end-of-life notice for the head unit itself. What Toyota has retired is the online services ([sources](sources.md#toyota-pages)):
+
+| Notice | What it says | The 2020 Corolla |
+|---|---|---|
+| Toyota's US *Toyota App Suite Sunset* | App Suite services stop "on or around October 30, 2023" | listed (Corolla 2012 to 2023, Continental US) |
+| The same notice, on Scout GPS Link | support ends after 30 October 2023 for select 2016 to 2018 models | not listed |
+| Toyota Canada's Entune help centre | App Suite discontinued in October 2023, and Scout GPS Link support ended on 30 October 2023 | listed in both, for Canadian models |
+| Toyota's US connected services terms | the cars that lost features when Verizon's 3G network closed in 2022 | not listed |
+
+- The US notice says Wi-Fi, display notifications, Remote Authorization, HD Traffic and HD Weather keep working where a car has them, and Bluetooth apps still pair.
+- It also says a software update to remove the App Suite icons would come out on 30 October 2023 "for certain models and model years". On 24 Nov 2026 the newest file the owner portal had for the Corolla's Audio unit was released on 31 August 2021 ([the Corolla's own file](#the-corollas-own-file)), so that update wasn't on the portal for it then.
+- Toyota announced its next multimedia system on 11 June 2021, to debut late that year. The announcement doesn't name Entune, though Wikipedia cites it for Entune being phased out from 2021 ([sources](sources.md#other-pages)).
+- Whether a 2020 Corolla can still sign up for Safety Connect today isn't answered by anything read.
