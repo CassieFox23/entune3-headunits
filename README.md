@@ -26,7 +26,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, and what's inside one update file |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, and open source notices |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
-| [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, with links |
+| [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
 
 ## Open questions
 

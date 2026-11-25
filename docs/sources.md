@@ -1,55 +1,112 @@
 # Sources
 
-Everything here was opened on 24 Nov 2026. For the bulletins, that means the applicability box, the file tables and the parts quoted, not every page. They're public on NHTSA's site, and every one below names its market as USA.
+Everything here was opened on 24 Nov 2026. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist.
 
 ## Bulletins
 
-| Bulletin | Date | Maker | Models | PDF |
-|---|---|---|---|---|
-| T-SB-0071-20 Rev1 | 23 Jul 2020, revised 19 May 2021 | Pioneer | 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna | [MC-10198135](https://static.nhtsa.gov/odi/tsbs/2021/MC-10198135-9999.pdf) |
-| T-SB-0025-21 | 3 May 2021 | Pioneer | 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime | [MC-10198104](https://static.nhtsa.gov/odi/tsbs/2021/MC-10198104-9999.pdf) |
-| T-SB-0160-19 and Rev1 | 18 Nov 2019 | Pioneer | includes 2020 Corolla and 2019 Corolla Hatchback; replaced by T-SB-0071-20 | [MC-10169333](https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf), [MC-10171450](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf) |
-| T-SB-0143-18 Rev1 and Rev2 | 28 Nov 2018 | Pioneer | includes 2020 Corolla | [MC-10162252](https://static.nhtsa.gov/odi/tsbs/2019/MC-10162252-9999.pdf), [MC-10162742](https://static.nhtsa.gov/odi/tsbs/2019/MC-10162742-9999.pdf) |
-| T-SB-0044-20 | 1 May 2020 | Pioneer | 2018 Camry, Sienna: the "Phase 3" reformat | [MC-10176281](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176281-9999.pdf) |
-| T-SB-0046-20 | 11 May 2020 | Panasonic | 2018–2019 Camry, Sienna | [MC-10176349](https://static.nhtsa.gov/odi/tsbs/2020/MC-10176349-9999.pdf) |
-| T-SB-0041-19 Rev1 and Rev2 | 10 Apr 2019 | Panasonic | Camry, Sienna | [MC-10173742](https://static.nhtsa.gov/odi/tsbs/2020/MC-10173742-9999.pdf), [MC-10173989](https://static.nhtsa.gov/odi/tsbs/2020/MC-10173989-9999.pdf) |
-| T-SB-0053-21 | 9 Jul 2021 | Panasonic | Camry, Sienna | [MC-10201368](https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf) |
-| T-SB-0161-19 Rev1 | 20 Nov 2019 | Panasonic | 4Runner, Camry, Sequoia and others | [MC-10171442](https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf) |
-| T-SB-0146-19 | 16 Oct 2019 | Denso-Ten | includes Tundra Audio Plus | [MC-10168522](https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf) |
-| T-SB-0274-17 Rev1 | 18 Aug 2017, revised 4 Jan 2018 | Pioneer | 2018 Camry: `17TDT0NA-EA00_1021.kwi` | [MC-10129201](https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf) |
-| T-SB-0052-18 | 22 Jun 2018 | Pioneer | 2018 Camry: `17TDT0NA-EA00_1022.kwi` | [MC-10142907](https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf) |
-| T-SB-0055-19 Rev1 | 6 May 2019 | Pioneer | 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20 | [MC-10161542](https://static.nhtsa.gov/odi/tsbs/2019/MC-10161542-9999.pdf) |
-| T-SB-0008-19 | 7 Jan 2019 | — | Entune 3.0 App Suite Connect setup | [MC-10153269](https://static.nhtsa.gov/odi/tsbs/2019/MC-10153269-9999.pdf) |
+Model coverage in the Covers lines is from each bulletin's applicability box or, where that wasn't read, its file table. The date in each reference is the one printed at the top of the bulletin. Where a bulletin has a revision notice, its date is in the Covers line.
 
-These were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist. Model coverage above is from each bulletin's applicability box or, where that wasn't read, its file table.
+- Toyota Motor Sales, USA. (2017, August 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0274-17 Rev1). https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf  
+  Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1021.kwi`. Revised 4 Jan 2018.
+- Toyota Motor Sales, USA. (2018a, June 22). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0052-18). https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf  
+  Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1022.kwi`.
+- Toyota Motor Sales, USA. (2018b, November 28). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0143-18 Rev1). https://static.nhtsa.gov/odi/tsbs/2019/MC-10162252-9999.pdf  
+  Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 15 May 2019.
+- Toyota Motor Sales, USA. (2018c, November 28). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0143-18 Rev2). https://static.nhtsa.gov/odi/tsbs/2019/MC-10162742-9999.pdf  
+  Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 7 Jun 2019.
+- Toyota Motor Sales, USA. (2019a, January 7). *Entune 3.0 App Suite Connect* (Technical Service Bulletin T-SB-0008-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10153269-9999.pdf  
+  Covers: no maker named. Entune 3.0 App Suite Connect setup.
+- Toyota Motor Sales, USA. (2019b, April 10). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0041-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10173742-9999.pdf  
+  Covers: Panasonic. Camry, Sienna. Revision notice dated 4 Mar 2020.
+- Toyota Motor Sales, USA. (2019c, April 10). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0041-19 Rev2). https://static.nhtsa.gov/odi/tsbs/2020/MC-10173989-9999.pdf  
+  Covers: Panasonic. Camry, Sienna. Revision notice dated 27 Mar 2020.
+- Toyota Motor Sales, USA. (2019d, May 6). *Multimedia system enhancements - Phase 3 (Pioneer)* (Technical Service Bulletin T-SB-0055-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2019/MC-10161542-9999.pdf  
+  Covers: Pioneer. 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20. Revision notice dated 28 May 2019.
+- Toyota Motor Sales, USA. (2019e, October 16). *Entune Audio head unit software update (Denso-Ten)* (Technical Service Bulletin T-SB-0146-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf  
+  Covers: Denso-Ten. Includes Tundra Audio Plus.
+- Toyota Motor Sales, USA. (2019f, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf  
+  Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20.
+- Toyota Motor Sales, USA. (2019g, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf  
+  Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20. Revision notice dated 15 Jan 2020.
+- Toyota Motor Sales, USA. (2019h, November 20). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0161-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf  
+  Covers: Panasonic. 2020 4Runner, Camry, Camry HV, Sequoia, Tundra. Revision notice dated 13 Jan 2020.
+- Toyota Motor Sales, USA. (2020a, May 1). *Multimedia system enhancements - Phase 3 (Pioneer)* (Technical Service Bulletin T-SB-0044-20). https://static.nhtsa.gov/odi/tsbs/2020/MC-10176281-9999.pdf  
+  Covers: Pioneer. 2018 Camry, Sienna: the "Phase 3" reformat.
+- Toyota Motor Sales, USA. (2020b, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0046-20). https://static.nhtsa.gov/odi/tsbs/2020/MC-10176349-9999.pdf  
+  Covers: Panasonic. 2018–2019 Camry, Sienna.
+- Toyota Motor Sales, USA. (2020c, July 23). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0071-20 Rev1). https://static.nhtsa.gov/odi/tsbs/2021/MC-10198135-9999.pdf  
+  Covers: Pioneer. 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna. Revised 19 May 2021.
+- Toyota Motor Sales, USA. (2021a, May 3). *Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0025-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10198104-9999.pdf  
+  Covers: Pioneer. 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime.
+- Toyota Motor Sales, USA. (2021b, July 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0053-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf  
+  Covers: Panasonic. Camry, Sienna.
 
 ## Toyota pages
 
-- [Audio Multimedia System Updates](https://www.toyota.com/firmware-updates), the owner portal, and its [download guide](https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf)
-- [Multimedia owner's manual OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf) (2018), page 42 of the PDF: the General settings, including the software information item
-- [Vehicle software end user licence agreement](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf)
-- [Corolla owner's manual OM12K77U](https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf) (PDF made 26 March 2019), printed page 332, page 334 of the PDF: the FCC IDs in the Entune audio chapter's Certification box. Who runs that download address wasn't checked.
-- [2020 connected services table](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf) and [2021](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf): which tiers each model came with
-- [Toyota's press release on its next multimedia system](https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/) (2021): it debuts in the fourth quarter of 2021
-- [Toyota Canada's Entune help page](https://www.toyota.ca/en/discover/connected-services/help-centre/entune/): "App Suite services were discontinued in October 2023"
+- Toyota Canada. (n.d.). *Toyota Entune 3.0: Help centre*. Retrieved November 24, 2026, from https://www.toyota.ca/en/discover/connected-services/help-centre/entune/  
+  Used for: "App Suite services were discontinued in October 2023".
+- Toyota Motor North America. (2021, June 11). *Toyota Motor North America introduces next-generation multimedia system to deliver best in-car user experience* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/  
+  Used for: it debuts in the fourth quarter of 2021.
+- Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 24, 2026, from https://techinfo.toyota.com  
+  Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-a). *Corolla owner's manual* (Publication No. OM12K77U). Retrieved November 24, 2026, from https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf  
+  Used for: printed page 332, page 334 of the PDF: the FCC IDs in the Entune audio chapter's Certification box. The PDF was made on 26 March 2019. Who runs that download address wasn't checked.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-b). *Multimedia owner's manual* (Publication No. OM52L19U). Retrieved November 24, 2026, from https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf  
+  Used for: page 42 of the PDF: the General settings, including the software information item. The PDF was made in 2018.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-c). *Toyota audio multimedia system updates*. Toyota Software. Retrieved November 24, 2026, from https://www.toyota.com/firmware-updates  
+  Used for: the owner portal.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-d). *Toyota multimedia system updates: How to download the software update from your computer*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf  
+  Used for: the owner portal's download guide.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-e). *Toyota vehicle software end user license agreement*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf
+- Toyota Motor Sales, U.S.A., Inc. (2019, December 12). *Connected services | 2020 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf  
+  Used for: which tiers each model came with.
+- Toyota Motor Sales, U.S.A., Inc. (2020, October). *Connected services | 2021 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf  
+  Used for: which tiers each model came with.
 
 ## Other pages
 
-- [Linux Foundation: AGL platform debuts on the 2018 Toyota Camry](https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry) (31 May 2017)
-- [Wikipedia: Toyota Entune](https://en.wikipedia.org/wiki/Toyota_Entune)
-- [Keen Security Lab: Experimental Security Assessment on Lexus Cars](https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/) (30 March 2020), and [Toyota's statement](https://global.toyota/en/newsroom/corporate/32120629.html) on it
-- [JVNVU#99396686](https://jvn.jp/en/vu/JVNVU99396686/): "A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)" (30 March 2020)
-- The GitHub projects in [related](related.md)
+- Automotive Grade Linux. (n.d.-a). *Automotive Grade Linux*. Retrieved November 24, 2026, from https://www.automotivelinux.org/
+- Automotive Grade Linux. (n.d.-b). *Automotive Grade Linux* [GitHub organisation]. GitHub. Retrieved November 24, 2026, from https://github.com/automotive-grade-linux  
+  Used for: the organisation's own description says its main code is at gerrit.automotivelinux.org.
+- Automotive Grade Linux. (n.d.-c). *Gerrit Code Review*. Retrieved November 24, 2026, from https://gerrit.automotivelinux.org/gerrit/
+- Automotive Grade Linux. (n.d.-d). *LICENSE - agl-service-hvac - hvac service* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE
+- Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE
+- Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE
+- Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE
+- Automotive Grade Linux. (n.d.-h). *Repositories*. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/  
+  Used for: AGL's browsable index of its git repositories.
+- cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer
+- gggggggg9910. (2026). *DiPlay-Pioneer* [Source code]. GitHub. https://github.com/gggggggg9910/DiPlay-Pioneer  
+  Used for: the platform notes, https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/docs/PIONEER_HEADUNITS.md
+- JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/
+- Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
+- ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
+- profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122
+- sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research
+- shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay
+- Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/
+- Toyota Entune. (2025, March 12). In *Wikipedia*. https://en.wikipedia.org/w/index.php?title=Toyota_Entune&oldid=1280150750  
+  Used for: the revision behind https://en.wikipedia.org/wiki/Toyota_Entune
+- Toyota Motor Corporation. (2020, March 30). *Toyota acknowledges Tencent Keen Security Lab's initiatives for improving automotive cybersecurity* [Press release]. https://global.toyota/en/newsroom/corporate/32120629.html  
+  Used for: Toyota's statement on Keen Security Lab's assessment.
+- *Tuning Entune: Exploiting hidden features of your car's computer* [Listing of a talk at Texas Cyber Summit 2019]. (n.d.). infocondb.org. https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer  
+  Used for: the talk's listing. The page timed out when opened, so whether slides or a video exist is unknown.
 
 ## FCC filings
 
 Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit.
 
-- [AJDK099](https://fccid.io/AJDK099), [AJDK101](https://fccid.io/AJDK101), [AJDK102](https://fccid.io/AJDK102) and [AJDK104](https://fccid.io/AJDK104), all Pioneer Corporation
-- The [internal photos](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) for AJDK102, page 2
-- [Pioneer's other filings](https://fccid.io/AJD), for the dates
+- fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 24, 2026, from https://fccid.io/AJD  
+  Used for: Pioneer's other filings, for the dates.
+- Pioneer Corporation. (2016, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
+- Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101
+- Pioneer Corporation. (2017b, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
+- Pioneer Corporation. (2017c, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
+- Pioneer Corporation. (2018, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
+  Used for: the internal photos for AJDK102, page 2.
 
 ## A real unit
 
 - One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
 - Photos of one 2020 Corolla's Software Update and Model Information screens, 24 Nov 2026. The photos aren't in this repo.
+- The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
