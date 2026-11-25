@@ -65,7 +65,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Not affiliated, not legal advice, your car your risk, and what's in here and what isn't |
 | [`LEGAL.md`](LEGAL.md) | The licences on this repo's own files, the head unit's open source parts and the projects the notes link to, and the trademarks they name |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`AI_POLICY.md`](AI_POLICY.md), [`SECURITY.md`](SECURITY.md) | How to help, how AI is used here, and where privacy or security problems go |
-| [`ROADMAP.md`](ROADMAP.md), [`CHANGELOG.md`](CHANGELOG.md) | What's being looked into next, and what changed when |
+| [`ROADMAP.md`](ROADMAP.md), [`MILESTONES.md`](MILESTONES.md), [`CHANGELOG.md`](CHANGELOG.md) | What's being looked into next, the checkpoints reached and next, and what changed when |
 
 ## Open questions
 

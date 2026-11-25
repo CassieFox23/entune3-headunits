@@ -1,6 +1,6 @@
 # Roadmap
 
-What these notes are for, what's being looked into next, and what isn't coming. What changed, and when, is in [CHANGELOG.md](CHANGELOG.md). Nothing here has a date. It's a hobby project.
+What these notes are for, what's being looked into next, and what isn't coming. The checkpoints reached and next are in [MILESTONES.md](MILESTONES.md). What changed, and when, is in [CHANGELOG.md](CHANGELOG.md). Nothing here has a date. It's a hobby project.
 
 ## Aims
 

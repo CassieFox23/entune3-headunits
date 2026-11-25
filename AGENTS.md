@@ -12,7 +12,7 @@ These are notes, not code. Nothing here builds or runs.
 | `docs/*.md` | one page per subject: `identify`, `updates`, `software`, `software-information`, `chips`, `related`, `rights`, `diagrams`, and `sources`, the reference list every page cites |
 | `docs/diagrams/` | each diagram as an explorable `.html` file with a `.png` beside it |
 | `out/` | git-ignored work folders for the diagrams; never committed |
-| `DISCLAIMER.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, `CHANGELOG.md` | the repo's own rules and history |
+| `DISCLAIMER.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md`, `MILESTONES.md`, `CHANGELOG.md` | the repo's own rules and history |
 
 ## Rules
 

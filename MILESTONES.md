@@ -1,0 +1,40 @@
+# Milestones
+
+Checkpoints in the research and in the notes: the ones reached, and the ones next. Each links to the page that backs it, and says what that page says, hedges included. [ROADMAP.md](ROADMAP.md) is what's being looked into and what isn't coming. [CHANGELOG.md](CHANGELOG.md) is what changed, and when. Nothing here has a date. It's a hobby project.
+
+## Reached
+
+### The information
+
+- **Which unit is which.** The first eight characters of a Model ID give the tier, as the bulletins pair them. The file names also point to who built the unit, but that's a pattern seen across the bulletins, not something Toyota states ([what the ID means](docs/identify.md#what-the-id-means), [who built it](docs/identify.md#who-built-it)).
+- **Model ID tables.** The 2020 and 2021 Corolla, the Corolla Hatchback, the 2019 RAV4 and the other models in Toyota's bulletins on NHTSA's site ([identify](docs/identify.md#other-models)).
+- **How an owner updates one.** The owner portal, the dealer route, the steps in the car and the bulletins' warnings ([updates](docs/updates.md#the-owner-portal)).
+- **One real install.** A 2020 Corolla's Audio unit, updated from a USB stick, from 1005 to 1010 ([updates](docs/updates.md#installing-it-on-a-real-unit)).
+- **What one unit's own screen lists.** The open source parts on its Software Information screen. It's a partial reading, from a video ([software-information](docs/software-information.md)).
+- **What the licences and the law say.** What the open source licences, Toyota's own licence and the US law on digital locks each say an owner can and can't do. It isn't legal advice ([rights](docs/rights.md#at-a-glance), [DISCLAIMER.md](DISCLAIMER.md)).
+- **Toyota's end of life.** A search found no official end-of-life notice for the head unit itself. What Toyota retired is the online services ([updates](docs/updates.md#toyotas-sunset-notices)).
+- **Every source in one list.** An APA 7 reference list, each entry with the UTC time it was read ([sources](docs/sources.md)).
+
+### The research
+
+- **The Audio update file, part by part.** The header is read byte by byte, and the voice data is plain. The bootloader, kernel and system look encrypted, and nothing tried opens them ([updates](docs/updates.md#inside-one-update-file)).
+- **The navigation update file's outer layer.** A 32-byte repeating XOR, undone in one pass. What's under it isn't identified: it may be KIWI ([the XOR](docs/updates.md#its-payload-is-a-repeating-key-xor), [what's under it](docs/updates.md#under-the-xor-what-the-data-looks-like)).
+- **Pioneer's source release, read.** Four boards on Renesas R-Car Gen2 chips, kernel 3.10, a Yocto Project build and no AGL layer. That doesn't rule out AGL code elsewhere in the shipped system ([software](docs/software.md#pioneers-source-release)).
+- **A probable board for the Corolla's Audio unit.** Probably Pioneer's Dione, going by the kernel's size in its update file and a processor marked `7794` in the FCC photos of a unit with the same part number. That isn't proof ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
+- **The chips and which manuals are open.** What each chip maker's documents say, and which of them are public ([chips](docs/chips.md#whats-open-and-what-isnt)).
+- **What others have done.** A security lab's teardown of a related Lexus unit, and other projects on Toyota firmware, Pioneer's aftermarket units and other brands' head units ([software](docs/software.md#inside-a-related-unit), [related](docs/related.md)).
+
+## Next
+
+### The research
+
+- **Confirm or rule out Dione**, with a boot log or a chip marking on the car's own unit ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
+- **Settle the Audio unit's system image.** Is it encrypted, and is it signed? Every test points to encryption, but that isn't proof ([updates](docs/updates.md#inside-one-update-file)).
+- **Open the apps half of Pioneer's source release.** `App.zip` hasn't been opened ([software](docs/software.md#pioneers-source-release)).
+- **Identify what's under the navigation file's XOR** ([updates](docs/updates.md#under-the-xor-what-the-data-looks-like)).
+- **Find the source for the Panasonic and Denso-Ten units**, if it's public ([software](docs/software.md#open-source-notices)).
+
+### The information
+
+- **Open the bulletins the sweep found.** Some Entune 3.0-era bulletins weren't read ([sources](docs/sources.md#the-flat-file-sweep)).
+- **Fill in the Software Information list.** Some licences and versions are still missing ([software-information](docs/software-information.md#filling-in-the-gaps)).
