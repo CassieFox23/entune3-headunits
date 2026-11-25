@@ -62,6 +62,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `LEGAL.md`: R-Car is searched in TMview. Renesas holds it at the EU office and in the UK, India and China, so the line calls it a Renesas trademark again and keeps the cancelled US record. RZ/G is still unsearched.
 - The Model IDs form asks three more things, each required: whether the unit is the one the car was built with, which country the car was sold in, and the date of the reading. The first two have a "Not sure" choice.
 - `CONTRIBUTING.md` and the three Discussions forms name more things to leave out of a post: serial numbers, Bluetooth and Wi-Fi addresses, hotspot names and passwords, and the names of paired phones, beside the VIN and the number plate.
+- `SECURITY.md` says where a flaw can be sent, maker by maker, as far as a look on 25 Nov found: a HackerOne address for Toyota from a 2023 news story (the page itself wasn't read), Pioneer's report page, the CVE Program's entry for Panasonic, and none found for Denso or Denso-Ten. Seven sources are added, and Pioneer's two undated entries are now `n.d.-a` and `n.d.-b`.
 
 ### Fixed
 
