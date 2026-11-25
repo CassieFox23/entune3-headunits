@@ -244,7 +244,8 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 01:50 UTC, through GitHub's API.
 - *Source Code_CCU_2022.zip* [Source code archive]. (n.d.-b). Saved by hand; the page it came from and its address weren't stated.  
   Read 2026-11-25 19:58 UTC, by its file list. 731,663,227 bytes, 193 entries, SHA-256 `1086f05c2487f0ee57e3fddf16a9e5c4c617042295262f44c64d5fde63aeabb6`, `unzip -t` clean. Used for: its folders and file names. Never run, and not in this repo.
-- *sourcecode_to16001_00.zip* [Source code archive]. (n.d.-c). Saved by hand; the page it came from and its address weren't stated. Its name matches [DENSO's `sourcecode_to…` archives](sources.md#other-pages).  
+- *sourcecode_to16001_00.zip* [Source code archive]. (n.d.-c). Retrieved November 25, 2026, from https://www.denso.com/global/en/-/media/Global/opensource/ivi/toyota/navi_2016model_us/files/sourcecode_to16001_00.zip  
+  The address is the one the browser's download list gave, supplied by hand (it carried a `rev` and a `hash` in its query, left off here); it wasn't fetched here, and which page section links to it isn't stated.
   Read 2026-11-25 19:58 UTC, by its file list, and at 19:59 UTC a search of its RPMs' specs, patches and small source files for Toyota, Lexus, Entune and DENSO. 370,151,876 bytes, 117 entries, SHA-256 `55efb9b139e039eb326df0ed317551322142e1923388eb7b5f2700dc4425774a`, `unzip -t` clean. Used for: its contents, and the kernel RPM's spec and patch names. Never run, and not in this repo.
 - Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/  
   Read 2026-11-25 03:34 UTC.
