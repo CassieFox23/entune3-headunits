@@ -34,7 +34,7 @@ Three things to know:
 
 - On the newer `19` units, a `1` doesn't always mean Audio Plus. [T-SB-0025-21](sources.md#bulletins) gives "Audio w/XM" units a `19TDT1NA` ID too.
 - The Panasonic bulletins label the `17TDT…` file **DCU** and the `17TMT2NA` file **MEU** ([T-SB-0161-19 Rev1](sources.md#bulletins)). The bulletins don't spell the letters out. Keen Security Lab's write-up of a 2017 Lexus head unit does: the DCU is the Display Control Unit, the main unit, and the MEU is the Multimedia Extension Unit, which supplies map data ([software](software.md#inside-a-related-unit)).
-- The `17` may be the platform's year. A Japanese advisory calls these "2017 Model Year DCUs" ([JVNVU#99396686](sources.md#other-pages)), and Pioneer's FCC names for its units are D172, D172G and D172G5 ([FCC IDs](#fcc-ids)). Nothing read here says so outright.
+- The `17` may be the platform's year. A Japanese advisory calls these "2017 Model Year DCUs" ([JVNVU#99396686](sources.md#other-pages)), and Pioneer's FCC names for its units are D172, D172G and D172G5 ([FCC IDs](#fcc-ids)). Pioneer's source for these boards has a kernel option named "17CY opening feature" and a comment about a "17CY" quick boot ([software](software.md#what-tells-the-four-boards-apart)). Nothing read here says outright what the `17` stands for.
 
 ### Who built it
 
@@ -165,7 +165,7 @@ The label on the unit itself would settle it, but that's behind the dash.
 
 The printed manual in that same car is a different one, OM12L73U. A search on 24 Nov 2026 didn't find it online. Its Toyota Entune chapter (chapter 9, page 220) has a Certification box too, but for another part. It reads `FCC ID: LHJ-TVN`, which fccid.io lists as a Continental module with multi-band LTE and WCDMA. So that box is for the cellular module (DCM), not the head unit. The head unit's own box in that manual hasn't been found yet.
 
-The [internal photos](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) for `AJDK102` show the main board: one large processor with smaller chips around it, and a shielded radio module. The chip markings couldn't be read in the copy looked at here.
+The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, what look like two memory chips above it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The chip markings can't be read. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels, with the whole board in frame.
 
 ## Telling them apart by eye
 

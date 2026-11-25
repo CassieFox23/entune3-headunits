@@ -73,7 +73,9 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE
 - Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE
 - Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE
-- Automotive Grade Linux. (n.d.-h). *Repositories*. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/  
+- Automotive Grade Linux. (n.d.-h). *Platform*. AGL Documentation. Retrieved November 25, 2026, from https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/  
+  Used for: the Security Blueprint names Smack as AGL's mandatory access control layer. The page is from the Quillback release's documentation.
+- Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/  
   Used for: AGL's browsable index of its git repositories.
 - cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer
 - gggggggg9910. (2026). *DiPlay-Pioneer* [Source code]. GitHub. https://github.com/gggggggg9910/DiPlay-Pioneer  
@@ -88,7 +90,7 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 24, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
   Used for: the address on the head unit's Software Information screen, which the screen gives as `http://www.oss-pioneer.com/car2/nt/0003/`.
 - Pioneer Corporation. (2019, August 1). *Car Navigation source code: GPL/LGPL source code* [Source code]. https://www.oss-pioneer.com/car2/nt/0003/files/index.html  
-  Used for: the file list. It has a "Version 1.000 or later" set dated Jul 1, 2018 and a "Version 2.000 or later" set dated Aug 1, 2019. Read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`.
+  Used for: the file list. It has a "Version 1.000 or later" set dated Jul 1, 2018 and a "Version 2.000 or later" set dated Aug 1, 2019. Read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again on 25 Nov 2026, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read on 25 Nov 2026.
 - profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122
 - RUVDS.com. (2020, July 30). *Как расшифровать прошивку автомобиля в неизвестном формате* [How to decrypt a car's firmware in an unknown format]. Habr. https://habr.com/ru/companies/ruvds/articles/513036/  
   Used for: the reverse-engineered obfuscation and LZF compression on a Toyota ECU calibration file. The page's metadata doesn't name an individual author. Read 25 Nov 2026.
@@ -113,7 +115,9 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - Pioneer Corporation. (2016, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
 - Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101
 - Pioneer Corporation. (2017b, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
-- Pioneer Corporation. (2017c, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
+- Pioneer Corporation. (2017c, August 7). *Internal photos, FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838  
+  Used for: the internal photos for AJDK101, page 2.
+- Pioneer Corporation. (2017d, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
 - Pioneer Corporation. (2018, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
   Used for: the internal photos for AJDK102, page 2.
 
