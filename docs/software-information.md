@@ -13,19 +13,19 @@ The screen is one long scroll. It was read by OCR from a two-minute video of it,
 
 ## The parts it names
 
-In the order they scroll past. "Not read" means the OCR didn't get it, not that the screen leaves it out.
+In the order they scroll past. "Not read" means the OCR didn't get it, not that the screen leaves it out. Where a part has a clear upstream home, its name links to it (first time it appears); vendor-internal, proprietary and unreadable parts aren't linked.
 
 | Part, as shown | Version shown | Licence shown | Copyright line, in part |
 |---|---|---|---|
-| Avahi | 0.6 | LGPL v2.1 (unsure, few clean frames) | the Avahi developers |
-| libwebsockets | | LGPL v2.1 (unsure) | Andy Green |
-| libusb | | LGPL v2.1 | Johannes Erdfelt |
-| libmtp | 1.1.8 | LGPL v2.1 (unsure, one frame) | Linus Walleij |
-| libfuse | 2.9.3 | LGPL v2.1 | Miklos Szeredi |
+| [Avahi](https://www.avahi.org) | 0.6 | LGPL v2.1 (unsure, few clean frames) | the Avahi developers |
+| [libwebsockets](https://libwebsockets.org) | | LGPL v2.1 (unsure) | Andy Green |
+| [libusb](https://libusb.info) | | LGPL v2.1 | Johannes Erdfelt |
+| [libmtp](https://libmtp.sourceforge.net) | 1.1.8 | LGPL v2.1 (unsure, one frame) | Linus Walleij |
+| [libfuse](https://github.com/libfuse/libfuse) | 2.9.3 | LGPL v2.1 | Miklos Szeredi |
 | simple-mtpfs | | not read | |
-| U-Boot | 2013.01 | GPLv2 | Wolfgang Denk, DENX Software Engineering |
+| [U-Boot](https://www.u-boot.org) | 2013.01 | GPLv2 | Wolfgang Denk, DENX Software Engineering |
 | dhd | | GPLv2 | Broadcom Corporation |
-| linux kernel | 3.10 | GPLv2 (unsure, one frame) | Linus, the rest not read |
+| [linux kernel](https://www.kernel.org) | 3.10 | GPLv2 (unsure, one frame) | Linus, the rest not read |
 | fdpm | | GPLv2 | Renesas Electronics Corporation |
 | s3ctl | | GPLv2 | Renesas Electronics Corporation |
 | mmngr | | GPLv2 | Renesas Electronics Corporation |
@@ -33,39 +33,39 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | vspm | | GPLv2 | Renesas |
 | sliptty | | GPLv2 | PIONEER CORPORATION, 2015 |
 | SGX Embedded Systems DDK | | GPLv2 | Imagination Technologies Ltd. |
-| alsa-lib | 1.0.27.2 | LGPL v2.1 | Abramo Bagnara |
+| [alsa-lib](https://www.alsa-project.org) | 1.0.27.2 | LGPL v2.1 | Abramo Bagnara |
 | libmemcpy | | LGPL v2.1 | Free Software Foundation |
-| util-linux | | LGPL v2.1 | Theodore Ts'o |
-| faad2 | | GPLv2 | M. Bakker, Nero AG |
-| libdaemon | | LGPL v2.1 | |
+| [util-linux](https://github.com/util-linux/util-linux) | | LGPL v2.1 | Theodore Ts'o |
+| [faad2](https://github.com/knik0/faad2) | | GPLv2 | M. Bakker, Nero AG |
+| [libdaemon](http://0pointer.de/lennart/projects/libdaemon/) | | LGPL v2.1 | |
 | mwatp | | LGPL v2.1 | Discretix Technologies Ltd. |
 | libusb-compat | | LGPL v2.1 | Johannes Erdfelt |
 | eglibc | | LGPL v2.1 | Free Software Foundation |
 | libcap | | GPLv2 | Andrew G Morgan |
-| ladspa.h | 1.1 (unsure) | LGPL v2.1 | Richard W.E. Furse and others |
-| glib | 2.38.2 | LGPL v2.0 | a long list of names |
+| [ladspa.h](https://www.ladspa.org) | 1.1 (unsure) | LGPL v2.1 | Richard W.E. Furse and others |
+| [glib](https://www.gtk.org) | 2.38.2 | LGPL v2.0 | a long list of names |
 | libusb | 1.0.9 | LGPL v2.1 or later | Daniel Drake and others |
 | udev | 1.8.2 as read (unsure) | GPLv2 | Kay Sievers |
 | media-ctl | | GPLv2 or later | Ideas on board SPRL |
-| iptables | 1.4.21 | not read | the netfilter coreteam |
-| iproute2 | 3.17.0 | GPLv2 | |
-| TagLib | 1.9.1 | LGPL v2.0 | Scott Wheeler |
-| libsndfile | 1.0.25 | LGPL v2.1 | Erik de Castro Lopo |
-| gstreamer | 1.2.3, marked "Vendor (Renesas)" | LGPL v2.0 | Wim Taymans and others |
-| pulseaudio | 5.0 | LGPL v2.1 | a long list of names |
+| [iptables](https://www.netfilter.org) | 1.4.21 | not read | the netfilter coreteam |
+| [iproute2](https://wiki.linuxfoundation.org/networking/iproute2) | 3.17.0 | GPLv2 | |
+| [TagLib](https://taglib.org) | 1.9.1 | LGPL v2.0 | Scott Wheeler |
+| [libsndfile](https://libsndfile.github.io/libsndfile/) | 1.0.25 | LGPL v2.1 | Erik de Castro Lopo |
+| [gstreamer](https://gstreamer.freedesktop.org) | 1.2.3, marked "Vendor (Renesas)" | LGPL v2.0 | Wim Taymans and others |
+| [pulseaudio](https://wiki.freedesktop.org/www/Software/PulseAudio/) | 5.0 | LGPL v2.1 | a long list of names |
 | Avahi | 0.6.31-r11.1 (unsure of the ending) | LGPL v2.1 | |
 | libdaemon | 0.14 | LGPL v2.1 | Lennart Poettering |
 | xdg_mime | chrome-38 | LGPL v2.0 | Lawrence E. Rosen |
-| ffmpeg | chrome-38 | LGPL v2.1 | The Chromium Authors |
+| [ffmpeg](https://ffmpeg.org) | chrome-38 | LGPL v2.1 | The Chromium Authors |
 | npapi | chrome-38 | LGPL v2.1 | |
 | libusb | 1.0 | LGPL v2.1 | Daniel Drake and others |
-| qt | 5.4.2 | LGPL v2.1 | Digia Plc |
-| libdatrie | 0.2.8 | LGPL v2.1 | Theppitak Karoonboonyanan |
-| libthai | 0.1.21 | LGPL v2.1 | |
-| libnl (read as `libni`) | 3.2.21 | LGPL v2.1 | Thomas Graf |
-| qrencode | 3.4.4 | LGPL v2.1 or later | Kentaro Fukuchi |
-| soxr | 0.1.2 | LGPL, version not read | |
-| libsoup | 2.45.3 | LGPL, version not read | Collabora Ltd. and others |
+| [qt](https://www.qt.io) | 5.4.2 | LGPL v2.1 | Digia Plc |
+| [libdatrie](https://github.com/tlwg/libdatrie) | 0.2.8 | LGPL v2.1 | Theppitak Karoonboonyanan |
+| [libthai](https://linux.thai.net/projects/libthai/) | 0.1.21 | LGPL v2.1 | |
+| [libnl](https://www.infradead.org/~tgr/libnl/) (read as `libni`) | 3.2.21 | LGPL v2.1 | Thomas Graf |
+| [qrencode](https://github.com/fukuchi/libqrencode) | 3.4.4 | LGPL v2.1 or later | Kentaro Fukuchi |
+| [soxr](https://sourceforge.net/projects/soxr/) | 0.1.2 | LGPL, version not read | |
+| [libsoup](https://wiki.gnome.org/Projects/libsoup) | 2.45.3 | LGPL, version not read | Collabora Ltd. and others |
 | a Thai font file, `THSarabun Bold_20160719_1505.ttf` | | GPLv2, if the line after it belongs to this entry | Thai government bodies, then PIONEER CORPORATION, 2016 |
 | xtensa proxy-driver | | GPLv2 (unsure, first letter cut in every frame) | Tensilica |
 
