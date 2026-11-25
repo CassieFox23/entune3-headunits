@@ -23,7 +23,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 
 | Path | What it is |
 |---|---|
-| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla, Corolla Hatchback and 2019 RAV4, and Pioneer's FCC IDs |
+| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla and fourteen other models, and Pioneer's FCC IDs |
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside one update file, and one real install |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |

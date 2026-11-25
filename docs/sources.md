@@ -1,6 +1,6 @@
 # Sources
 
-Everything here was opened on 24 Nov 2026, unless its entry says otherwise. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist.
+Everything here was opened on 24 Nov 2026, unless its entry says otherwise. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`, and on 25 Nov 2026 the list was checked against NHTSA's own files ([the flat-file sweep](#the-flat-file-sweep)).
 
 ## Bulletins
 
@@ -28,11 +28,13 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Covers: Pioneer. 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20. Revision notice dated 28 May 2019.
 - Toyota Motor Sales, USA. (2019e, October 16). *Entune Audio head unit software update (Denso-Ten)* (Technical Service Bulletin T-SB-0146-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf  
   Covers: Denso-Ten. Includes Tundra Audio Plus.
-- Toyota Motor Sales, USA. (2019f, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf  
+- Toyota Motor Sales, USA. (2019f, October 16). *Audio head unit software update (Denso-Ten)* (Technical Service Bulletin T-SB-0146-19 Rev2). https://static.nhtsa.gov/odi/tsbs/2021/MC-10187274-9999.pdf  
+  Covers: Denso-Ten. 2020–2021 Highlander, Highlander HV, RAV4, RAV4 HV, Tundra. Revision notice dated 5 Jan 2021. Opened 25 Nov 2026.
+- Toyota Motor Sales, USA. (2019g, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf  
   Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20.
-- Toyota Motor Sales, USA. (2019g, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf  
+- Toyota Motor Sales, USA. (2019h, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf  
   Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20. Revision notice dated 15 Jan 2020.
-- Toyota Motor Sales, USA. (2019h, November 20). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0161-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf  
+- Toyota Motor Sales, USA. (2019i, November 20). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0161-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf  
   Covers: Panasonic. 2020 4Runner, Camry, Camry HV, Sequoia, Tundra. Revision notice dated 13 Jan 2020.
 - Toyota Motor Sales, USA. (2020a, May 1). *Multimedia system enhancements - Phase 3 (Pioneer)* (Technical Service Bulletin T-SB-0044-20). https://static.nhtsa.gov/odi/tsbs/2020/MC-10176281-9999.pdf  
   Covers: Pioneer. 2018 Camry, Sienna: the "Phase 3" reformat.
@@ -42,8 +44,28 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Covers: Pioneer. 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna. Revised 19 May 2021.
 - Toyota Motor Sales, USA. (2021a, May 3). *Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0025-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10198104-9999.pdf  
   Covers: Pioneer. 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime.
-- Toyota Motor Sales, USA. (2021b, July 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0053-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf  
+- Toyota Motor Sales, USA. (2021b, June 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0043-21 Rev1). https://static.nhtsa.gov/odi/tsbs/2022/MC-10207940-9999.pdf  
+  Covers: Panasonic. 2020–2022 4Runner, Camry, Camry HV, Highlander, Highlander HV, Sequoia; 2021–2022 Sienna HV, Venza HV; 2020–2021 Tundra. Replaces T-SB-0066-20. Revision notice dated 7 Jan 2022. Opened 25 Nov 2026.
+- Toyota Motor Sales, USA. (2021c, July 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0053-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf  
   Covers: Panasonic. Camry, Sienna.
+
+### The flat-file sweep
+
+NHTSA publishes every manufacturer communication it receives as tab-separated files, in five-year pieces. On 25 Nov 2026 the 2015–2019 and 2020–2024 pieces were read (about 4.5 million lines) and filtered to Toyota entries that mention Entune, a head unit, multimedia, Audio Plus, navigation software, CarPlay or Android Auto. That left 271 communications from 2012 to 2024, and 73 of them are about a software update, Phase 3 or Entune 3.0.
+
+The ones for Entune 3.0-era units that weren't opened, going by the file's own summaries:
+
+- T-SB-0235-17, then T-SB-0068-18 in its place: setting up Entune App Suite Connect on Entune 3.0 units.
+- T-SB-0233-17 Rev1: 2018 Camry and Sienna.
+- T-SB-0285-17, with two revisions: 2018 Camry Audio Plus and Premium Audio.
+- T-SB-0074-18, with one revision: 2018 Sienna Audio Plus.
+- T-SB-0039-19, with one revision: 2019 RAV4 and Sienna Audio Plus and Premium Audio.
+- T-SB-0053-19 and T-SB-0057-19: the Phase 3 update for Audio Plus and for Premium Audio.
+- T-SB-0066-20, with two revisions: 2020–2021 Audio Plus and Premium Audio. T-SB-0043-21 replaced it.
+- T-SB-0236-17, then T-SB-0031-20 in its place: Prius Prime Premium Audio, titled "(Denso)".
+- Five tech tips: T-TT-0460-17, T-TT-0467-17, T-TT-0470-17, T-TT-0566-19 and T-TT-0618-20.
+
+A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>-9999.pdf`.
 
 ## Toyota pages
 
@@ -104,6 +126,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes. Read 25 Nov 2026.
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
+- National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
+  Used for: the flat-file sweep of Toyota's head unit bulletins. The field layout is at https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS.txt
 - optskug. (2026). *openpilot/etc. on Toyota/Lexus/Subaru with TSK/ECU Security Key/SecOC* [Source code]. GitHub. https://github.com/optskug/docs  
   Used for: the SecOC / ECU Security Key notes, including that the control-ECU protection is authentication rather than encryption. Read 25 Nov 2026.
 - Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 24, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  

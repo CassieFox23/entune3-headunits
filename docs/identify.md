@@ -29,6 +29,7 @@ The first eight characters give the tier. This is how the bulletins pair IDs wit
 | `19TDT0NA` | Audio (the 2020–2021 units in T-SB-0025-21) |
 | `19TDT1NA` | Audio **with SiriusXM**, or Audio Plus |
 | `19TDT2NA` | Premium Audio |
+| `17TDTENA` and `17TMTENA` | Premium Audio with the 12.3-inch screen, in the Highlander and Venza ([other models](#panasonic-2020-to-2022)) |
 
 Three things to know:
 
@@ -136,7 +137,92 @@ From [T-SB-0071-20 Rev1](sources.md#bulletins), Audio only:
 
 ## Other models
 
-The same bulletins cover the Avalon, C-HR, Camry, Highlander, Prius, RAV4 Prime, Sequoia, Sienna, Tacoma, Tundra and 4Runner. Those tables aren't copied here yet. In a few of them the PDF's layout makes it unclear which row belongs to which model, so check the bulletin itself. They're listed in [sources](sources.md#bulletins).
+Read on 25 Nov 2026 from the bulletins' own tables. Those tables merge cells down the page, so each one was read off an image of the page and the file names checked against the PDF's text. A Model ID is the part of the file name before the underscore.
+
+### Pioneer, the `17…` units
+
+From [T-SB-0071-20 Rev1](sources.md#bulletins). Audio files end `_1010`, Audio Plus and Premium Audio files `_1101`.
+
+| Model | Years | Head unit | Model ID | Notes |
+|---|---|---|---|---|
+| Avalon, Avalon HV | 2019–2020 | Audio Plus | `17TDT1NA-EA04` | hybrid |
+| | | Audio Plus | `17TDT1NA-EA14` | gas |
+| | | Premium Audio | `17TDT2NA-EA04` | "HV" in the bulletin |
+| | | Premium Audio | `17TDT2NA-EA14` | also "HV" in the bulletin |
+| | | Premium Audio | `17TMT2NA-DA01` | the second file |
+| Sienna | 2018–2020 | Audio | `17TDT0NA-EA0C` | with DCM |
+| | | Audio | `17TDT0NA-EA2C` | without DCM |
+| Camry, Camry HV | 2018–2019 | Audio | `17TDT0NA-EA0D` | with DCM |
+| | | Audio | `17TDT0NA-EA4D` | without DCM |
+| C-HR | 2019 | Audio | `17TDT0NA-EA07` | |
+| | | Audio Plus | `17TDT1NA-EA07` | |
+| | | Premium Audio | `17TDT2NA-EA07` and `17TMT2NA-DA01` | two files |
+| Prius | 2020 | Audio | `17TDT0NA-EAA0` | |
+
+The first Pioneer bulletins gave the 2018 Camry's Audio unit a different ID, `17TDT0NA-EA00` ([updates](updates.md#inside-one-update-file)).
+
+### Pioneer, the `19…` units
+
+From [T-SB-0025-21](sources.md#bulletins). Every file ends `_1785`. Premium Audio units also take `17TMT2NA-DA50_0041`.
+
+| Model | Years | Audio | Audio with SiriusXM | Audio Plus | Premium Audio |
+|---|---|---|---|---|---|
+| 4Runner | 2020–2021 | `19TDT0NA-EA0E` | `19TDT1NA-EA0E` | | |
+| Avalon, Avalon HV | 2021 | | | `19TDT1NA-EAPC` | `19TDT2NA-EAPA` |
+| C-HR | 2020–2021 | `19TDT0NA-EA0R` | `19TDT1NA-EA0S`, `19TDT1NA-EA0R` | | |
+| Camry, Camry HV | 2020 | `19TDT0NA-EA0P` | `19TDT1NA-EA0P` | | |
+| Camry, Camry HV | 2021 | `19TDT0NA-EAPC` | `19TDT1NA-EAPG` | | |
+| Highlander, Highlander HV | 2020–2021 | `19TDT0NA-EA09` | `19TDT1NA-EA09` | | |
+| Prius | 2021 | `19TDT0NA-EAPC` | `19TDT1NA-EAPG` | | |
+| RAV4, RAV4 HV | 2020–2021 | `19TDT0NA-EAP1` | `19TDT1NA-EAP1` | | |
+| RAV4 Prime | 2021 | `19TDT0NA-EAPA` | `19TDT1NA-EAPA` | | |
+| Tacoma | 2020–2021 | `19TDT0NA-EA0B`, `19TDT1NA-EAPE` | `19TDT1NA-EA1B` | | `19TDT2NA-EA0B`; with JBL, `19TDT2NA-EA1B` |
+| Tundra | 2020–2021 | `19TDT0NA-EA0F` | `19TDT1NA-EA0F` | | |
+
+The Tacoma's second Audio file is printed as `19TDT1NA-EAPE`, in the Audio row. The 2021 Camry and the 2021 Prius share their IDs.
+
+### Panasonic, 2020 to 2022
+
+From [T-SB-0043-21 Rev1](sources.md#bulletins). Every file ends `_0066`. The years are from the bulletin's applicability box.
+
+| Model | Years | Head unit | DCU | MEU |
+|---|---|---|---|---|
+| 4Runner | 2020–2022 | Audio Plus | `17TDT1NA-DA30` | |
+| | | Premium Audio | `17TDT2NA-DA30` | `17TMT2NA-DA50` |
+| Camry, Camry HV | 2020–2022 | Audio Plus | `17TDT1NA-DA30`, `17TDT1NA-DA35` | |
+| | | Premium Audio | `17TDT2NA-DA30`, `17TDT2NA-DA35` | `17TMT2NA-DA50` |
+| Highlander, Highlander HV | 2020–2022 | Premium Audio, 12.3-inch screen | `17TDTENA-DA30` | `17TMTENA-DA50` |
+| Sequoia | 2020–2022 | Audio Plus | `17TDT1NA-DA30` | |
+| | | Premium Audio | `17TDT2NA-DA30` | `17TMT2NA-DA50` |
+| Tundra | 2020–2021 | Premium Audio | `17TDT2NA-DA30` | `17TMT2NA-DA50` |
+| Venza HV | 2021–2022 | Premium Audio, 12.3-inch screen | `17TDTENA-DA50` | `17TMTENA-DA53` |
+| Sienna HV | 2021–2022 | Premium Audio | `17TDT2NA-DA55` | `17TMT2NA-DA50` |
+
+One ID serves several models here: `17TDT1NA-DA30` is the Audio Plus unit in the 4Runner, the Camry and the Sequoia.
+
+### Panasonic, 2018 to 2020
+
+From [T-SB-0053-21](sources.md#bulletins), for the 2018–2019 Camry and Camry HV and the 2018–2020 Sienna.
+
+| Model | Head unit | DCU | MEU |
+|---|---|---|---|
+| Camry, Camry HV | Entune 3.0 Audio Plus | `17TDT1NA-DA01_0055` | |
+| Camry, Camry HV, Sienna | Entune 3.0 Premium Audio | `17TDT2NA-DA01_0055` | `17TMT2NA-DA01_0035`, `17TMT2NA-DA02_0055` |
+
+### Denso-Ten
+
+From [T-SB-0146-19 Rev2](sources.md#bulletins), for 2020–2021 cars.
+
+| Model | Head unit | File |
+|---|---|---|
+| Tundra, RAV4, RAV4 HV, Highlander, Highlander HV | Audio Plus | `17TDT1NA-CA31_1256.kwi` |
+| RAV4, RAV4 HV, Highlander, Highlander HV | Premium Audio | `17TDT2NA-CA31_1256.kwi` |
+
+### What the tables show
+
+- **One model can have three makers.** The 2020 Tundra's Audio unit is Pioneer's, its Audio Plus unit is Denso-Ten's, and its Premium Audio unit is Panasonic's.
+- **Audio is always Pioneer** in these bulletins. Audio Plus and Premium Audio are Pioneer's in some cars (Avalon, C-HR, the Corollas) and Panasonic's or Denso-Ten's in others.
+- More bulletins exist than were opened. They're listed in [sources](sources.md#the-flat-file-sweep).
 
 ## FCC IDs
 
