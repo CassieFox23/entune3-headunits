@@ -77,18 +77,18 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 
 ## Trademarks
 
-- Toyota and Lexus are trademarks of Toyota Motor Corporation. Entune is the name Toyota gave these systems, and Toyota filed it as a US trademark in 2010; whether that filing is still live wasn't checked.
+- Toyota and Lexus are trademarks of Toyota Motor Corporation. Entune is the name Toyota gave these systems. Toyota applied for it as a US trademark in 2010, and the one registration read here was cancelled on 12 August 2022, when the filing that keeps a registration alive wasn't made. No register was searched for the name, so other records may exist.
 - Pioneer is a trademark of Pioneer Corporation.
 - Panasonic is a trademark of Panasonic Holdings Corporation.
 - DENSO is a trademark of DENSO Corporation.
-- Renesas, R-Car and RZ/G are trademarks of Renesas Electronics Corporation.
-- NXP and i.MX are trademarks of NXP B.V.
+- Renesas is a trademark of Renesas Electronics Corporation. R-Car and RZ/G are its product names. The one US registration of R-Car read here was cancelled on 17 October 2025, and nothing was read for RZ/G. No register was searched by name for either.
+- NXP is a trademark of NXP B.V. i.MX is its product name. The one US application for I.MX read here was abandoned on 3 September 2024, and NXP's own list of its marks, which it calls "not comprehensive", doesn't name it. No register was searched by name.
 - Arm and Cortex are trademarks of Arm Limited.
 - Apple CarPlay is a trademark of Apple Inc.
-- Android and Android Auto are trademarks of Google LLC.
-- Amazon and Alexa are trademarks of Amazon.com, Inc. or its affiliates.
-- Linux is the registered trademark of Linus Torvalds in the U.S. and other countries.
-- Automotive Grade Linux and Yocto Project are trademarks of The Linux Foundation.
+- Android is a trademark of Google LLC. Android Auto is on Google's own list of its trademarks, which it calls "illustrative, non-exhaustive".
+- Amazon and Alexa are trademarks of Amazon.com, Inc. or its affiliates. The US register lists both under Amazon Technologies, Inc.
+- Linux is the registered trademark of Linus Torvalds in the U.S. and other countries, in the wording the Linux Foundation asks for.
+- Yocto Project is a trademark of The Linux Foundation. Automotive Grade Linux is on the Foundation's own list of its registered trademarks.
 - The Bluetooth word mark is owned by the Bluetooth SIG, Inc.
 - Wi-Fi is a trademark of the Wi-Fi Alliance.
 - QNX is a trademark of BlackBerry Limited.
@@ -97,9 +97,9 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 - Clarion is a trademark of Faurecia Clarion Electronics Co., Ltd.
 - Faurecia is a trademark of FORVIA.
 - Telechips is a trademark of Telechips Inc.
-- Kirloskar is a mark of Kirloskar Proprietary Limited, by that company's own website. Toyota Kirloskar Motor is a trademark of Toyota Kirloskar Motor Private Limited, registered in India.
+- Kirloskar is a mark of Kirloskar Proprietary Limited, by that company's own website. Toyota Kirloskar Motor is a trademark of Toyota Kirloskar Motor Private Limited, registered in India, as a TMview search lists it.
 - Toyota Tsusho Corporation is a company name, and a red shield design is registered to it in the US. Marks with the words "Toyota Tsusho" in them have more than one owner. A TMview search on 25 Nov 2026 listed "TOYOTA TSUSHO" alone as registered in the Czech Republic to Toyota Tsusho Praha s.r.o., and "TOYOTA TSUSHO NEXTY ELECTRONICS" as registered to Toyota Jidosha Kabushiki Kaisha, which is Toyota Motor Corporation, in the US and six other places, and to Toyota Tsusho Corporation in India.
 
-The last six lines cover names in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md#toyota-head-units)). The owners of Suzuki, Clarion, Faurecia, Telechips and the shield design are as the US trademark register listed them on 25 Nov 2026, one registration each. The words "Toyota Tsusho" and "Toyota Kirloskar Motor" were searched in TMview, which lists many offices' records, India's and Japan's among them. The records, the two TMview searches and Kirloskar's page are in [sources](docs/sources.md#other-pages), and the two company pages are under [Toyota pages](docs/sources.md#toyota-pages).
+How these were checked, on 25 Nov 2026: where a line names an owner and says nothing more, that is how the US trademark register listed the mark's owner, from one record per mark, found by a web search and then read on the register. The register wasn't searched by name. It prints Toyota Motor Corporation as Toyota Jidosha Kabushiki Kaisha, and a TMview listing gives both names together. Lines that rest on something else say so: an owner's own list or website, or a TMview search, which lists many offices' records, India's and Japan's among them. The last six lines cover names in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md#toyota-head-units)). The register records are in [sources](docs/sources.md#trademark-records), the lists, searches and Kirloskar's page under [other pages](docs/sources.md#other-pages), and the two company pages under [Toyota pages](docs/sources.md#toyota-pages).
 
 Other names in these notes, of carmakers, chip and part makers, websites and projects, belong to their owners. They're used only to say what's being talked about. None of these companies made, checked or endorses this repo.
