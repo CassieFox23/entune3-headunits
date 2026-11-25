@@ -4,7 +4,7 @@ body:
     attributes:
       value: |
         Thanks for checking the notes. A correction needs a source, so the fix can cite it.
-        Please don't attach or link firmware or update files, and leave out anything personal.
+        Please don't attach or link firmware or update files, and leave out anything personal. In a photo of a label or a screen, crop out the VIN, the number plate, any serial number and any Bluetooth or Wi-Fi address.
   - type: input
     id: where
     attributes:

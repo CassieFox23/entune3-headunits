@@ -3,7 +3,7 @@ body:
     attributes:
       value: |
         Ask about these head units or the notes. Check the README's open questions first; yours may be there already.
-        For a security flaw in a car or head unit, see SECURITY.md instead. Leave out the VIN and anything personal.
+        For a security flaw in a car or head unit, see SECURITY.md instead. Leave out the VIN, serial numbers, Bluetooth and Wi-Fi addresses, and anything personal.
   - type: textarea
     id: question
     attributes:

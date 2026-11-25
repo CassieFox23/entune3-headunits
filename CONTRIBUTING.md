@@ -13,6 +13,7 @@ Each category has a short form that asks for these.
 ## Please leave out
 
 - **The VIN.** It isn't needed and it identifies the car. Crop it, the number plate and anything personal out of photos.
+- **Anything else that points at one car or one person.** A serial number, a Bluetooth or Wi-Fi address, a hotspot's name or password, and the names of paired phones. The Model ID, the software version and the Parts No. are fine to post: they name a kind of unit, not one car ([identify](docs/identify.md#seen-on-a-real-unit)).
 - **Firmware and update files.** Don't attach or link one. Quote the file name and version instead.
 - **Security problems in a car or a head unit.** See [SECURITY.md](SECURITY.md).
 

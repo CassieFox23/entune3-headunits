@@ -61,6 +61,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `LEGAL.md`: Entune is searched in TMview. Toyota's US registration is cancelled, one in Australia is live, and other owners hold the word elsewhere. The TMview searches moved into the Trademark records section of `docs/sources.md`, as one reference with a line per search.
 - `LEGAL.md`: R-Car is searched in TMview. Renesas holds it at the EU office and in the UK, India and China, so the line calls it a Renesas trademark again and keeps the cancelled US record. RZ/G is still unsearched.
 - The Model IDs form asks three more things, each required: whether the unit is the one the car was built with, which country the car was sold in, and the date of the reading. The first two have a "Not sure" choice.
+- `CONTRIBUTING.md` and the three Discussions forms name more things to leave out of a post: serial numbers, Bluetooth and Wi-Fi addresses, hotspot names and passwords, and the names of paired phones, beside the VIN and the number plate.
 
 ### Fixed
 

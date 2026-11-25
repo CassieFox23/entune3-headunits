@@ -4,7 +4,7 @@ body:
     attributes:
       value: |
         Thanks for adding a car. Read these off the car's own screens: Menu → Setup → General → Software Update, then the Model Information screen.
-        **Leave the VIN out.** It isn't needed and it identifies the car. Crop it and the number plate out of any photo.
+        **Leave the VIN out.** It isn't needed and it identifies the car. Crop it and the number plate out of any photo, and leave out any serial number, Bluetooth or Wi-Fi address, hotspot name or password, and paired phone names.
   - type: input
     id: car
     attributes:
@@ -84,5 +84,5 @@ body:
     attributes:
       label: Before you post
       options:
-        - label: I read these off the car myself, and there's no VIN, plate or name in this post.
+        - label: I read these off the car myself, and there's no VIN, plate, serial number, device address or name in this post.
           required: true
