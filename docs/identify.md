@@ -98,6 +98,8 @@ Toyota's [2021 connected-services table](sources.md#toyota-pages) gives the seda
 
 That's 2021 only. The 2020 table lists the tiers without trims.
 
+**Android Auto came with the 2021 cars.** Toyota's [announcement](https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/) of the 2021 Corolla, from July 2020, says: "All models gain Android Auto compatibility, joining the Apple CarPlay and Amazon Alexa compatibility that were already standard on the 2020 model." So a 2020 Corolla's unit left the factory without it. Nothing read here offers it to the 2020 `17…` units, and the notes for their 1010 update don't mention it ([updates](updates.md#the-corollas-own-file)).
+
 ## Corolla Hatchback
 
 2019, from [T-SB-0071-20 Rev1](sources.md#bulletins):
@@ -166,6 +168,8 @@ The label on the unit itself would settle it, but that's behind the dash.
 The printed manual in that same car is a different one, OM12L73U. A search on 24 Nov 2026 didn't find it online. Its Toyota Entune chapter (chapter 9, page 220) has a Certification box too, but for another part. It reads `FCC ID: LHJ-TVN`, which fccid.io lists as a Continental module with multi-band LTE and WCDMA. So that box is for the cellular module (DCM), not the head unit. The head unit's own box in that manual hasn't been found yet. Page 219 of the same chapter, under "Vehicles with DCM", says the product contains free and open source software and gives `https://www.toyota.com/opensource/dcm` for its licence information and source. On 25 Nov 2026 that address answered 404, and the Internet Archive had no working copy of it: its captures, from November 2022 on, are redirects and a 404.
 
 The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, what look like two memory chips above it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The chip markings can't be read. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels, with the whole board in frame.
+
+Panasonic's units are filed differently. A 2018 multimedia manual, [OM52L19U](sources.md#toyota-pages), prints `FCC ID: ACJ932YEAP01A727`. fccid.io lists that as a "Bluetooth Module Assy" from Panasonic Corporation of North America, filed in 2013. So it's a radio module's ID, not a whole head unit's. Which car that manual is for wasn't read.
 
 ## Telling them apart by eye
 

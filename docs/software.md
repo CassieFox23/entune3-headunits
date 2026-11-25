@@ -61,13 +61,13 @@ Why it matters here:
 - The parts of an Entune 3.0 update file line up with that layout: `UBOOT`, `KERNEL`, `RAMDISK`, `SYSTEM`, and a `SNAPSHOT` that is most likely the same kind of quick-boot image ([updates](updates.md#inside-one-update-file)).
 - A Japanese advisory on a related Bluetooth flaw, [JVNVU#99396686](https://jvn.jp/en/vu/JVNVU99396686/), says the affected "2017 Model Year DCUs" went into the LC, LS, NX, RC, RC-F, **Camry and Sienna** built from October 2016 to October 2019, everywhere but Japan. The 2018 Camry and Sienna are Entune 3.0 cars ([sources](sources.md#bulletins)). The Corolla isn't on that list.
 
-Keen wrote that a full report would follow in 2021. Whether it came out wasn't checked.
+Keen wrote that a full report would follow in 2021. A search on 25 Nov 2026 found none, and no later Lexus or Toyota post is on the front page of Keen Lab's English site.
 
 ## Open source notices
 
 Linux and many of the parts around it are GPL-licensed, so a car that ships them owes buyers the source for those parts. Toyota's [vehicle software licence](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf), section 5, says the vehicle "may contain free/open source software", and that more information on it "is provided via the Additional Terms – typically, in your Vehicle's Owner's Manual(s)". What those licences, Toyota's own and US law each allow is in [rights](rights.md).
 
-A web search on 24 Nov 2026 turned up no public download of Toyota's source for these head units. The unit itself turned out to be the way in.
+A web search on 24 Nov 2026 turned up no public download of Toyota's source for these head units. The unit itself turned out to be the way in. For the other makers' units it's still open. Panasonic keeps source pages for its car products under `car.panasonic.jp/oss/`, each at a short code (one opened on 25 Nov 2026 was `h04lmm2`), with no index and no product name on the page. A Panasonic-built unit's own screen would have to give its code.
 
 **The software information screen.** A Toyota multimedia owner's manual from 2018 ([OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf), page 42 of the PDF) lists the General settings items. Near the one for updating software versions is this:
 

@@ -49,6 +49,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 
 - Toyota Canada. (n.d.). *Toyota Entune 3.0: Help centre*. Retrieved November 24, 2026, from https://www.toyota.ca/en/discover/connected-services/help-centre/entune/  
   Used for: "App Suite services were discontinued in October 2023".
+- Toyota Motor North America. (2020, July 15). *2021 Toyota Corolla Apex Edition aims for the curves in bold style* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/  
+  Used for: Android Auto arriving with the 2021 Corolla. Read 25 Nov 2026.
 - Toyota Motor North America. (2021, June 11). *Toyota Motor North America introduces next-generation multimedia system to deliver best in-car user experience* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/  
   Used for: it debuts in the fourth quarter of 2021.
 - Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 24, 2026, from https://techinfo.toyota.com  
@@ -68,7 +70,7 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Toyota Motor Sales, U.S.A., Inc. (2020, October). *Connected services | 2021 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf  
   Used for: which tiers each model came with.
 - Toyota Motor Sales, U.S.A., Inc. (2025, September 16). *Connected services terms of use*. https://www.toyota.com/content/dam/toyota/privacyvts/pdf/connected-services-terms-use.pdf  
-  Used for: section 2, on services and modified software. Read 25 Nov 2026.
+  Used for: section 2, on services and modified software, and section 11 and Appendix 1, on the cars that lost features when Verizon's 3G network closed. Read 25 Nov 2026.
 
 ## Other pages
 
@@ -119,7 +121,7 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Toyota Motor Corporation. (2020, March 30). *Toyota acknowledges Tencent Keen Security Lab's initiatives for improving automotive cybersecurity* [Press release]. https://global.toyota/en/newsroom/corporate/32120629.html  
   Used for: Toyota's statement on Keen Security Lab's assessment.
 - *Tuning Entune: Exploiting hidden features of your car's computer* [Listing of a talk at Texas Cyber Summit 2019]. (n.d.). infocondb.org. https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer  
-  Used for: the talk's listing. The page timed out when opened, so whether slides or a video exist is unknown.
+  Used for: the talk's date, length, presenter and summary. The page timed out when opened directly, so it was read on 25 Nov 2026 from the Internet Archive's copy of 10 June 2026, http://web.archive.org/web/20260610191758/https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer
 - U.S. Copyright Office. (n.d.). *Chapter 12: Copyright protection and management systems* (Circular 92). Retrieved November 25, 2026, from https://www.copyright.gov/title17/92chap12.html  
   Used for: 17 U.S.C. 1201, sections (a), (f) and (j).
 - Zero Day Initiative. (2025, January 20). *Looking at the attack surfaces of the Pioneer DMH-WT7600NEX IVI*. https://www.thezdi.com/blog/2025/1/16/looking-at-the-attack-surfaces-of-the-pioneer-dmh-wt7600nex-ivi  
@@ -133,6 +135,8 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
   Used for: the FCC ID in the printed manual's Toyota Entune chapter, which is the cellular module's.
 - fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 24, 2026, from https://fccid.io/AJD  
   Used for: Pioneer's other filings, for the dates.
+- Panasonic Corporation of North America. (2013, July 4). *Bluetooth module assy, FCC ID ACJ932YEAP01A727* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/ACJ932YEAP01A727  
+  Used for: what the FCC ID in manual OM52L19U belongs to. Read 25 Nov 2026.
 - Pioneer Corporation. (2016, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
 - Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101
 - Pioneer Corporation. (2017b, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
