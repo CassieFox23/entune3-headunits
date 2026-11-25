@@ -37,6 +37,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/software.md`: the Prius Prime and Prius Navigation licence list, the one DENSO list that names Entune (an `Entune_Service` label with SmartDeviceLink). It describes the same Intel Bay Trail platform as the 2016 pack, not the Renesas units.
 - `docs/sources.md` and `docs/software.md`: DENSO's Prius Prime and Prius Navigation page, read through a paste. It has a 2019-or-later and a 2016-18 entry, each with licence and source links, and the 2019-or-later source link answers 404.
 - `docs/software.md` and `docs/sources.md`: the Prius page's 2016-18 licence list, compared with the 2019-or-later one. The same Intel platform, but only the later list has `Entune_Service` and SmartDeviceLink.
+- `docs/software.md`, `docs/sources.md`, `README.md` and `MILESTONES.md`: Pioneer's apps archives, `App.zip` and `App_v2.zip`, opened. They hold stock libraries (Qt 5.4.2's build environment is most of the bytes), with no `.kwi` and no Pioneer application code. Five library folders still hold git `FETCH_HEAD` files that list 1,264 branch names from Pioneer's internal `17Model/17Cy` project, among them `Toyota_DiagCross_Check` and `L2_Stable_Lexus_Touchpanel`.
 
 ### Changed
 

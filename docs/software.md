@@ -115,7 +115,7 @@ The address on that screen is live. Its [file list](https://www.oss-pioneer.com/
 | Version 1.000 or later | Jul 1, 2018 | `App.zip` (482.8 MB), `App_ReadMe.zip`, `PF.zip` (596.6 MB), `PF_ReadMe.zip` |
 | Version 2.000 or later | Aug 1, 2019 | `App_v2.zip` (483.8 MB), `App_ReadMe_v2.zip`, and the same `PF.zip` and `PF_ReadMe.zip` |
 
-The ReadMe archives and `PF.zip` were read here without unpacking or running anything. `App.zip` and `App_v2.zip` weren't opened.
+The ReadMe archives, `PF.zip`, `App.zip` and `App_v2.zip` were read here without running anything. The apps archives have their own paragraph after the ReadMe one below.
 
 **The platform (`PF.zip`).** It holds four tarballs dated 15 Sep 2017, one per board: `dione`, `rhea`, `mimas` and `titan`. The `dione` one carries the files for all four:
 
@@ -135,6 +135,12 @@ The ReadMe archives and `PF.zip` were read here without unpacking or running any
 - The four tarballs are nearly one tree. Of 50,311 paths across them, 45,834 files are the same in all four, byte for byte. What differs is build output, each board's kernel settings, and a few source files.
 
 **The apps side (`App_ReadMe.zip`).** Build notes for twenty parts, among them Qt 5.4.2, ffmpeg, PulseAudio, TagLib 1.9.1 and a "WebService" built from Blink's content shell. The version 2 ReadMe archive is the same file, byte for byte.
+
+**The apps archives (`App.zip` and `App_v2.zip`).** Fetched and opened on 25 Nov 2026, nothing run. `App.zip` is 506,292,856 bytes with 26 entries and `App_v2.zip` 507,004,855 bytes with 28. The 26 shared entries are identical by size and CRC-32, and the version 2 set adds a patched `blkid` (`blkidP.zip`) and dnsmasq 2.78. What they hold is mostly stock libraries:
+
+- **What's in them.** Qt 5.4.2's build environment is 413,765,588 of the 539,048,766 bytes in `App_v2.zip`. The rest: avahi and libdaemon, Chromium's `base` library with NSPR and xdg-mime, BusyBox, fdk-aac 0.1.5, ffmpeg, glib 2.38.2, GStreamer 1.2.3, iproute2 3.17.0, iptables 1.4.21, `ladspa.h`, libdatrie and libthai build environments, libnl 3.2.21, libsndfile, libsoup 2.45.3, a zip named `libsqlite3-navi` whose folder is `spatialite`, libudev, libwebsockets 1.7, npapi, PulseAudio 6.0, qrencode 3.4.4, Resample 1.8.1, soxr 0.1.2, TagLib 1.9.1 and a Thai font. Some carry Pioneer-side additions: PulseAudio has a `src/modules-iauto` folder with three files, among them an A2DP source module and a combine-sink module. Three files named `.tar.bz2` (`base_with_nspr_xdg_mime`, `ffmpeg` and `npapi`) are gzip files.
+- **No `.kwi`.** The 24,861 files and folders inside the unpacked `App_v2.zip`'s tarballs and zips were searched for `.kwi` in their names and text (Qt's own source tarball inside its archive wasn't unpacked). It isn't a file name anywhere, and the few `kwi` matches sit in a Xhosa translation file and in compressed bytes. No Pioneer application code turned up either. The release is headed "GPL/LGPL source code", so that fits.
+- **Branch names left behind.** Five of the library folders (fdk-aac, GStreamer, libsndfile, PulseAudio and TagLib) still hold a git `FETCH_HEAD` file. It lists 1,264 distinct branch names, fetched from an internal Gerrit server at `igerrit.storm:29418`, under `Src/17Model/17Cy/` (GStreamer's from `17Cy/vendor/renesas/`, the others from `17Cy/externals/`). Of the names, 1,247 start with `17Cy/`. They include `17CY_T0_Stable_*` and `17CY_T1T2_*` lines (the same digits as the tiers in the Model IDs: reading, not a stated link), `17CY_SDL_POC`, `Demo/17CY_NA_HDDIAG`, `Demo/370B_T2_MEU`, `Demo/TransEnd_Test_for_PANA`, `Demo/L2_Stable_Lexus_Touchpanel` and, in all five, `Demo/Toyota_DiagCross_Check`. They're labels, not code or commit messages, and they don't say what Toyota or Lexus asked for or that these builds shipped in the Corolla. They do tie Pioneer's 17CY project to Toyota and Lexus work by name, and fit the `17` in the Model IDs being this platform ([identify](identify.md#what-the-id-means)). No people's names are recorded here from them.
 
 What this settles, and what it doesn't:
 
@@ -195,7 +201,7 @@ The `SNAPSHOT` part of an update file ([updates](updates.md#the-header-byte-by-b
 - `imgutil`, in the same layer, calls itself a "snapshot image utility". It works through `/dev/falcon` and keeps images in numbered banks: `save`, `restore`, `update`, `setbank`, `getbank`, `erase` and `info`. Its `update` takes one bank as the old image and writes the new one to another.
 - `imgutil`'s update file is its own small format: a CRC-32, then a gzip stream that names the revision it goes from and to and carries page-by-page changes. It isn't a `.kwi`.
 
-Nothing in the platform archive mentions a `.kwi`. The word isn't in any text file or file name in any of the four tarballs. In the Dione tarball, `.kwi` isn't in any of the 599 binary files either, or in the 1,481 files inside its nested archives. The apps archives, `App.zip` and `App_v2.zip`, weren't opened. So whatever unpacks an update file isn't in the platform half of the release.
+Nothing in the platform archive mentions a `.kwi`. The word isn't in any text file or file name in any of the four tarballs. In the Dione tarball, `.kwi` isn't in any of the 599 binary files either, or in the 1,481 files inside its nested archives. The apps archives, `App.zip` and `App_v2.zip`, were searched too and don't name one either (see the apps paragraph above). So whatever unpacks an update file isn't in either half of the release, as far as those searches go.
 
 ### Where the parts live
 
