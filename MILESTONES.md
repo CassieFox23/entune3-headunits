@@ -7,7 +7,7 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 ### The information
 
 - **Which unit is which.** The first eight characters of a Model ID give the tier, as the bulletins pair them. The file names also point to who built the unit, but that's a pattern seen across the bulletins, not something Toyota states ([what the ID means](docs/identify.md#what-the-id-means), [who built it](docs/identify.md#who-built-it)).
-- **Model ID tables.** The 2020 and 2021 Corolla, the Corolla Hatchback, the 2019 RAV4 and the other models in Toyota's bulletins on NHTSA's site ([identify](docs/identify.md#other-models)).
+- **Model ID tables.** The 2020 and 2021 Corolla, the Corolla Hatchback, the 2019 RAV4 and other models, from the bulletins opened so far on NHTSA's site. More bulletins exist than were opened ([identify](docs/identify.md#other-models)).
 - **How an owner updates one.** The owner portal, the dealer route, the steps in the car and the bulletins' warnings ([updates](docs/updates.md#the-owner-portal)).
 - **One real install.** A 2020 Corolla's Audio unit, updated from a USB stick, from 1005 to 1010 ([updates](docs/updates.md#installing-it-on-a-real-unit)).
 - **What one unit's own screen lists.** The open source parts on its Software Information screen. It's a partial reading, from a video ([software-information](docs/software-information.md)).
@@ -19,9 +19,9 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 
 - **The Audio update file, part by part.** The header is read byte by byte, and the voice data is plain. The bootloader, kernel and system look encrypted, and nothing tried opens them ([updates](docs/updates.md#inside-one-update-file)).
 - **The navigation update file's outer layer.** A 32-byte repeating XOR, undone in one pass. What's under it isn't identified: it may be KIWI ([the XOR](docs/updates.md#its-payload-is-a-repeating-key-xor), [what's under it](docs/updates.md#under-the-xor-what-the-data-looks-like)).
-- **Pioneer's source release, read.** Four boards on Renesas R-Car Gen2 chips, kernel 3.10, a Yocto Project build and no AGL layer. That doesn't rule out AGL code elsewhere in the shipped system ([software](docs/software.md#pioneers-source-release)).
-- **A probable board for the Corolla's Audio unit.** Probably Pioneer's Dione, going by the kernel's size in its update file and a processor marked `7794` in the FCC photos of a unit with the same part number. That isn't proof ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
-- **The chips and which manuals are open.** What each chip maker's documents say, and which of them are public ([chips](docs/chips.md#whats-open-and-what-isnt)).
+- **The platform half of Pioneer's source release, read.** Four boards on Renesas R-Car Gen2 chips, kernel 3.10, a Yocto Project build and no AGL layer. That doesn't rule out AGL code elsewhere in the shipped system ([software](docs/software.md#pioneers-source-release)).
+- **A probable board for the Corolla's Audio unit.** Probably Pioneer's Dione, going by the kernel's size in its update file and by `7794` on the processor in the FCC photos for `AJDK102`, the label on two used units with the car's part number. Those are other units, not the car's, and none of it is proof ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
+- **The chips and which manuals are open.** Which of the Renesas and NXP manuals are open, and what the open ones say ([chips](docs/chips.md#whats-open-and-what-isnt)).
 - **What others have done.** A security lab's teardown of a related Lexus unit, and other projects on Toyota firmware, Pioneer's aftermarket units and other brands' head units ([software](docs/software.md#inside-a-related-unit), [related](docs/related.md)).
 
 ## Next
