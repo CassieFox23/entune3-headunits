@@ -23,6 +23,7 @@ These were found with web searches for the bulletin titles, like "Entune Audio H
 ## Toyota pages
 
 - [Audio Multimedia System Updates](https://www.toyota.com/firmware-updates), the owner portal, and its [download guide](https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf)
+- [Multimedia owner's manual OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf) (2018), page 42 of the PDF: the General settings, including the software information item
 - [Vehicle software end user licence agreement](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf)
 - [2020 connected services table](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf) and [2021](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf): which tiers each model came with
 

@@ -30,7 +30,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 
 - Do the US units, the Pioneer ones especially, run AGL or Android?
 - What's inside a `.kwi` update file: a plain archive, or is it signed or encrypted?
-- Where does Toyota publish the GPL source for these units?
+- Where does Toyota publish the GPL source for these units? The lead is the head unit's own software information screen ([software](docs/software.md#open-source-notices)).
 - Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)); 2021's trims are in [identify](docs/identify.md#2021-corolla) too.
 - Are the slides or a video from the 2019 "Tuning Entune" talk online?
 
