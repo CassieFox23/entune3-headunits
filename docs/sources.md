@@ -1,6 +1,6 @@
 # Sources
 
-The references are in APA 7 style. Under each one, the first line says when it was read, in UTC (`Read 2026-11-25 03:32 UTC`), taken from the research sessions' own logs. The research ran on the evening of 24 Nov 2026 in US Eastern time, which was already 25 Nov in UTC, so every read here falls on 25 Nov. Where APA asks for a retrieval date, for pages that carry no date of their own, it's that same UTC date. Dates printed on the documents themselves are written like 20 July 2018. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "read" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`, and at 2026-11-25 06:40 UTC the list was checked against NHTSA's own files ([the flat-file sweep](#the-flat-file-sweep)).
+The references are in APA 7 style. Under each one, the first line says when it was read, in UTC (`Read 2026-11-25 03:32 UTC`), taken from the research sessions' own logs. A read counts when the page or file itself came back whole: from a command naming its address, from a loop that built its address, through GitHub's API, through a fetch agent, or at another address for the same document (an old link that redirects, or the PDF behind an FCC exhibit page). A status check that threw the page away, a search result or a failed fetch doesn't count. More than half the times come from a loop or another address rather than a command naming the exact address. The research ran on 24 Nov 2026 local time, which was already 25 Nov in UTC, so every read here falls on 25 Nov. Where APA asks for a retrieval date, for pages that carry no date of their own, it's that same UTC date. Dates printed on the documents themselves are written like 20 July 2018. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "read" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`, and at 2026-11-25 06:40 UTC the list was checked against NHTSA's own files ([the flat-file sweep](#the-flat-file-sweep)).
 
 ## Bulletins
 
@@ -76,7 +76,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Toyota Motor North America. (2021, June 11). *Toyota Motor North America introduces next-generation multimedia system to deliver best in-car user experience* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/  
   Read 2026-11-25 03:49 UTC. Used for: it debuts in the fourth quarter of 2021.
 - Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 25, 2026, from https://techinfo.toyota.com  
-  Read 2026-11-25 04:03 UTC. Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
+  Read 2026-11-25 04:03 UTC; only its login page was reached. Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
 - Toyota Motor Sales, U.S.A., Inc. (n.d.-a). *Corolla owner's manual* (Publication No. OM12K77U). Retrieved November 25, 2026, from https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf  
   Read 2026-11-25 03:42 UTC. Used for: printed page 332, page 334 of the PDF: the FCC IDs in the Entune audio chapter's Certification box. The PDF was made on 26 March 2019. Who runs that download address wasn't checked.
 - Toyota Motor Sales, U.S.A., Inc. (n.d.-b). *Multimedia owner's manual* (Publication No. OM52L19U). Retrieved November 25, 2026, from https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf  
@@ -97,19 +97,19 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 ## Other pages
 
 - Automotive Grade Linux. (n.d.-a). *Automotive Grade Linux*. Retrieved November 25, 2026, from https://www.automotivelinux.org/  
-  Read 2026-11-25 04:02 UTC.
+  Read 2026-11-25 04:03 UTC.
 - Automotive Grade Linux. (n.d.-b). *Automotive Grade Linux* [GitHub organisation]. GitHub. Retrieved November 25, 2026, from https://github.com/automotive-grade-linux  
   Read 2026-11-25 03:46 UTC, through GitHub's API. Used for: the organisation's own description says its main code is at gerrit.automotivelinux.org.
 - Automotive Grade Linux. (n.d.-c). *Gerrit Code Review*. Retrieved November 25, 2026, from https://gerrit.automotivelinux.org/gerrit/  
-  Read 2026-11-25 03:46 UTC.
+  Read 2026-11-25 04:03 UTC.
 - Automotive Grade Linux. (n.d.-d). *LICENSE - agl-service-hvac - hvac service* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE  
-  Read 2026-11-25 04:09 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
 - Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE  
-  Read 2026-11-25 04:09 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
 - Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE  
-  Read 2026-11-25 04:09 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
 - Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE  
-  Read 2026-11-25 04:09 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
 - Automotive Grade Linux. (n.d.-h). *Platform*. AGL Documentation. Retrieved November 25, 2026, from https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/  
   Read 2026-11-25 06:14 UTC. Used for: the Security Blueprint names Smack as AGL's mandatory access control layer. The page is from the Quillback release's documentation.
 - Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/  
@@ -182,11 +182,11 @@ Used on the [chips](chips.md) page. The documents themselves aren't kept in this
 - NXP Semiconductors. (2018b, November). *i.MX 6Solo/6DualLite automotive and infotainment applications processors* (Document No. IMX6SDLAEC, Rev. 9) [Data sheet]. https://www.nxp.com/docs/en/data-sheet/IMX6SDLAEC.pdf  
   Read 2026-11-25 06:47 UTC. Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 169 pages.
 - Renesas Electronics Corporation. (n.d.-a). *R-Car E2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-e2  
-  Read 2026-11-25 06:45 UTC. Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
+  Read 2026-11-25 06:46 UTC. Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
 - Renesas Electronics Corporation. (n.d.-b). *R-Car M2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-m2  
-  Read 2026-11-25 06:45 UTC. Used for: "Product No.: R8A7791". Its HTML links no documents.
+  Read 2026-11-25 06:46 UTC. Used for: "Product No.: R8A7791". Its HTML links no documents.
 - Renesas Electronics Corporation. (2015, October 1). *R-Car E2 user's manual: Hardware* (Document No. R01UH0609EJ0110, Rev. 1.10). https://www.renesas.com/en/document/mah/r-car-e2-users-manual-hardware  
-  Read 2026-11-25 06:45 UTC. Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
+  Read 2026-11-25 06:46 UTC. Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
 - Renesas Electronics Corporation. (2016a, September 30). *RZ/G series user's manual: Hardware* (Document No. R01UH0543EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg-series-users-manual-hardware  
   Read 2026-11-25 07:02 UTC. Used for: the contents and section 18, booting. It comes as a zip holding one 4,019-page PDF.
 - Renesas Electronics Corporation. (2016b, September 30). *RZ/G1E user's manual: Hardware* (Document No. R01UH0544EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1e-users-manual-hardware  
@@ -263,9 +263,9 @@ Listings for used head units and for the chips on the boards. The photos aren't 
 ## A real unit
 
 - One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it from 2026-11-25 02:56 UTC. The file isn't in this repo.
-- Photos of one 2020 Corolla's Software Update and Model Information screens, received 2026-11-25 02:45 UTC. The photos aren't in this repo.
+- Photos of one 2020 Corolla's Software Update and Model Information screens, received 2026-11-25 02:45 UTC (when the files arrived). The photos aren't in this repo.
 - The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it from 2026-11-25 03:09 UTC. The file isn't in this repo.
-- Photos of the same unit during and after the update to 1010, received 2026-11-25 04:31 UTC: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
-- Three photos and a two-minute video of that unit's Software Information screen, received 2026-11-25 04:31 UTC. They aren't in this repo.
-- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, received 2026-11-25 04:31 UTC. They aren't in this repo.
+- Photos of the same unit during and after the update to 1010, received 2026-11-25 04:31 UTC (when the files arrived): the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
+- Three photos and a two-minute video of that unit's Software Information screen, received 2026-11-25 04:31 UTC (when the files arrived). They aren't in this repo.
+- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, received 2026-11-25 04:31 UTC (when the files arrived). They aren't in this repo.
 - The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it from 2026-11-25 06:18 UTC. The file isn't in this repo.

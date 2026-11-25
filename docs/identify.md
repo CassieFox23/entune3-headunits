@@ -281,7 +281,7 @@ The radio runs off 3.3 V and 1.8 V in both, through a U.FL antenna connector. Th
 
 The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, memory chips beside it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels.
 
-Read from the exhibits' own image files rather than from rendered pages, the close-ups show the processor's lid:
+The close-ups show the processor's lid. For `AJDK101` and `AJDK102` it was read from the photos' own image files inside the exhibits. `AJDK099` and `AJDK104` store their photos as thin strips, so theirs were read from the pages rendered at 600 dpi.
 
 | FCC ID | Pioneer's name | Processor lid reads |
 |---|---|---|

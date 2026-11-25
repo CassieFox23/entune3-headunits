@@ -54,7 +54,7 @@ EOF
 Nothing personal slipped in. Clean when it prints nothing:
 
 ```sh
-git grep -n -I -E '/home/|/Users/|192\.168\.' HEAD -- ':!LICENSE'
+git grep -n -I -E '/home/|/Users/|192\.168\.' HEAD -- ':!LICENSE' ':!AGENTS.md'
 git grep -n -I -w -E '[A-HJ-NPR-Z0-9]{17}' HEAD -- '*.md' '*.yml'
 ```
 

@@ -26,4 +26,4 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 ### Fixed
 
 - The 2024 copyright rule does use the word "entertainment" once, in a trade group's name.
-- The board photos' chip markings: an earlier note said they couldn't be read. The photos' own image files show the processor lids.
+- The board photos' chip markings: an earlier note said they couldn't be read. Close-ups inside the exhibits show the processor lids.
