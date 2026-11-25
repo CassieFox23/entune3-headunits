@@ -141,4 +141,4 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
 - Photos of the same unit during and after the update to 1010, 24 Nov 2026: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
 - Three photos and a two-minute video of that unit's Software Information screen, 24 Nov 2026. They aren't in this repo.
-- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, page 220 among them, 24 Nov 2026. They aren't in this repo.
+- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, 24 Nov 2026. They aren't in this repo.
