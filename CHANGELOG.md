@@ -67,6 +67,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `SECURITY.md`: the Panasonic line now rests on Panasonic's own PSIRT page, read by the repo's owner in a browser. It leads to an inquiry form, says details may be passed to a Panasonic Group company, and says there is no bug bounty.
 - `SECURITY.md`: DENSO's home page is read from a copy the repo's owner saved. It has no link naming security or vulnerability reporting, so the Denso line still says none found, and says which pages weren't read.
 - `SECURITY.md`: the CVE Program's page for Panasonic is read by the repo's owner in a browser, so the link is seen to open. The line gives the page's two steps for a report: read the policy, then write to the address it links.
+- `SECURITY.md`: DENSO's sitemap and Contact Us page are read from copies the repo's owner saved. Neither names a place to report a security flaw, so the Denso line still says none found, and gives the general contact page's nearest fit.
 
 ### Fixed
 
