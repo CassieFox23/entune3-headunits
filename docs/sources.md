@@ -31,3 +31,7 @@ These were found with web searches for the bulletin titles, like "Entune Audio H
 - [Linux Foundation: AGL platform debuts on the 2018 Toyota Camry](https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry) (31 May 2017)
 - [Wikipedia: Toyota Entune](https://en.wikipedia.org/wiki/Toyota_Entune)
 - The GitHub projects in [related](related.md)
+
+## A real unit
+
+- Photos of one 2020 Corolla's Software Update and Model Information screens, 24 Nov 2026. The photos aren't in this repo.

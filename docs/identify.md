@@ -12,6 +12,8 @@ These are the steps from Toyota's own update procedure ([T-SB-0071-20 Rev1](sour
 4. Scroll down and select **Software Update**.
 5. Write down the **Model ID**. The software version is on the same screen.
 
+On a 2020 Corolla the screen reads `Model ID DCU` with the ID beside it, then the Audio version under **Current** and **New** (New showed `–`). Its buttons are **Model Info**, **History** and **Check for Update**. **Model Info** opens a Model Information screen with the Model ID, a **Parts No.** and a **SAM ID**, each labelled DCU. What the SAM ID is isn't known, and it may be unique to the unit, so leave it out when you share. What **Check for Update** looks at isn't known either.
+
 The Model ID is the start of the update file's name. An ID of `17TDT0NA-EA62` takes a file like `17TDT0NA-EA62_1010.kwi`, where `1010` is the software version.
 
 ## What the ID means
@@ -57,6 +59,19 @@ From [T-SB-0071-20 Rev1](sources.md#bulletins) (Pioneer, July 2020, revised May 
 | Audio | `17TDT0NA-EA62` | 8-inch, without DCM |
 | Audio Plus | `17TDT1NA-EA02` | USA |
 | Premium Audio | `17TDT2NA-EA02` and `17TMT2NA-DA02` | two files |
+
+### Seen on a real unit
+
+Read off the screens of one 2020 Corolla on 24 Nov 2026:
+
+| | |
+|---|---|
+| Model ID | `17TDT0NA-EA12`: Audio, 8-inch, with DCM |
+| Parts No. | `86140-12350`, the same number as in the warranty tables of T-SB-0143-18 Rev2 and T-SB-0160-19 |
+| Software | Audio `1005` |
+| Faceplate buttons | HOME, MENU, AUDIO, MAP, POWER VOLUME |
+
+Version 1005 is older than every Audio file in these bulletins: `_1008` in T-SB-0143-18 and T-SB-0160-19, then `_1010` in T-SB-0071-20. Those bulletins list fixes for Audio units on 1007, 1008 and 1009 or earlier, among them Apple CarPlay problems and the radio rebooting.
 
 DCM is the built-in cellular module. Toyota's [2020 connected-services table](sources.md#toyota-pages) lists all three tiers for the 2020 Corolla, but not which trim got which.
 
@@ -129,4 +144,4 @@ The same bulletins cover the Avalon, C-HR, Camry, Highlander, Prius, RAV4 Prime,
 | Built by | Pioneer | Panasonic | Panasonic |
 | Built-in cellular (DCM) | no | yes | yes |
 
-That table matches the Camry bulletins. It doesn't match the Corolla: Corolla Audio units come with or without DCM, and all three Corolla tiers are Pioneer. The Software Update screen is the reliable way.
+That table matches the Camry bulletins. It doesn't match the Corolla: Corolla Audio units come with or without DCM, all three Corolla tiers are Pioneer, and the 2020 Corolla Audio unit [above](#seen-on-a-real-unit) has a MAP button. The Software Update screen is the reliable way.
