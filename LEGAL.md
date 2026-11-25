@@ -93,6 +93,13 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 - Wi-Fi is a trademark of the Wi-Fi Alliance.
 - QNX is a trademark of BlackBerry Limited.
 - Qt is a trademark of The Qt Company Ltd.
-- Suzuki, Clarion, Faurecia, Telechips, Toyota Kirloskar Motor and Toyota Tsusho are company or brand names that appear in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md)). They belong to their owners. Which marks each one holds, and who owns them today, wasn't checked.
+- Suzuki is a trademark of Suzuki Motor Corporation.
+- Clarion is a trademark of Faurecia Clarion Electronics Co., Ltd.
+- Faurecia is a trademark of FORVIA.
+- Telechips is a trademark of Telechips Inc.
+- Kirloskar is a mark of Kirloskar Proprietary Limited, by that company's own website. Toyota Kirloskar Motor Private Limited is a company name, and no trademark record for that full name was found.
+- Toyota Tsusho Corporation is a company name. A red shield design is registered to it in the US, and no trademark record for the words "Toyota Tsusho" was found.
+
+The last six lines cover names in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md#toyota-head-units)). The owners of Suzuki, Clarion, Faurecia, Telechips and the shield design are as the US trademark register listed them on 25 Nov 2026, one registration each. The records and the two company pages are in [sources](docs/sources.md#other-pages).
 
 Other names in these notes, of carmakers, chip and part makers, websites and projects, belong to their owners. They're used only to say what's being talked about. None of these companies made, checked or endorses this repo.
