@@ -81,7 +81,7 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 - Pioneer is a trademark of Pioneer Corporation.
 - Panasonic is a trademark of Panasonic Holdings Corporation.
 - DENSO is a trademark of DENSO Corporation.
-- Renesas is a trademark of Renesas Electronics Corporation. R-Car and RZ/G are its product names. The one US registration of R-Car read here was cancelled on 17 October 2025, and nothing was read for RZ/G. No register was searched by name for either.
+- Renesas and R-Car are trademarks of Renesas Electronics Corporation. A TMview search lists R-Car as registered to it at the EU office and in the UK, India and China; its US registration was cancelled on 17 October 2025. RZ/G is its product name, and no register was searched for that one.
 - NXP is a trademark of NXP B.V. i.MX is its product name. The one US application for I.MX read here was abandoned on 3 September 2024, and NXP's own list of its marks, which it calls "not comprehensive", doesn't name it. No register was searched by name.
 - Arm and Cortex are trademarks of Arm Limited.
 - Apple CarPlay is a trademark of Apple Inc.

@@ -53,6 +53,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `LEGAL.md`: Toyota Kirloskar Motor's name is searched too, in TMview, which shows three Indian registrations in the company's own name. All six names from the portal note are now checked. One entry in `docs/sources.md`.
 - `LEGAL.md`'s whole trademark list is checked. Nineteen marks have a live US registration. Android Auto and Automotive Grade Linux rest on their owners' own lists. The one record read for each of Entune, R-Car and i.MX is dead, and nothing was read for RZ/G, and the page now says so. `docs/sources.md` has a Trademark records section with one table of 28 register records; the six records listed earlier moved into it.
 - `LEGAL.md`: Entune is searched in TMview. Toyota's US registration is cancelled, one in Australia is live, and other owners hold the word elsewhere. The TMview searches moved into the Trademark records section of `docs/sources.md`, as one reference with a line per search.
+- `LEGAL.md`: R-Car is searched in TMview. Renesas holds it at the EU office and in the UK, India and China, so the line calls it a Renesas trademark again and keeps the cancelled US record. RZ/G is still unsearched.
 
 ### Fixed
 
