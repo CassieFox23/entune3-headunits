@@ -79,6 +79,19 @@ Version 1005 is older than every Audio file in these bulletins: `_1008` in T-SB-
 
 DCM is the built-in cellular module. Toyota's [2020 connected-services table](sources.md#toyota-pages) lists all three tiers for the 2020 Corolla, but not which trim got which.
 
+### Which trim got which tier
+
+Toyota's [launch press release for the 2020 Corolla sedan](sources.md#toyota-pages), from 15 November 2018, says:
+
+| Trim | Head unit |
+|---|---|
+| L | Entune 3.0 Audio, 7-inch screen |
+| LE | Entune 3.0 Audio, 8-inch screen |
+| SE | Entune 3.0 Audio, 8-inch screen. Audio Plus, with or without JBL, is an option on the SE with the CVT |
+| XLE, XSE | Entune 3.0 Audio Plus. Premium Audio is an option |
+
+The unit [above](#seen-on-a-real-unit) is an 8-inch Audio, which fits the LE and SE rows. The release came out before the car went on sale, and whether the trims changed after it wasn't checked. It covers the sedan only, not the Hatchback.
+
 ## 2021 Corolla
 
 From [T-SB-0025-21](sources.md#bulletins) (Pioneer, May 2021).

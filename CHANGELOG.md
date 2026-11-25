@@ -17,6 +17,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/sources.md`: every source as an APA 7 reference.
 - The Corolla Audio unit's FCC ID: `AJDK102`, going by the labels on two used `86140-12350` units. The FCC test reports and board photos: no radio module named, and processor lids reading `7794`, which fits the E2's R8A7794.
 - The real unit's Setup has a Wi-Fi option, which fits `AJDK102`'s Wi-Fi band.
+- Which 2020 Corolla sedan trim got which tier, from Toyota's November 2018 launch press release, in `docs/identify.md`. The README's open question on it is gone.
 - `docs/chips.md`: Renesas's own E2 boards, Alt and SILK, beside Pioneer's Dione files (console, flash, eMMC, SD, Ethernet, memory, audio). The E2's and the RZ/G1E's pin tables, row by row: the same 340 pins in the same order, with the E2-only functions blanked on the RZ/G1E. SILK's boot-mode table from an early hardware manual. No schematic found.
 - `DISCLAIMER.md`, and the repo's own rules: `AGENTS.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md` and this changelog. Feedback moves to Discussions, with a form for each category.
 

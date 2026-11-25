@@ -53,7 +53,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 
 | Path | What it is |
 |---|---|
-| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla and fourteen other models, and Pioneer's FCC IDs |
+| [`docs/identify.md`](docs/identify.md) | Reading the Model ID, which 2020 Corolla trim got which tier, the Model ID tables for the Corolla and fourteen other models, and Pioneer's FCC IDs |
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside the Audio and navigation update files, one real install, and Toyota's sunset notices |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |
@@ -75,7 +75,6 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 - Can the navigation map data be read? It would take a custom parser for the KIWI container ([updates](docs/updates.md#under-the-xor-a-proprietary-kiwi-container)).
 - Where's the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
 - Which tier is FCC ID `AJDK101`? The Corolla's Audio unit is `AJDK102` ([identify](docs/identify.md#which-one-the-audio-unit-is)).
-- Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)).
 - Are the slides or a video from the 2019 "Tuning Entune" talk online ([related](docs/related.md))?
 
 ## Toyota
