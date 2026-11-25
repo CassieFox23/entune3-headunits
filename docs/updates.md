@@ -52,6 +52,48 @@ Update files are named `<Model ID>_<version>.kwi`. The versions in the file name
 
 No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122), plays sound from a `VOICEDAT.KWI` Toyota navigation file. That's navigation data, and it may have nothing to do with these update files.
 
+### The header, byte by byte
+
+The first 658 bytes of the Corolla file are a readable header; everything after is the encrypted payload. Fields are big-endian, and every string is stored as a 4-byte big-endian length followed by that many bytes of text. The offsets below are for `17TDT0NA-EA12_1010.kwi`; the Camry file ([below](#inside-one-update-file)) has the same shape with its own values and a longer header (ending at `0x304`).
+
+Top of the header:
+
+| Offset | Bytes | Value | Meaning |
+|---|---|---|---|
+| `0x00` | `00 00 02 92` | 658 | header length (the payload starts here) |
+| `0x04` | `11 1d ff a2` | 287,178,658 | end of the system section; here that's the whole file (658 + 287,178,000) |
+| `0x08` | len 13 + text | `17TDT0NA-EA12` | Model ID |
+| `0x19` | `00 00 00 01` | 1 | purpose not established |
+| `0x1D` | `00 00 00 21` | 33 | purpose not established |
+| `0x21` | len 13 + text | `17TDT0NA-EA12` | Model ID again |
+| `0x32` | len 5 + text | `Audio` | unit type |
+| `0x3B` | len 7 + text | `program` | payload kind |
+| `0x46` | `00 00 00 01` | 1 | purpose not established |
+| `0x4A` | `00 00 03 f2` | 1010 | version this installs |
+| `0x4E` | `11 1d fd 10` | 287,178,000 | payload length |
+| `0x52` | `00 00 02 92` | 658 | payload offset (equals the header length) |
+| `0x56` | `00 00 00 01` | 1 | purpose not established |
+| `0x5A` | len 36 + text | `Audio : Improved operation stability` | release note 1 |
+| `0x82` | len 17 + text | `Various bug fixes` | release note 2 |
+
+Then an index into the part records:
+
+- `0x97`: `00 00 00 05` — five components, followed by five 4-byte offsets: `0xAF`, `0xDC`, `0x10A`, `0x137`, `0x166`. Each points at one part's record.
+
+Each part record is, in order: a name string, then `Audio`, then `update`, then a 4-byte size, then a version string.
+
+| Record at | Part | Size | Size (hex) | Version |
+|---|---|---|---|---|
+| `0xAF` | `KERNEL` | 3,658,546 | `00 37 d3 32` | `01202300` |
+| `0xDC` | `RAMDISK` | 10,432,214 | `00 9f 2e d6` | `01202300` |
+| `0x10A` | `SYSTEM` | 469,762,560 | `1c 00 02 00` | `01202300` |
+| `0x137` | `SNAPSHOT` | 149,713,408 | `08 ec 72 00` | `01202300` |
+| `0x166` | `UBOOT` | 651,776 | `00 09 f2 00` | `01000200` |
+
+The readable fields run out at `0x192`. From `0x192` to `0x291` are 256 bytes that don't decode as anything here — the right size for an RSA-2048 signature, but that's unproven. At `0x292` (658) the encrypted payload begins and stays high-entropy to the end of the file ([what the encryption protects](#what-the-encryption-protects)).
+
+The five part sizes add up to 634,218,504 bytes, more than twice the 287,178,000-byte payload. So the sizes are the unpacked sizes and the payload holds them compressed, encrypted, or both — the same conclusion as the Camry file. How a loader turns this into a flash write — read the index, cut each part's slice out of the payload by size, decrypt, write it to its partition — is the usual pattern for a layout like this, but that's inferred; nothing here shows the unit's own code doing it.
+
 ### Inside one update file
 
 On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. It was read here without being run or installed, with `xxd`, `binwalk` 3.1.0 (signature scan only) and a short entropy script. It wasn't checked against a checksum, and it isn't in this repo.
