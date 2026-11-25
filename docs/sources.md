@@ -473,4 +473,5 @@ Listings for used head units and for the chips on the boards. The photos aren't 
 - Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, received 2026-11-25 04:31 UTC (when the files arrived). They aren't in this repo.
 - The owner's look at the same unit's Setup menu, which has a Wi-Fi option, reported 2026-11-25 15:27 UTC.
 - The owner's word that this car was sold in the United States, given 2026-11-25 22:49 UTC.
+- The owner's word that the head unit is the one the car was built with, given 2026-11-25 22:51 UTC.
 - The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it from 2026-11-25 06:18 UTC. The file isn't in this repo.
