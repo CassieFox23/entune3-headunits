@@ -12,7 +12,7 @@ These are the steps from Toyota's own update procedure ([T-SB-0071-20 Rev1](sour
 4. Scroll down and select **Software Update**.
 5. Write down the **Model ID**. The software version is on the same screen.
 
-On a 2020 Corolla the screen reads `Model ID DCU` with the ID beside it, then the Audio version under **Current** and **New** (New showed `–`). Its buttons are **Model Info**, **History** and **Check for Update**. **Model Info** opens a Model Information screen with the Model ID, a **Parts No.** and a **SAM ID**, each labelled DCU. What the SAM ID is isn't known, and it may be unique to the unit, so leave it out when you share. What **Check for Update** looks at isn't known either.
+On a 2020 Corolla the screen reads `Model ID DCU` with the ID beside it, then the Audio version under **Current** and **New** (New showed `–`). Its buttons are **Model Info**, **History** and **Check for Update**. **History** opens an Update History screen that lists each update item with its new version and its date. **Model Info** opens a Model Information screen with the Model ID, a **Parts No.** and a **SAM ID**, each labelled DCU. What the SAM ID is isn't known, and it may be unique to the unit, so leave it out when you share. What **Check for Update** looks at isn't known either.
 
 The Model ID is the start of the update file's name. An ID of `17TDT0NA-EA62` takes a file like `17TDT0NA-EA62_1010.kwi`, where `1010` is the software version.
 
@@ -69,7 +69,8 @@ Read off the screens of one 2020 Corolla on 24 Nov 2026:
 |---|---|
 | Model ID | `17TDT0NA-EA12`: Audio, 8-inch, with DCM |
 | Parts No. | `86140-12350`, the same number as in the warranty tables of T-SB-0143-18 Rev2 and T-SB-0160-19 |
-| Software | Audio `1005` |
+| Software | Audio `1005`, then `1010` after the update that night ([updates](updates.md#installing-it-on-a-real-unit)) |
+| Update History, afterwards | the row shown: Audio, New `1010`, 11/24/2026 |
 | Faceplate buttons | HOME, MENU, AUDIO, MAP, POWER VOLUME |
 
 Version 1005 is older than every Audio file in these bulletins: `_1008` in T-SB-0143-18 and T-SB-0160-19, then `_1010` in T-SB-0071-20. Those bulletins list fixes for Audio units on 1007, 1008 and 1009 or earlier, among them Apple CarPlay problems and the radio rebooting.
@@ -161,6 +162,8 @@ So a Corolla that manual covers has one of those two units. Which one the Audio 
 - fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels.
 
 The label on the unit itself would settle it, but that's behind the dash.
+
+The printed manual in that same car is a different one, OM12L73U. A search on 24 Nov 2026 didn't find it online. Its Toyota Entune chapter (chapter 9, page 220) has a Certification box too, but for another part. It reads `FCC ID: LHJ-TVN`, which fccid.io lists as a Continental module with multi-band LTE and WCDMA. So that box is for the cellular module (DCM), not the head unit. The head unit's own box in that manual hasn't been found yet.
 
 The [internal photos](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) for `AJDK102` show the main board: one large processor with smaller chips around it, and a shielded radio module. The chip markings couldn't be read in the copy looked at here.
 

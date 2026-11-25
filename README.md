@@ -14,6 +14,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 - **All three 2020 Corolla tiers are in Toyota's Pioneer bulletin**, so they're most likely all Pioneer-built. Wikipedia's "Audio Plus and Premium are Panasonic" matches the Camry's bulletins, not the Corolla's.
 - **Owners can get updates free, one at a time.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives the update file for that car, if there is one. That file carries the bootloader, kernel and system, but that half looks encrypted; the voice data in it is plain. One file it gave for a 2020 Corolla's VIN carried a 2018 Camry's Model ID. Picking the Model ID on a second try gave the right one, so check yours before installing. See [updates](docs/updates.md).
 - **It's meant to be Linux.** Toyota and the Linux Foundation said in 2017 that this generation runs [Automotive Grade Linux](https://www.automotivelinux.org/) (AGL). Wikipedia says Entune before it ran QNX. But one Pioneer-built Camry unit studied on GitHub runs Android 7.1.2. See [software](docs/software.md).
+- **Pioneer publishes source for the open source parts.** The unit's own Software Information screen gives the address. The platform archive there is a Yocto Project Linux, kernel 3.10, for four boards with dual-core Renesas chips and 1 to 2 GB of memory. No AGL layer is in its build. See [software](docs/software.md#pioneers-source-release).
 - **Nobody has cracked an Entune 3.0 unit open in public**, as far as a search could find. The closest is a security lab's 2020 teardown and root of a 2017 Lexus unit, which names the two parts Toyota's bulletins call DCU and MEU. See [software](docs/software.md#inside-a-related-unit) and [related](docs/related.md).
 - **Pioneer's FCC filings are public**, photos of the circuit board included. A Corolla owner's manual names two of them, `AJDK101` and `AJDK102`. See [identify](docs/identify.md#fcc-ids).
 - **Toyota has moved on from it.** Its next multimedia system was announced in 2021, to debut late that year, and Wikipedia says Entune was phased out from then. Toyota Canada says App Suite services were discontinued in October 2023. On 24 Nov 2026 the newest file the owner portal had for the Corolla's Audio unit was one released on 31 August 2021. See [updates](docs/updates.md#the-corollas-own-file) and [sources](docs/sources.md#toyota-pages).
@@ -23,16 +24,17 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | Path | What it is |
 |---|---|
 | [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla, Corolla Hatchback and 2019 RAV4, and Pioneer's FCC IDs |
-| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, and what's inside one update file |
-| [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, and open source notices |
+| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside one update file, and one real install |
+| [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
 
 ## Open questions
 
-- Do the US units, the Pioneer ones especially, run AGL or Android?
+- How much of AGL is in the shipped system? Pioneer's published platform build is plain Yocto Project Linux with no AGL layer ([software](docs/software.md#pioneers-source-release)), and one Camry unit studied elsewhere runs Android.
 - Is the system half of a `.kwi` update file really encrypted, and is it signed? It looks encrypted, and its voice-data half is plain ([updates](docs/updates.md#inside-one-update-file)).
-- Where does Toyota publish the GPL source for these units? The lead is the head unit's own software information screen ([software](docs/software.md#open-source-notices)).
+- Which of Pioneer's four boards (Dione, Mimas, Rhea, Titan) is the Corolla's Audio unit? ([software](docs/software.md#pioneers-source-release))
+- Where is the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
 - Which FCC ID is the Corolla's Audio unit, `AJDK101` or `AJDK102`? ([identify](docs/identify.md#fcc-ids))
 - Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)); 2021's trims are in [identify](docs/identify.md#2021-corolla) too.
 - Are the slides or a video from the 2019 "Tuning Entune" talk online?

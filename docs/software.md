@@ -38,7 +38,7 @@ Why it matters for a head unit: MIT and Apache 2.0 let a maker ship changed code
 
 So at least one Pioneer-built Toyota unit runs Android, not AGL. The notes don't say which country's Camry that is. The repo was made on 23 Nov 2026, and its notes say every claim was checked on that one unit. Nothing in it has been checked here beyond reading its docs.
 
-**Open question:** do the US Entune 3.0 units, Pioneer ones especially, run AGL or Android?
+**Open question:** do the US Entune 3.0 units, Pioneer ones especially, run AGL or Android? For Pioneer's Renesas boards, its own source release points to neither name: see [Pioneer's source release](#pioneers-source-release).
 
 ## Inside a related unit
 
@@ -67,10 +67,53 @@ Keen wrote that a full report would follow in 2021. Whether it came out wasn't c
 
 Linux and many of the parts around it are GPL-licensed, so a car that ships them owes buyers the source for those parts. Toyota's [vehicle software licence](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf), section 5, says the vehicle "may contain free/open source software", and that more information on it "is provided via the Additional Terms – typically, in your Vehicle's Owner's Manual(s)".
 
-No public download of Toyota's source for these head units turned up in a search on 24 Nov 2026. That doesn't mean there isn't one.
+A web search on 24 Nov 2026 turned up no public download of Toyota's source for these head units. The unit itself turned out to be the way in.
 
-**A lead: the software information screen.** A Toyota multimedia owner's manual from 2018 ([OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf), page 42 of the PDF) lists the General settings items. Near the one for updating software versions is this:
+**The software information screen.** A Toyota multimedia owner's manual from 2018 ([OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf), page 42 of the PDF) lists the General settings items. Near the one for updating software versions is this:
 
 > Select to display the software information. Notices related to third party software used in this product are enlisted. (This includes instructions for obtaining such software, where applicable.)
 
-So the head unit itself should say how to get the open source parts, somewhere under Menu → Setup → General. The manual's text doesn't give the button's exact label, which car the manual is for wasn't read, and the screen hasn't been checked on a Corolla yet.
+So the head unit itself should say how to get the open source parts. Which car that manual is for wasn't read.
+
+On one 2020 Corolla's Audio unit, it does. The screen is titled Software Information and is one long scroll. It opens:
+
+> You can get corresponding open source code and software license information from the following URL.
+> http://www.oss-pioneer.com/car2/nt/0003/
+
+Then it points to gnu.org for the GNU General Public License version 2 and, as the screen words it, the "GNU Library General Public License Version 2.1". After that it lists the open source parts with their versions and licences (one line reads `TagLib(1.9.1) Copyright (C) 2002-2008 Scott Wheeler ... Licensed under LGPL v2.0`) and carries licence text, the GPL version 2 among it.
+
+## Pioneer's source release
+
+The address on that screen is live. Its [file list](https://www.oss-pioneer.com/car2/nt/0003/files/index.html) is headed "Car Navigation Source Code" and "GPL/LGPL source code". Read on 24 Nov 2026, with sizes as the page prints them:
+
+| Set | Dated | Files |
+|---|---|---|
+| Version 1.000 or later | Jul 1, 2018 | `App.zip` (482.8 MB), `App_ReadMe.zip`, `PF.zip` (596.6 MB), `PF_ReadMe.zip` |
+| Version 2.000 or later | Aug 1, 2019 | `App_v2.zip` (483.8 MB), `App_ReadMe_v2.zip`, and the same `PF.zip` and `PF_ReadMe.zip` |
+
+The ReadMe archives and `PF.zip` were read here without unpacking or running anything. `App.zip` and `App_v2.zip` weren't opened.
+
+**The platform (`PF.zip`).** It holds four tarballs dated 15 Sep 2017, one per board: `dione`, `rhea`, `mimas` and `titan`. The `dione` one carries the files for all four:
+
+| Board | Chip | Cores | Memory in its device tree |
+|---|---|---|---|
+| Dione | Renesas R8A7794 | two Cortex-A7 | 1013 MiB |
+| Mimas | Renesas R8A7793 | two Cortex-A15 | 1013 MiB |
+| Rhea | Renesas R8A7793 | two Cortex-A15 | 1005 MiB |
+| Titan | Renesas R8A7791 | two Cortex-A15 | 1008 MiB, plus a second bank of 1024 MiB |
+
+- It's a Yocto Project build: `DISTRO = "poky"`, Poky 1.6.1 "daisy", built with `bitbake chinzan-image-oss`.
+- The layers in its `bblayers.conf` are Poky's own, `meta-renesas` with `meta-rcar-gen2`, `meta-oe`, `meta-linaro-toolchain` and Pioneer's `meta-pioneer`.
+- The kernel is Linux 3.10.31-ltsi, in a tree named `renesas-backport`. The bootloader is U-Boot v2013.01.
+- The build notes name the outputs: a kernel image with its device tree, `u-boot.bin` and a root filesystem. That lines up with the `KERNEL`, `UBOOT` and `SYSTEM` parts of an update file ([updates](updates.md#inside-one-update-file)).
+- `meta-pioneer` has a kernel module recipe named `snapshot-module`, beside `gles-module`, `adsp-module` and others.
+- Each board's machine file sets a serial console at 38400 baud. A fifth machine file, `saturn15` (R8A7791), is there too, with no tarball of its own.
+
+**The apps side (`App_ReadMe.zip`).** Build notes for twenty parts, among them Qt 5.4.2, ffmpeg, PulseAudio, TagLib 1.9.1 and a "WebService" built from Blink's content shell. The version 2 ReadMe archive is the same file, byte for byte.
+
+What this settles, and what it doesn't:
+
+- **The chip family.** These boards use Renesas R-Car Gen2 chips, going by the `meta-rcar-gen2` layer. That's the family of the R8A779x chip Keen Lab found in a Lexus unit ([inside a related unit](#inside-a-related-unit)). Which of the four boards the Corolla's Audio unit is isn't known.
+- **AGL.** Nothing in the platform build names AGL. The distro is plain `poky`, and no AGL layer is in the layer list. A source release only has to carry the GPL and LGPL parts, so this doesn't rule out AGL code elsewhere in the shipped system. It does mean the base Pioneer published isn't AGL's own distribution.
+- **Android.** This is a different platform from the one DiPlay-Pioneer describes ([an Android exception](#an-android-exception)): Linux on Renesas chips here, Android on an NXP chip there.
+- **An odd detail.** The apps ReadMes give an example toolchain path with `cortexa9` in it, which matches none of these boards' cores. Why isn't known.

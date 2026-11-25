@@ -81,6 +81,10 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
+- Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 24, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
+  Used for: the address on the head unit's Software Information screen, which the screen gives as `http://www.oss-pioneer.com/car2/nt/0003/`.
+- Pioneer Corporation. (2019, August 1). *Car Navigation source code: GPL/LGPL source code* [Source code]. https://www.oss-pioneer.com/car2/nt/0003/files/index.html  
+  Used for: the file list. It has a "Version 1.000 or later" set dated Jul 1, 2018 and a "Version 2.000 or later" set dated Aug 1, 2019. Read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`.
 - profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122
 - sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research
 - shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay
@@ -96,6 +100,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 
 Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit.
 
+- Continental Automotive Systems, Inc. (2015, October 14). *Module with multi-band LTE and WCDMA, FCC ID LHJ-TVN* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/LHJ-TVN  
+  Used for: the FCC ID in the printed manual's Toyota Entune chapter, which is the cellular module's.
 - fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 24, 2026, from https://fccid.io/AJD  
   Used for: Pioneer's other filings, for the dates.
 - Pioneer Corporation. (2016, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
@@ -110,3 +116,6 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
 - Photos of one 2020 Corolla's Software Update and Model Information screens, 24 Nov 2026. The photos aren't in this repo.
 - The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
+- Photos of the same unit during and after the update to 1010, 24 Nov 2026: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
+- Three photos and a two-minute video of that unit's Software Information screen, 24 Nov 2026. They aren't in this repo.
+- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, page 220 among them, 24 Nov 2026. They aren't in this repo.
