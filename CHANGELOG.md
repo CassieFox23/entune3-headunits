@@ -33,4 +33,6 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 - The 2024 copyright rule does use the word "entertainment" once, in a trade group's name.
 - The board photos' chip markings: an earlier note said they couldn't be read. Close-ups inside the exhibits show the processor lids.
+- The research map asked whether the Audio unit is `AJDK101` or `AJDK102`, and listed the trims question as open. Both were answered; the node now asks which tier `AJDK101` is.
+- The README's trademark line said more than `LEGAL.md` does about Entune; it now matches.
 - The README no longer leans on Wikipedia for Entune being phased out: the 2021 announcement Wikipedia cites doesn't name Entune. It now says no official end-of-life notice for the head unit turned up, only Toyota Canada's notices for App Suite (October 2023) and Scout GPS Link (30 October 2023), both listing the 2020 Corolla. Toyota's US App Suite notice, read in a browser since it loads only by script, lists the Corolla from 2012 to 2023, and its Scout GPS Link list leaves out the 2020 Corolla.
