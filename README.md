@@ -24,7 +24,7 @@ New to this? Start with [identify](docs/identify.md) to find out which unit you 
 
 ![A tree of two update files, each split into a plain header with its parts table and an unreadable system section, and one with a readable voice data section](docs/diagrams/kwi-files.png)
 
-- **The navigation file's lock is weak.** It's a 32-byte repeating XOR, not real encryption, and it came apart in one pass. Under it sits a map container no public tool reads. See [the navigation update](docs/updates.md#the-navigation-meu-update).
+- **The navigation file's lock is weak.** It's a 32-byte repeating XOR, not real encryption, and it came apart in one pass. Under it sits a packed container that isn't identified (it may be KIWI map data), and no tool for it turned up. See [the navigation update](docs/updates.md#the-navigation-meu-update).
 
 - **It runs Linux, just maybe not the one Toyota announced.** Toyota and the Linux Foundation said in 2017 that this generation runs Automotive Grade Linux (AGL). Pioneer's published source is plain Yocto Project Linux with kernel 3.10 and no AGL layer, and one Pioneer-built Camry unit studied on GitHub runs Android. See [software](docs/software.md).
 
@@ -73,7 +73,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 - Is the Audio unit's system image really encrypted, and is it signed? Every test points to encryption, but that isn't proof ([updates](docs/updates.md#inside-one-update-file)).
 - Is the Corolla's Audio unit really Dione? A boot log or a chip marking on a real unit would settle it ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - What unpacks a `.kwi`? The apps half of Pioneer's source release wasn't opened ([software](docs/software.md#quick-boot-what-snapshot-is)).
-- Can the navigation map data be read? It would take a custom parser for the KIWI container ([updates](docs/updates.md#under-the-xor-a-proprietary-kiwi-container)).
+- What is in the navigation unit's payload, and can it be read? It may be KIWI map data, but that isn't confirmed, and reading it would take a custom parser ([updates](docs/updates.md#under-the-xor-what-the-data-looks-like)).
 - Where's the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
 - Which tier is FCC ID `AJDK101`? The Corolla's Audio unit is `AJDK102` ([identify](docs/identify.md#which-one-the-audio-unit-is)).
 - Are the slides or a video from the 2019 "Tuning Entune" talk online ([related](docs/related.md))?

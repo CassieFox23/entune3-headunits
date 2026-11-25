@@ -18,7 +18,7 @@ The questions the notes can't answer yet are in the README's [open questions](RE
 - **Bulletins not yet opened.** The flat-file sweep found Entune 3.0-era bulletins nobody has read. They're listed in [sources](docs/sources.md#the-flat-file-sweep).
 - **A second tier's update file.** Its header gives the kernel's size, which can be set beside the four boards' kernels to test the Dione reading ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - **A Panasonic update file.** None has been read yet. Whether it's locked like Pioneer's is the question.
-- **The navigation unit's map data.** The scrambling over it is undone, but the KIWI container under it has no public reader. Reading it would mean writing one ([updates](docs/updates.md#under-the-xor-a-proprietary-kiwi-container)).
+- **The navigation unit's payload.** The scrambling over it is undone. What is under it isn't confirmed, though it may be KIWI map data, and no tool for this file turned up. Reading it would mean writing one ([updates](docs/updates.md#under-the-xor-what-the-data-looks-like)).
 
 ## Not coming
 

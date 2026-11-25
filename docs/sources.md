@@ -120,6 +120,8 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 04:09 UTC. Used for: AGL's browsable index of its git repositories.
 - cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer  
   Read 2026-11-25 01:50 UTC, through GitHub's API.
+- Club-Lexus.ru. (n.d.). *Библиотеки и утилиты KIWI* [KIWI libraries and utilities] [File archive]. Retrieved November 25, 2026, from https://club-lexus.ru/fileserver/index.php?folder=3412  
+  Read 2026-11-25 18:00 UTC. Used for: the list of KIWI tools for Lexus (a disc unpacker, command-line utilities, source code and a note on how navigation discs are compressed). The page says only registered users can download them. The files were not downloaded.
 - Exemptions to Prohibition Against Circumvention, 37 C.F.R. § 201.40 (2024). https://www.ecfr.gov/current/title-37/section-201.40  
   Read 2026-11-25 06:17 UTC. Used for: the vehicle repair, vehicle data and security research exemptions as they stood when read, and the section's history note.
 - fail0verflow. (2014, May 12). *Enhancing the AVIC-5000NEX*. https://fail0verflow.com/blog/2014/enhancing-the-avic-5000nex/  
@@ -140,6 +142,8 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 01:50 UTC.
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering  
   Read 2026-11-25 01:50 UTC, through GitHub's API.
+- Murata, K. (n.d.). *Development of worldwide map data format (KIWI format) for car navigation system* (Paper IPC2001/F122) [Conference paper abstract]. FISITA. Retrieved November 25, 2026, from https://go.fisita.com/store/papers/IPC2001/F122  
+  Read 2026-11-25 18:00 UTC. Used for: the abstract only (the paper is sold, and wasn't bought): Murata writes for Toyota, says Toyota and several navigation makers worked on KIWI from 1996, that version 1.22 dates from May 2000, and that they "have made the map format and specification open". The page prints no date; the code IPC2001 suggests 2001, which is unverified.
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
   Read 2026-11-25 06:40 UTC. Used for: the flat-file sweep of Toyota's head unit bulletins. The field layout is at https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS.txt
 - onekey-sec. (2026). *unblob* (Version 26.6.4) [Computer software]. GitHub. https://github.com/onekey-sec/unblob  
@@ -151,7 +155,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Pioneer Corporation. (2019, August 1). *Car Navigation source code: GPL/LGPL source code* [Source code]. https://www.oss-pioneer.com/car2/nt/0003/files/index.html  
   Read 2026-11-25 04:32 UTC. Used for: the file list. It has a "Version 1.000 or later" set dated 1 July 2018 and a "Version 2.000 or later" set dated 1 August 2019. Files read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again from 2026-11-25 06:06 UTC, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read at 2026-11-25 06:06 UTC. Downloaded again at 2026-11-25 15:22 UTC and read at 15:23 UTC (625,530,194 bytes, SHA-256 `e52146016843a35329b6ddf94588280c016512e9277648d904f5103aad47907b`), inside the `dione` tarball: the 2017 copies of Alt's and Dione's device trees and U-Boot files.
 - profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122  
-  Read 2026-11-25 04:04 UTC, through GitHub's API.
+  Read 2026-11-25 04:04 UTC, through GitHub's API. Read again from 2026-11-25 18:00 UTC, through GitHub's API. Used for: the README, which calls `VOICEDAT.KWI` a Toyota navigation file in KIWI 1.22; and `kiwi122_voice_data_frame.pdf`, a five-page extract of the specification (the voice data frame chapter only, read as text from 18:01 UTC, in a scratch folder outside the repo). The word `RPRO` isn't in it.
 - RUVDS.com. (2020, July 30). *Как расшифровать прошивку автомобиля в неизвестном формате* [How to decrypt a car's firmware in an unknown format]. Habr. https://habr.com/ru/companies/ruvds/articles/513036/  
   Read 2026-11-25 03:35 UTC. Used for: the reverse-engineered obfuscation and LZF compression on a Toyota ECU calibration file. The page's metadata doesn't name an individual author.
 - sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research  
