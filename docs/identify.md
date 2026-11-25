@@ -288,7 +288,7 @@ The close-ups show the processor's lid. For `AJDK101` and `AJDK102` it was read 
 |---|---|---|
 | `AJDK099` | D171G5 | too blurry to read |
 | `AJDK101` | D172 | `7794` on the first line; the rest is too blurry |
-| `AJDK102` | D172G | `7794`, `0B43`, `6A42` |
+| `AJDK102` | D172G | `7794`, `0B43`, then `6A42` or `6442` (two readings of the third line's second character; the first two lines read the same both times) |
 | `AJDK104` | D172G5 | `7794`, `0B43`, `6493` |
 
 `7794` is the number in the R-Car E2's part name, R8A7794 ([chips](chips.md#which-chip)). The lid prints no "R8A" and no maker's name, so it's a match on four digits, not a full marking. If it holds, these are E2 boards, and of the four boards in Pioneer's source release only Dione uses an E2 ([software](software.md#which-board-is-the-corollas-audio-unit)). These are the units Pioneer sent to the lab in 2016 and 2017, not the car's own.
