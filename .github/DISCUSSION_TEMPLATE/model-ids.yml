@@ -43,6 +43,37 @@ body:
       label: Parts No.
       description: From the Model Information screen, if you saw it.
       placeholder: 86140-12350
+  - type: dropdown
+    id: original
+    attributes:
+      label: Is this the unit the car was built with?
+      description: Pick No if it was swapped or fitted after the car left the factory.
+      options:
+        - "Yes, as far as I know"
+        - "No, it was replaced or added later"
+        - "Not sure"
+    validations:
+      required: true
+  - type: dropdown
+    id: market
+    attributes:
+      label: Country the car was sold in
+      description: If it's another country, name it under Anything else.
+      options:
+        - "United States"
+        - "Canada"
+        - "Another country"
+        - "Not sure"
+    validations:
+      required: true
+  - type: input
+    id: read-on
+    attributes:
+      label: Date you read it
+      description: The day you looked at the screens.
+      placeholder: 24 November 2026
+    validations:
+      required: true
   - type: textarea
     id: notes
     attributes:

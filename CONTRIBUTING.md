@@ -4,7 +4,7 @@ Help is welcome, through [Discussions](https://github.com/CassieFox23/entune3-he
 
 ## What to post, and where
 
-- **Model IDs:** a Model ID from a car that isn't in the tables yet, with the model, year and tier, read off the car's own screen (Menu → Setup → General → Software Update). The software version and the Parts No. on the same screens help too.
+- **Model IDs:** a Model ID from a car that isn't in the tables yet, with the model, year and tier, read off the car's own screen (Menu → Setup → General → Software Update). The software version and the Parts No. on the same screens help too. The form also asks whether the unit is the one the car was built with, which country the car was sold in, and the date you read it.
 - **Corrections:** something here that's wrong or out of date, with a source: a bulletin, a document, a photo of a label or a screen, or a link.
 - **Q&A:** a question about these units, or about something in the notes.
 
