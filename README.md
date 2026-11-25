@@ -12,7 +12,7 @@ The short of it: you can update the unit yourself for free, but you can't read m
 
 New to this? Start with [identify](docs/identify.md) to find out which unit you have, or walk the six steps in [check your own unit](docs/check-your-unit.md).
 
-**Seen first-hand so far:** one unit, the Audio unit in a 2020 Corolla. Its screens gave Model ID `17TDT0NA-EA12`, Parts No. `86140-12350`, and software `1005`, then `1010` after an update, on 24 Nov 2026 ([identify](docs/identify.md#seen-on-a-real-unit)). What's true of that unit may not be true of yours.
+**Read off a car by its owner so far:** one unit, the Audio unit in a 2020 Corolla. Its screens gave Model ID `17TDT0NA-EA12`, Parts No. `86140-12350`, and software `1005`, then `1010` after an update, on 24 Nov 2026 ([identify](docs/identify.md#seen-on-a-real-unit)). What's true of that unit may not be true of yours.
 
 ## What it found (short version)
 

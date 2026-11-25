@@ -336,7 +336,7 @@ One row for each unit these notes can name, with each kind of identifier in its 
 | The unit on `AJDK099`'s label exhibit | – | `86140-33660` | Pioneer `PVH-2378ZT`, D171G5 | `AJDK099` | lid too blurry to read | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
 | The unit on `AJDK104`'s label exhibit | – | `86140-12170` | Pioneer `AVH-2298ZT`, D172G5 | `AJDK104` | lid reads `7794` | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
 | Pioneer's two 2020 filings | – | – | Pioneer SA211 and SN211 | `AJDK114`, `AJDK115` | Telechips' name on the lid, part number hidden | [board photos](#what-the-board-photos-show) |
-| Units in the Panasonic-titled bulletins | [the 2020 to 2022 table](#panasonic-2020-to-2022) and [the 2018 to 2020 one](#panasonic-2018-to-2020) | – | – | – for a whole unit. One 2018 manual prints `ACJ932YEAP01A727`, which fccid.io lists as a Bluetooth module (secondhand) | – | [FCC IDs](#fcc-ids) |
+| Units in the Panasonic-titled bulletins | [the 2020 to 2022 table](#panasonic-2020-to-2022) and [the 2018 to 2020 one](#panasonic-2018-to-2020) | – | – | – for a whole unit. One 2018 manual, for a car that wasn't read, prints `ACJ932YEAP01A727`, which fccid.io lists as a Bluetooth module (secondhand) | – | [FCC IDs](#fcc-ids) |
 | Units in the Denso-Ten-titled bulletin | [its table](#denso-ten) | – | – | – | – | [Denso-Ten](#denso-ten) |
 
 Three things the table shows:
