@@ -39,6 +39,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/software.md` and `docs/sources.md`: the Prius page's 2016-18 licence list, compared with the 2019-or-later one. The same Intel platform, but only the later list has `Entune_Service` and SmartDeviceLink.
 - `docs/software.md`, `docs/sources.md`, `README.md` and `MILESTONES.md`: Pioneer's apps archives, `App.zip` and `App_v2.zip`, opened. They hold stock libraries (Qt 5.4.2's build environment is most of the bytes), with no `.kwi` and no Pioneer application code. Five library folders still hold git `FETCH_HEAD` files that list 1,264 branch names from Pioneer's internal `17Model/17Cy` project, among them `Toyota_DiagCross_Check` and `L2_Stable_Lexus_Touchpanel`.
 - `docs/software.md`, `docs/sources.md`, `README.md` and `ROADMAP.md`: Pioneer's U-Boot boot path read for a signature check. Its 2013.01.01 source has no signed-image code. The boot record has a CRC-32, and `bootm` checks the kernel image's header CRC and, unless a `verify` setting says otherwise, its data CRC. What the shipped unit does isn't shown.
+- `docs/software-information.md`, `docs/sources.md` and `MILESTONES.md`: the four parts whose licences the screen reading missed (simple-mtpfs, iptables, soxr and libsoup), looked up in Pioneer's source release. They're GPL v2, GPL v2, LGPL v2.1 and the Library GPL v2 by the release's own files, labelled as the release's, not the screen's.
 
 ### Changed
 

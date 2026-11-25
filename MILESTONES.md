@@ -36,4 +36,4 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 ### The information
 
 - **Open the bulletins the sweep found.** Some Entune 3.0-era bulletins weren't read ([sources](docs/sources.md#the-flat-file-sweep)).
-- **Fill in the Software Information list.** Some licences and versions are still missing ([software-information](docs/software-information.md#filling-in-the-gaps)).
+- **Fill in the Software Information list.** A part's name, the English heading and the licence text past its opening lines are still missing. The licences of four parts are in the source release, though not read off the screen ([software-information](docs/software-information.md#filling-in-the-gaps)).

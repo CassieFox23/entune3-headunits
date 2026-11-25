@@ -84,4 +84,15 @@ Eight rows were also checked by eye on frames of the video: U-Boot, dhd, linux k
 
 ## Filling in the gaps
 
-The second pass, at twenty frames a second, added four rows and filled in three licences. The third read every frame in the 46 seconds around the gaps: it added two rows and settled or half-settled ten licences. Still missing: the licences for simple-mtpfs and iptables, the licence versions for soxr and libsoup, one part's name, the English heading, and everything past the GPL's opening lines, which the video never reaches. A slower video would get it: each screenful held still for about a second before the next swipe.
+The second pass, at twenty frames a second, added four rows and filled in three licences. The third read every frame in the 46 seconds around the gaps: it added two rows and settled or half-settled ten licences. Still missing from the screen: the licences for simple-mtpfs and iptables, the licence versions for soxr and libsoup (Pioneer's source release answers those four, below), one part's name, the English heading, and everything past the GPL's opening lines, which the video never reaches. A slower video would get it: each screenful held still for about a second before the next swipe.
+
+Pioneer's source release has the files for those four parts. It's the platform source of September 2017 and the apps archives of 2018 and 2019, and the Corolla's build may differ from it. What the files say:
+
+| Part | Version in the source release | What its files say |
+|---|---|---|
+| simple-mtpfs | a snapshot named `master`; its `configure.ac` says 0.2 | the Yocto recipe says `LICENSE = "GPLv2"`, and `COPYING` is the GNU General Public License, version 2 |
+| iptables | 1.4.21 | `COPYING` is the GNU General Public License, version 2, and the header of `iptables.c` says "either version 2 of the License, or (at your option) any later version" |
+| soxr | 0.1.2 | the file headers say "Licence for this file: LGPL v2.1" and point to a `LICENCE` file, which a search of the archive didn't find |
+| libsoup | 2.45.3 | `COPYING` is the GNU Library General Public License, version 2, and the README says "libsoup is licensed under the LGPL" |
+
+Those come from the release's files, not from the screen, so the screen's own wording on these four rows is still unread.
