@@ -14,7 +14,6 @@ The questions the notes can't answer yet are in the README's [open questions](RE
 
 - **Dione's console pins.** Dione's console is SCIF0, but its U-Boot sets the pins with raw register values. Decoding them against the E2 manual's pin controller section would say which pins carry it ([chips](docs/chips.md#renesass-own-e2-boards)).
 - **The E2's ball map.** The E2's pin table matches the RZ/G1E's row for row, but no E2 ball map or board schematic has turned up. SILK's circuit manual was once on Renesas's site ([chips](docs/chips.md#renesass-own-e2-boards)).
-- **Pioneer's source release.** Whether its boot code checks a signature before it starts the system ([software](docs/software.md#pioneers-source-release)).
 - **Bulletins not yet opened.** The flat-file sweep found Entune 3.0-era bulletins nobody has read. They're listed in [sources](docs/sources.md#the-flat-file-sweep).
 - **A second tier's update file.** Its header gives the kernel's size, which can be set beside the four boards' kernels to test the Dione reading ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - **A Panasonic Audio-unit update file.** The `DA` files read so far are two navigation files, `17TMT2NA-DA02` and, header only, `17TMT2NA-DA50` ([updates](docs/updates.md#the-navigation-meu-update)). No `17TDT…-DA…` Audio file has been read. Whether one is locked like Pioneer's is the question.

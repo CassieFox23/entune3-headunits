@@ -70,7 +70,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 ## Open questions
 
 - How much of AGL is in the shipped system? Pioneer's build has no AGL layer, and its kernel is set up for SELinux where AGL used Smack ([software](docs/software.md#pioneers-source-release)).
-- Is the Audio unit's system image really encrypted, and is it signed? Every test points to encryption, but that isn't proof ([updates](docs/updates.md#inside-one-update-file)).
+- Is the Audio unit's system image really encrypted, and is it signed? Every test points to encryption, but that isn't proof ([updates](docs/updates.md#inside-one-update-file)). The U-Boot source in Pioneer's release checks CRCs and has no signature code, though that's not necessarily what the shipped unit runs ([software](docs/software.md#where-the-parts-live)).
 - Is the Corolla's Audio unit really Dione? A boot log or a chip marking on a real unit would settle it ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - What unpacks a `.kwi`? Neither half of Pioneer's source release names one. The apps half is stock libraries, with no Pioneer application code found ([software](docs/software.md#quick-boot-what-snapshot-is)).
 - What is in the navigation unit's payload, and can it be read? It may be KIWI map data, but that isn't confirmed, and reading it would take a custom parser ([updates](docs/updates.md#under-the-xor-what-the-data-looks-like)).
