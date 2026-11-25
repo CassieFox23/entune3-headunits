@@ -243,19 +243,58 @@ Pioneer's filings say the unit is "installed in motor vehicle", so its FCC state
 
 That manual covers the sedan with the 1.8 L and 2.0 L engines and all three Entune tiers. Its PDF was made on 26 March 2019, which fits the 2020 model, but no model year was found on the pages read.
 
-So a Corolla that manual covers has one of those two units. Which one the Audio unit [above](#seen-on-a-real-unit) is isn't known:
-
-- Neither label exhibit shows its part number, `86140-12350`.
-- The manual lists both IDs without saying which tier gets which.
-- fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels.
-
-The label on the unit itself would settle it, but that's behind the dash.
+So a Corolla that manual covers has one of those two units. The manual doesn't say which tier gets which, and neither label exhibit shows the Audio unit's part number, `86140-12350` ([above](#seen-on-a-real-unit)).
 
 The printed manual in that same car is a different one, OM12L73U. A search on 24 Nov 2026 didn't find it online. Its Toyota Entune chapter (chapter 9, page 220) has a Certification box too, but for another part. It reads `FCC ID: LHJ-TVN`, which fccid.io lists as a Continental module with multi-band LTE and WCDMA. So that box is for the cellular module (DCM), not the head unit. The head unit's own box in that manual hasn't been found yet. Page 219 of the same chapter, under "Vehicles with DCM", says the product contains free and open source software and gives `https://www.toyota.com/opensource/dcm` for its licence information and source. On 25 Nov 2026 that address answered 404, and the Internet Archive had no working copy of it: its captures, from November 2022 on, are redirects and a 404.
 
-The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, what look like two memory chips above it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The chip markings can't be read. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels, with the whole board in frame.
-
 Panasonic's units are filed differently. A 2018 multimedia manual, [OM52L19U](sources.md#toyota-pages), prints `FCC ID: ACJ932YEAP01A727`. fccid.io lists that as a "Bluetooth Module Assy" from Panasonic Corporation of North America, filed in 2013. So it's a radio module's ID, not a whole head unit's. Which car that manual is for wasn't read.
+
+### Which one the Audio unit is
+
+`AJDK102`, going by the labels on two used `86140-12350` units sold online. Neither is the car's own unit, whose label is behind the dash. Both labels read the same:
+
+| On the label | Reads |
+|---|---|
+| Toyota part | `86140-12350` |
+| Pioneer model | `AVH-3198ZT` |
+| Pioneer's name | `D172G` |
+| FCC ID | `AJDK102` |
+
+One is the last photo of an [AH Parts listing](sources.md#parts-for-sale), the other a photo on a [CD4Car listing](sources.md#parts-for-sale), watermarked "Original Car Audio". The AH Parts listing's title gives `86140-02A50`, but its label photo shows `86140-12350`. The photos aren't in this repo.
+
+fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels. So the Audio unit's filing covers Wi-Fi. Whether its screens offer Wi-Fi to the driver hasn't been checked. Which tier `AJDK101` went into isn't known.
+
+### What the test reports say
+
+UL Japan wrote the test reports. None of the seven for `AJDK099`, `AJDK101`, `AJDK102` and `AJDK104` names the radio module or its maker. The ones for `AJDK099`, `AJDK102` and `AJDK104` call it only "(Module)" or "RF module", and `AJDK101`'s doesn't mention a module. The two Corolla IDs side by side:
+
+| | `AJDK101` (D172) | `AJDK102` (D172G) |
+|---|---|---|
+| Report issued | 8 Feb 2017 | 25 Jul 2017 |
+| Radios tested | Bluetooth | Bluetooth, and Wi-Fi (802.11b, g and n) at 2.4 GHz |
+| Country of mass production | USA | Mexico |
+| Also on the test bench | steering switch, microphone, rear camera, USB stick, four speakers, front panel | steering switch, microphone, rear camera, USB stick, four speakers, a Pioneer display, a Denso air-con ECU, a GPS antenna (Aisin `86860-71011`) and an XM antenna |
+
+The radio runs off 3.3 V and 1.8 V in both, through a U.FL antenna connector. The software the lab used to set transmit power was `B080` for Bluetooth in both, and `A115` for Wi-Fi in `AJDK102`.
+
+### What the board photos show
+
+The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, memory chips beside it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels.
+
+Read from the exhibits' own image files rather than from rendered pages, the close-ups show the processor's lid:
+
+| FCC ID | Pioneer's name | Processor lid reads |
+|---|---|---|
+| `AJDK099` | D171G5 | too blurry to read |
+| `AJDK101` | D172 | `7794` on the first line; the rest is too blurry |
+| `AJDK102` | D172G | `7794`, `0B43`, `6A42` |
+| `AJDK104` | D172G5 | `7794`, `0B43`, `6493` |
+
+`7794` is the number in the R-Car E2's part name, R8A7794 ([chips](chips.md#which-chip)). The lid prints no "R8A" and no maker's name, so it's a match on four digits, not a full marking. If it holds, these are E2 boards, and of the four boards in Pioneer's source release only Dione uses an E2 ([software](software.md#which-board-is-the-corollas-audio-unit)). These are the units Pioneer sent to the lab in 2016 and 2017, not the car's own.
+
+The same close-ups of `AJDK099`, `AJDK102` and `AJDK104` show an SK hynix `H5TQ4G63CFR`, which the distributor LCSC lists as a 4 Gbit DDR3 chip, and a Toshiba e-MMC whose number starts `THGBMHG6C1LBA`. LCSC lists the `THGBMHG6C1LBAIL` version as 8 GB; the end of the number isn't clear in every photo ([sources](sources.md#parts-for-sale)). The radio module's lid has no model name, only a logo and codes like `D635`.
+
+Pioneer's 2020 filings [`AJDK114`](https://fccid.io/AJDK114) (Pioneer's name SA211) and [`AJDK115`](https://fccid.io/AJDK115) (SN211), each a "Car Audio with Bluetooth/WLAN", are a different design. Their exhibits use the same board photos. The processor's lid shows Telechips' name, with the part number hidden under a pen mark. The radio module is labelled `Model: LBEE6ZZ1CL` and `FCC ID: VPYLB1CL`, which fccid.io lists as a Murata Manufacturing communication module, and the chip under its shield is printed `88W8887`. Which cars these two went into wasn't looked up.
 
 ## Telling them apart by eye
 

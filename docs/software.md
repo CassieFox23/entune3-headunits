@@ -146,7 +146,9 @@ Probably Dione. Two things point there, and neither is proof:
 - **The kernel's size.** An update file's header gives a number for each part that looks like its size ([updates](updates.md#the-header-byte-by-byte)). For `KERNEL` it's 3,658,546 in the Corolla's Audio file and 3,658,242 in the 2018 Camry's Audio file. The kernel image Pioneer built for Dione, device tree included, is 3,658,034 bytes: 512 and 208 bytes less. The other three boards' images are about 21,000, 35,000 and 141,000 bytes away.
 - **Wi-Fi.** The Corolla unit's own list names `dhd`, Broadcom's wireless driver ([software-information](software-information.md)). Titan's kernel is built without it. That only rules Titan out if the list is this unit's own. The source page it points to serves all four boards, so the list may be one notice they share.
 
-Why it isn't proof: the kernels in those update files are later builds than the one in this release, and a size can match by chance. A boot log, a readable chip marking or the unit's own label would settle it.
+Why it isn't proof: the kernels in those update files are later builds than the one in this release, and a size can match by chance. A boot log or a chip marking on the car's own unit would settle it.
+
+There's a third pointer. Used units with the same part number are labelled `AJDK102`, and the processor in that FCC filing's board photos has a lid reading `7794`, which matches the E2's R8A7794 on four digits ([identify](identify.md#what-the-board-photos-show)). Of the four boards here, only Dione uses an E2. That's the lab's unit, not the car's.
 
 If it is Dione, the Corolla's Audio unit has a Renesas R8A7794 with two Cortex-A7 cores and 1013 MiB of memory.
 

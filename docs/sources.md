@@ -184,22 +184,63 @@ Used on the [chips](chips.md) page, and all opened on 25 Nov 2026. The documents
 
 ## FCC filings
 
-Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit.
+Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit, unless its entry says otherwise.
 
 - Continental Automotive Systems, Inc. (2015, October 14). *Module with multi-band LTE and WCDMA, FCC ID LHJ-TVN* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/LHJ-TVN  
   Used for: the FCC ID in the printed manual's Toyota Entune chapter, which is the cellular module's.
 - fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 24, 2026, from https://fccid.io/AJD  
   Used for: Pioneer's other filings, for the dates.
+- Murata Manufacturing Co., Ltd. (2016, January 21). *Communication module, FCC ID VPYLB1CL* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/VPYLB1CL  
+  Used for: who makes the radio module in AJDK114 and AJDK115. Listing page only. Read 25 Nov 2026.
 - Panasonic Corporation of North America. (2013, July 4). *Bluetooth module assy, FCC ID ACJ932YEAP01A727* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/ACJ932YEAP01A727  
   Used for: what the FCC ID in manual OM52L19U belongs to. Read 25 Nov 2026.
-- Pioneer Corporation. (2016, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
+- Pioneer Corporation. (2016a, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
+- Pioneer Corporation. (2016b, October 18). *Test report(DSS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DSS-3167002  
+  Used for: whether it names the radio module. Read 25 Nov 2026.
+- Pioneer Corporation. (2016c, October 18). *Test report(DTS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DTS-3167033  
+  Used for: whether it names the radio module. Read 25 Nov 2026.
 - Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101
-- Pioneer Corporation. (2017b, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
-- Pioneer Corporation. (2017c, August 7). *Internal photos, FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838  
-  Used for: the internal photos for AJDK101, page 2.
-- Pioneer Corporation. (2017d, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
-- Pioneer Corporation. (2018, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
-  Used for: the internal photos for AJDK102, page 2.
+- Pioneer Corporation. (2017b, February 8). *Test report(DSS), FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Test-Report/Test-report-DSS-3278824  
+  Used for: sections 2 and 4: the unit, its radio, its country of mass production and what was on the test bench. Read 25 Nov 2026.
+- Pioneer Corporation. (2017c, April 17). *Internal photos, FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Internal-Photos/Internal-photos-3167038  
+  Used for: the processor's lid and the memory chips. Read 25 Nov 2026.
+- Pioneer Corporation. (2017d, August 3). *03 FCC Test Report_DSS, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Test-Report/03-FCC-Test-Report-DSS-3495347  
+  Used for: sections 2 and 4: the unit, its Bluetooth radio, its country of mass production and what was on the test bench. Read 25 Nov 2026.
+- Pioneer Corporation. (2017e, August 3). *03 FCC Test Report_DTS, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Test-Report/03-FCC-Test-Report-DTS-3495366  
+  Used for: sections 2 and 4: the Wi-Fi radio and its power settings. Read 25 Nov 2026.
+- Pioneer Corporation. (2017f, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
+- Pioneer Corporation. (2017g, August 7). *Internal photos, FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838  
+  Used for: the internal photos for AJDK101: page 2, and the processor's lid in the close-up's own image file, read 25 Nov 2026.
+- Pioneer Corporation. (2017h, September 18). *03 FCC Test Report_DSS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DSS-3567505  
+  Used for: whether it names the radio module. Read 25 Nov 2026.
+- Pioneer Corporation. (2017i, September 18). *03 FCC Test Report_DTS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DTS-3567538  
+  Used for: whether it names the radio module. Read 25 Nov 2026.
+- Pioneer Corporation. (2017j, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
+- Pioneer Corporation. (2018a, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
+  Used for: the internal photos for AJDK102: page 2, and the processor's lid and memory chips in the close-up's own image file, read 25 Nov 2026.
+- Pioneer Corporation. (2018b, March 18). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3567534  
+  Used for: the processor's lid and the memory chips. Read 25 Nov 2026.
+- Pioneer Corporation. (2020a, July 9). *Car audio with Bluetooth/WLAN, FCC ID AJDK114* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK114  
+  Used for: Pioneer's name for it, SA211, and its dates. Listing page only. Read 25 Nov 2026.
+- Pioneer Corporation. (2020b, July 9). *Car audio with Bluetooth/WLAN, FCC ID AJDK115* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK115  
+  Used for: Pioneer's name for it, SN211, and its dates. Listing page only. Read 25 Nov 2026.
+- Pioneer Corporation. (2021a, January 5). *04 Short-Term Confidential_Internal Photo, FCC ID AJDK115* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK115/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-4792932  
+  Used for: the processor's lid and the radio module. Read 25 Nov 2026.
+- Pioneer Corporation. (2021b, January 6). *04 Short-Term Confidential_Internal Photo, FCC ID AJDK114* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK114/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-4798973  
+  Used for: the processor's lid and the radio module. Read 25 Nov 2026.
+
+## Parts for sale
+
+Listings for used head units and for the chips on the boards. The photos aren't in this repo.
+
+- AH Parts Inc. (n.d.). *2020 Toyota Corolla radio & screen display assembly 86140-02A50* [Product listing]. Retrieved November 25, 2026, from https://ahparts.com/buy-used/2020-toyota-corolla-radio-screen-display-assembly-86140-02a50-8614002a50/439133-1  
+  Used for: the last of its 24 photos, the unit's label: Toyota part 86140-12350, AVH-3198ZT, D172G, FCC ID AJDK102. The listing was marked sold.
+- CD4Car. (n.d.). *2020 Toyota Corolla OEM multi media Bluetooth Car Play radio receiver with bezel* [Product listing]. Retrieved November 25, 2026, from https://www.cd4car.com/2020-toyota-corolla-oem-multi-media-bluetooth-car-play-radio-receiver-with-bezel/  
+  Used for: the label photo, which reads the same four lines. Its photos are watermarked "Original Car Audio".
+- LCSC Electronics. (n.d.-a). *H5TQ4G63CFR-RDC* [Product listing]. Retrieved November 25, 2026, from https://www.lcsc.com/product-detail/DDR-SDRAM_SK-HYNIX-H5TQ4G63CFR-RDC_C390898.html  
+  Used for: the chip's size and kind, 4 Gbit DDR3 SDRAM.
+- LCSC Electronics. (n.d.-b). *THGBMHG6C1LBAIL* [Product listing]. Retrieved November 25, 2026, from https://www.lcsc.com/product-detail/C391257.html  
+  Used for: the chip's size and kind, 8 GB e-MMC 5.1.
 
 ## A real unit
 

@@ -6,7 +6,7 @@ The manuals themselves aren't in this repo. Renesas's notice says its documents 
 
 ## Which chip
 
-- Nothing read here ties a chip to `AJDK101` or `AJDK102`. The board photos in both FCC filings are too small to read a chip marking ([identify](identify.md#fcc-ids)).
+- The Corolla's Audio unit, part `86140-12350`, is filed as `AJDK102`, going by the labels on two used units ([identify](identify.md#which-one-the-audio-unit-is)). The processor's lid in that filing's board photos reads `7794`, and so does the one in `AJDK104`'s; `AJDK101`'s first line does too. That matches the E2's part name, R8A7794, on four digits, with no "R8A" or maker's name printed ([identify](identify.md#what-the-board-photos-show)).
 - Pioneer's source release has four boards on three Renesas chips ([software](software.md#pioneers-source-release)). Renesas sells them as R-Car Gen2 parts, and each has a sibling in Renesas's RZ/G1 line:
 
 | Board | Chip | Renesas name | Sibling |
@@ -17,7 +17,7 @@ The manuals themselves aren't in this repo. Renesas's notice says its documents 
 
 The names come from Renesas's product pages and the Linux kernel's own lists (Renesas, n.d.-a, n.d.-b; Linux kernel contributors, 2026). Why the RZ/G1 parts count as siblings is [below](#the-rzg1-siblings). The RZ/G1N goes with the M2-N by name only.
 
-- The Corolla's Audio unit is probably Dione, so probably an E2 ([software](software.md#which-board-is-the-corollas-audio-unit)).
+- The Corolla's Audio unit is probably Dione, so probably an E2 ([software](software.md#which-board-is-the-corollas-audio-unit)). The `7794` lids point the same way, though they're on the units Pioneer sent to the lab, not the car's own.
 - NXP's i.MX 6 chips turn up only in relatives: the Android Camry unit DiPlay-Pioneer describes ([software](software.md#an-android-exception)), aftermarket Pioneer units ([related](related.md#pioneer-aftermarket-head-units)) and a CarPlay dongle ([related](related.md#wireless-carplay-and-android-auto-dongles)). Nothing read ties one to a Toyota FCC ID.
 
 ## Five kinds of document
@@ -110,7 +110,7 @@ The RZ/G1 chips are a second Renesas line, "for Rich Graphics Applications" on t
 
 ## What these don't settle
 
-- Which chip `AJDK101` and `AJDK102` carry.
+- Whether `7794` on the lid means the R8A7794 for certain, and whether the car's own unit has the same chip as the lab's.
 - Which of the E2's "option" blocks Pioneer's part has.
 - Whether the E2 has secure boot, and whether it's used.
 - Whether the E2's balls sit where the RZ/G1E's do.
