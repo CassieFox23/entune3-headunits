@@ -43,4 +43,43 @@ The Panasonic bulletin [T-SB-0046-20](sources.md#bulletins) adds a step first: t
 
 Update files are named `<Model ID>_<version>.kwi`. The versions in the file names line up with the bulletin text: T-SB-0071-20 is for Audio units on version 1009 or earlier, and its Audio files end in `_1010`.
 
-What's inside a `.kwi` file (a plain archive, or signed or encrypted) isn't known here. No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122), plays sound from a `VOICEDAT.KWI` Toyota navigation file. That's navigation data, and it may have nothing to do with these update files.
+No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122), plays sound from a `VOICEDAT.KWI` Toyota navigation file. That's navigation data, and it may have nothing to do with these update files.
+
+### Inside one update file
+
+On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. Its Model ID ends in `EA00`, not the car's `EA12`, and why isn't known. It was read here without being run or installed, with `xxd`, `binwalk` (signature scan only) and a short entropy script. The file isn't in this repo.
+
+**A plain header.** The first 516 bytes are readable. Strings carry their length in front (4 bytes, big-endian). The header holds:
+
+- the Model ID `17TDT0NA-EA00`, twice
+- the version, 1030, as a number
+- `Audio` and `program`
+- a release note, `Radio : Improved product appeal`
+- the prompt `Dealership Update Agree to continue:`
+- a table of seven parts:
+
+| Part | Version | Number after it (looks like a size) |
+|---|---|---|
+| `KERNEL` | `01001000` | 3,658,242 |
+| `RAMDISK` | `01001000` | 10,150,548 |
+| `SYSTEM` | `01001000` | 469,762,560 |
+| `SNAPSHOT` | `01001000` | 140,050,944 |
+| `UBOOT` | `01000200` | 651,776 |
+| `PMCSVP` | `20161017` | 2,741,373 |
+| `EXTVDATA` | `01308000` | 541,031,991 |
+
+A U-Boot bootloader, a kernel, a ramdisk and a system image is the usual layout for embedded Linux. Android devices use the same pieces, so this doesn't settle [AGL or Android](software.md). What `SNAPSHOT` and `PMCSVP` are isn't known.
+
+**Section one: the system parts, unreadable.** Two numbers near the top of the header add up to the end of this section. The second, `0x105bbad0`, looks like the payload's length, and the first, `0x105bbdd4`, is that plus `0x304`, so the payload seems to start at byte `0x304`. That leaves 256 bytes between the end of the readable header (`0x204`) and `0x304`. That's the size of an RSA-2048 signature, but nothing here proves it is one.
+
+From `0x204` to `0x105bbdd4` (about 262 MiB) the bytes look random all the way through:
+
+- Entropy is 7.99999 bits per byte in every 16 MiB block, and above 7.99 in every 64 KiB block. There's no padding or header between the parts.
+- Chi-square (a test of how evenly the 256 byte values turn up) is between 216 and 290 per 16 MiB block. Random bytes from `/dev/urandom` gave 237–297 in the same script.
+- binwalk finds no known format in it.
+
+That points to encryption, but these tests can't prove it. In a control run on the same machine, gzip, zstd and bzip2 output scored chi-square from about 22,000 to 368,000, far from random. xz output scored 256–293, which looks just like random. What argues against plain xz or LZMA is the missing headers: there's no xz magic, and a raw LZMA1 or LZMA2 decoder rejects the data at both `0x204` and `0x304`. The six system parts' numbers add up to 627,015,443, more than twice this section's size, so if those numbers are sizes, the parts are compressed as well.
+
+**Section two: voice data, readable.** From `0x105bbdd4` to the end (about 516 MiB) is `EXTVDATA`. It starts with the magic `CWYLZXLC`, the name `EXTVDATA`, the version and a table of little-endian offsets. The contents are in the clear: voice-recognition and text-to-speech files with Nuance copyright lines, voice files named after the voices Ava, Chantal and Paulina, `VBT_Grammar.fsth`, small ZIP archives, and settings files with paths like `/data/vr/data`.
+
+So the voice data can be read straight from the update file. The kernel and system can't be read with these tools, and if they're encrypted, no public key or tool for them turned up.

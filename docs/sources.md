@@ -35,4 +35,5 @@ These were found with web searches for the bulletin titles, like "Entune Audio H
 
 ## A real unit
 
+- One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
 - Photos of one 2020 Corolla's Software Update and Model Information screens, 24 Nov 2026. The photos aren't in this repo.
