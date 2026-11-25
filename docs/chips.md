@@ -107,7 +107,7 @@ Renesas made two E2 boards for developers: Alt, and a cheaper one called SILK, s
 
 | | Alt and SILK | Dione |
 |---|---|---|
-| Debug console | SCIF2. Today's Linux sets 115200 baud; Pioneer's 2017 copy of Alt sets 38400. On SILK it goes through a CP2102 USB-to-serial chip to a micro-USB socket | SCIF0 at 460800 baud, in U-Boot and in the quick-boot kernel line (`console=ttySC6`, which Dione's device tree maps to SCIF0) |
+| Debug console | SCIF2. Today's Linux sets 115200 baud; Pioneer's 2017 copy of Alt sets 38400. On SILK it goes through a CP2102 USB-to-serial chip to a micro-USB socket | SCIF0 at 460800 baud, in U-Boot and in the quick-boot kernel line (`console=ttySC6`, which Dione's device tree maps to SCIF0), on pins `GP3_30` and `GP3_31` (below) |
 | Boot flash | QSPI: a Spansion S25FL512S at 30 MHz in the device trees. SILK also has a 32-Mbit S25FL032P, picked with a switch | QSPI: a Spansion S25FL164K or a Macronix MX25L6433F, at 48.75 MHz on four data lines |
 | eMMC | MMCIF, 8 bits wide. SILK's chip is a Micron MTFC8GLWDQ, 8 GB | U-Boot reaches its MMC device through the same MMCIF block, and its settings place two copies each of the kernel and the root file system there (A and B). The kernel's device tree describes MMCIF but leaves it switched off, and the quick-boot line's root is `/dev/fsd1`, a name not traced here |
 | SD card | SDHI0 and SDHI1 on Alt, SDHI1 on SILK | SDHI0, with a card-detect line |
@@ -115,7 +115,11 @@ Renesas made two E2 boards for developers: Alt, and a cheaper one called SILK, s
 | Memory | 1 GB | 1013 MiB |
 | Audio | An Asahi Kasei AK4643 codec | Device-tree entries for an Asahi Kasei AK7738, an NXP Dirana3 and a Pioneer part called x8107 |
 
-The Dione column is Pioneer's board files, not a reading of the car's own unit, which is still only probably Dione. Alt's U-Boot sets its pins through Renesas's pin tables (`r8a7794_pinmux_init`). Dione's writes raw values straight into the pin controller's registers, so which pins its console uses can't be read off its files without decoding those values against the E2 manual's pin controller section. That's still to do.
+The Dione column is Pioneer's board files, not a reading of the car's own unit, which is still only probably Dione. Alt's U-Boot sets its pins through Renesas's pin tables (`r8a7794_pinmux_init`). Dione's writes raw values straight into the pin controller's registers, so its pin settings take decoding. That was done on 25 Nov 2026 with the pin tables in Pioneer's own kernel tree (`drivers/pinctrl/sh-pfc/pfc-r8a7794.c`), and the result was checked against the E2 manual.
+
+- **Dione's console is on port pins `GP3_30` (receive) and `GP3_31` (transmit).** Dione's U-Boot file writes `0x00139249` to the `IPSR8` register, which sets the two fields that choose those pins' functions (`IP8[19:17]` and `IP8[22:20]`) to option 1, `SCIF0_RXD_C` and `SCIF0_TXD_C`. It writes `0x80040000` to `MOD_SEL3`, whose two-bit SCIF0 field becomes 2, the setting the kernel's tables pair with the `_C` pins. It writes `0xDFFFF9FF` to `GPSR3`, which turns bits 30 and 31 from GPIO over to the chosen function.
+- **The E2 manual agrees.** Its pin list names `GP3_30` and `GP3_31` as `I2C0_SCL` and `I2C0_SDA` (Renesas, 2015, p. 4-24), and its option table gives `SCIF0_RXD_C` and `SCIF0_TXD_C` as option 1 for them (p. 5-36). So Dione hands the chip's I2C0 pins to its console. The other SCIF0 choices aren't selected: `_B` on `GP3_11` and `GP3_12`, `_D` on `GP3_27` and `GP3_28`, and the plain pair on `GP6_24` and `GP6_25`.
+- **That's port names, not pads.** The manual's pin list has a "Pin No." column, and it's empty. Which ball of the chip, and which pad on a board, carry these two is still unknown. The decode is of Pioneer's 2017 board files for Dione, and the car's own unit is still only probably Dione.
 
 - **A schematic.** None was found. eLinux's SILK page, as archived in 2019, linked Renesas's own "Circuit Manual" (`R-Car_E2_ADB_CIRCUIT_REV2.4.pdf`) and "Hardware Manual" (rev 2.02) on renesas.com (eLinux.org contributors, 2016). Those addresses answer 404 now, and the Internet Archive has only redirects and 404 pages for them, no copy of the files. A schematic's E2 symbol would carry the ball numbers the E2 manual leaves out.
 - **An early SILK manual.** silo.tips, a document-sharing site that isn't Renesas, shows the text of the SILK hardware manual's Rev 1.01 of 18 November 2014, marked "Preliminary" (Renesas, 2014). It was read as the site's page text, not as a PDF, and it's an older revision than the one eLinux linked. It has no ball numbers. It does give the E2's boot-device table, the mode-pin settings the public E2 manual leaves out, and its eight MD3 to MD1 settings are the same as the RZ/G1E's: 000 boots from a ROM on the external bus, 010, 100, 101 and 110 boot from QSPI at 48.75, 39, 78 and 39 MHz, and the rest are reserved. It sets SILK's pins to 101. It also names SCIF2 as the board's debug serial port.
@@ -134,14 +138,14 @@ The Dione column is Pioneer's board files, not a reading of the car's own unit, 
 - Which of the E2's "option" blocks Pioneer's part has.
 - Whether the E2 has secure boot, and whether it's used.
 - Whether the E2's balls sit where the RZ/G1E's do. The pin tables match row for row, but no E2 ball map or schematic was found.
-- Which pins Dione's console uses. Its port is SCIF0; its pin settings are raw register values in its U-Boot.
+- Which ball of the chip, and which pad on a board, carries Dione's console. Its pins are `GP3_30` and `GP3_31` ([above](#renesass-own-e2-boards)), but no ball map or schematic says where they go.
 - What the R-Car Gen2 common manual adds over the RZ/G one.
 
 ## What was read
 
 | Document | What was read |
 |---|---|
-| R-Car E2 manual | Front matter. Section 1: the overview, the block diagram (as a picture) and the specification list, most in full and the rest by search. Sections 2 and 3, one page each. Section 4's legends and notes, and Table 4.1 compared with the RZ/G1E's line by line, by script, with four rows also checked as pictures. Section 5, the pin controller's registers, wasn't read. |
+| R-Car E2 manual | Front matter. Section 1: the overview, the block diagram (as a picture) and the specification list, most in full and the rest by search. Sections 2 and 3, one page each. Section 4's legends and notes, and Table 4.1 compared with the RZ/G1E's line by line, by script, with four rows also checked as pictures. Section 5, the pin controller's registers, was read only for pages 5-12 and 5-36, the rows for `GP3[30]` and `GP3[31]` and their `IP8` options, after a search for SCIF0 (page 4-24, the pin list, too). |
 | RZ/G1E manual | The block diagram, CPU and mode-pin pages, as pictures. Table 4.1, compared with the E2's. The rest searched. |
 | RZ/G1M manual | The block diagram and package pages, as pictures. |
 | RZ/G1N manual | The cover. |
