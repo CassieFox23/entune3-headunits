@@ -6,12 +6,12 @@ Who owns what here: the licences on this repo's own files, the open source softw
 
 | What | Licence | Whose | Notes |
 |---|---|---|---|
-| The notes, the diagrams' content, the Discussions forms and the other Markdown files | [GPL-3.0](LICENSE) | Cassie_Fox | The write-up's own licence |
-| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | CC BY 4.0 | the Contributor Covenant, version 2.1 | Its attribution is at the end of the file |
-| The viewer code inside `docs/diagrams/*.html` | MIT | archify 3.2.0, by tt-a1i and Cocoon AI | Its notice is [below](#archify). archify moved to Apache-2.0 on 25 Oct 2026, after version 3.2.0 came out |
-| The JetBrains Mono font inside the same files | SIL Open Font License 1.1 | The JetBrains Mono Project Authors | The licence text is embedded in each file |
+| The notes, the content of the [diagrams](docs/diagrams.md), the [Discussions forms](.github/DISCUSSION_TEMPLATE/) and the other Markdown files | [GPL-3.0](LICENSE) | Cassie_Fox | The write-up's own licence |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | the [Contributor Covenant](https://www.contributor-covenant.org/version/2/1/code_of_conduct/), version 2.1 | Its attribution is at the end of the file |
+| The viewer code inside [`docs/diagrams/*.html`](docs/diagrams/) | [MIT](https://github.com/tt-a1i/archify/blob/v3.2.0/LICENSE) | [archify](https://github.com/tt-a1i/archify) 3.2.0, by tt-a1i and Cocoon AI | Its notice is [below](#archify). archify moved to [Apache-2.0](https://github.com/tt-a1i/archify/blob/main/LICENSE) on 25 Oct 2026, after version 3.2.0 came out |
+| The [JetBrains Mono](https://github.com/JetBrains/JetBrainsMono) font inside the same files | [SIL Open Font License 1.1](https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt) | The JetBrains Mono Project Authors | The licence text is embedded in each file |
 
-No firmware, update files or Toyota code are in this repo. Quotes from bulletins, manuals and datasheets are short and each links to its source.
+No firmware, update files or Toyota code are in this repo. Quotes from bulletins, manuals and datasheets are short and each links to its source ([sources](docs/sources.md)).
 
 ### archify
 
@@ -44,17 +44,17 @@ SOFTWARE.
 
 ## The head unit's open source parts
 
-The unit's own Software Information screen lists 51 entries; some parts show up more than once. By the licence the screen shows for each, as read from a video of it:
+The unit's own [Software Information screen](docs/software-information.md) lists 51 entries; some parts show up more than once. By the licence the screen shows for each, as read from a video of it:
 
 | Licence shown | Entries |
 |---|---|
-| LGPL v2.1 | 26, two of them "or later" |
-| GPL v2 | 17, one of them "or later" |
-| LGPL v2.0 | 4 |
+| [LGPL v2.1](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt) | 26, two of them "or later" |
+| [GPL v2](https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt) | 17, one of them "or later" |
+| [LGPL v2.0](https://www.gnu.org/licenses/old-licenses/lgpl-2.0.html) | 4 |
 | LGPL, version not read | 2 |
 | Not read | 2 |
 
-Some of those readings are marked unsure. The full list, with versions and copyright lines, is in [software-information](docs/software-information.md). Pioneer publishes the source for them at [oss-pioneer.com/car2/nt/0003](https://www.oss-pioneer.com/car2/nt/0003/) ([software](docs/software.md#pioneers-source-release)). None of it is in this repo.
+Some of those readings are marked unsure. The full list, with versions and copyright lines, is in [software-information](docs/software-information.md). Pioneer publishes the source for them at [oss-pioneer.com/car2/nt/0003](https://www.oss-pioneer.com/car2/nt/0003/) ([software](docs/software.md#pioneers-source-release)). None of it is in this repo. What those licences let you do is in [rights](docs/rights.md#the-open-source-licences).
 
 ## Projects and tools the notes link to
 
@@ -62,18 +62,18 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 
 | Project | What the notes use it for | Licence |
 |---|---|---|
-| [DiPlay-Pioneer](https://github.com/gggggggg9910/DiPlay-Pioneer) | Notes on an Android-based Camry unit | GPL-3.0 |
-| [DiPlay](https://github.com/shihabal3amri/DiPlay) | The CarPlay receiver DiPlay-Pioneer adapts | GPL-3.0 |
-| [pioneer-firmware](https://github.com/LennartF22/pioneer-firmware) | The aftermarket Pioneer update format | GPL-3.0 |
-| [wireless-carplay-dongle-reverse-engineering](https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering) | Wireless CarPlay dongles | GPL-3.0 |
-| [unblob](https://github.com/onekey-sec/unblob) | A tool run on the navigation update's data | MIT |
-| [subaru-starlink-research](https://github.com/sgayou/subaru-starlink-research) | Another brand's head unit | MIT |
-| [optskug/docs](https://github.com/optskug/docs) | Toyota's ECU security keys | CC BY 4.0 |
-| [HKG_Gen5W_ReverseEngineer](https://github.com/cantcs/HKG_Gen5W_ReverseEngineer) | Another brand's head unit | No licence file |
-| [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122) | Sound from a Toyota navigation voice file | No licence file |
-| [Linux](https://github.com/torvalds/linux) | Renesas pin-control files and the E2 boards' device trees | GPL-2.0 with the Linux syscall note (its `COPYING` file) |
-| [U-Boot](https://github.com/u-boot/u-boot) | The E2 boards' bootloader files | GPL-2.0, much of it also "any later version" (its `Licenses/README`) |
-| [archify](https://github.com/tt-a1i/archify) | Making the diagrams | Apache-2.0 today; MIT for version 3.2.0, which was used here |
+| [DiPlay-Pioneer](https://github.com/gggggggg9910/DiPlay-Pioneer) | Notes on an Android-based Camry unit ([software](docs/software.md#an-android-exception)) | [GPL-3.0](https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/LICENSE) |
+| [DiPlay](https://github.com/shihabal3amri/DiPlay) | The CarPlay receiver DiPlay-Pioneer adapts ([related](docs/related.md#toyota-head-units)) | [GPL-3.0](https://github.com/shihabal3amri/DiPlay/blob/main/LICENSE) |
+| [pioneer-firmware](https://github.com/LennartF22/pioneer-firmware) | The aftermarket Pioneer update format ([related](docs/related.md#pioneer-aftermarket-head-units)) | [GPL-3.0](https://github.com/LennartF22/pioneer-firmware/blob/main/LICENSE) |
+| [wireless-carplay-dongle-reverse-engineering](https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering) | Wireless CarPlay dongles ([related](docs/related.md#wireless-carplay-and-android-auto-dongles)) | [GPL-3.0](https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering/blob/master/LICENSE) |
+| [unblob](https://github.com/onekey-sec/unblob) | A tool run on the navigation update's data ([updates](docs/updates.md)) | [MIT](https://github.com/onekey-sec/unblob/blob/main/LICENSE) |
+| [subaru-starlink-research](https://github.com/sgayou/subaru-starlink-research) | Another brand's head unit ([related](docs/related.md#other-brands-for-how-its-done)) | [MIT](https://github.com/sgayou/subaru-starlink-research/blob/master/LICENSE) |
+| [optskug/docs](https://github.com/optskug/docs) | Toyota's ECU security keys ([related](docs/related.md#other-toyota-firmware-reverse-engineered)) | [CC BY 4.0](https://github.com/optskug/docs/blob/main/LICENSE) |
+| [HKG_Gen5W_ReverseEngineer](https://github.com/cantcs/HKG_Gen5W_ReverseEngineer) | Another brand's head unit ([related](docs/related.md#other-brands-for-how-its-done)) | No licence file |
+| [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122) | Sound from a Toyota navigation voice file ([updates](docs/updates.md)) | No licence file |
+| [Linux](https://github.com/torvalds/linux) | Renesas pin-control files and the E2 boards' device trees ([chips](docs/chips.md#renesass-own-e2-boards)) | GPL-2.0 with the Linux syscall note (its [`COPYING`](https://github.com/torvalds/linux/blob/master/COPYING) file) |
+| [U-Boot](https://github.com/u-boot/u-boot) | The E2 boards' bootloader files ([chips](docs/chips.md#renesass-own-e2-boards)) | GPL-2.0, much of it also "any later version" (its [`Licenses/README`](https://github.com/u-boot/u-boot/blob/master/Licenses/README)) |
+| [archify](https://github.com/tt-a1i/archify) | Making the diagrams ([diagrams](docs/diagrams.md#how-they-were-made)) | [Apache-2.0](https://github.com/tt-a1i/archify/blob/main/LICENSE) today; [MIT](https://github.com/tt-a1i/archify/blob/v3.2.0/LICENSE) for version 3.2.0, which was used here |
 
 ## Trademarks
 
