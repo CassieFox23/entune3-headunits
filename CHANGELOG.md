@@ -38,6 +38,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - The README and `CONTRIBUTING.md` said the maintainer writes every change. They now say what `AI_POLICY.md` says: Claude writes each change for the maintainer, who owns it.
 - `docs/updates.md` and `docs/related.md` use no em dashes, like the other pages, and the navigation section's tone is plainer: no "worthless", no scare quotes around "encryption".
 - `LEGAL.md` links more of what it names: the repo page behind each row, the licence texts, and each project's own licence file. The trademark list is as it was.
+- `docs/sources.md` opens like a reference list: a short lead that links each section, then its conventions as a list. The notes that are only about bulletins moved under Bulletins. Nothing was dropped.
 
 ### Fixed
 
