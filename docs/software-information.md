@@ -52,7 +52,7 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | [TagLib](https://taglib.org) | 1.9.1 | LGPL v2.0 | Scott Wheeler |
 | [libsndfile](https://libsndfile.github.io/libsndfile/) | 1.0.25 | LGPL v2.1 | Erik de Castro Lopo |
 | [gstreamer](https://gstreamer.freedesktop.org) | 1.2.3, marked "Vendor (Renesas)" | LGPL v2.0 | Wim Taymans and others |
-| [pulseaudio](https://wiki.freedesktop.org/www/Software/PulseAudio/) | 5.0 | LGPL v2.1 | a long list of names |
+| [pulseaudio](https://www.freedesktop.org/wiki/Software/PulseAudio/) | 5.0 | LGPL v2.1 | a long list of names |
 | Avahi | 0.6.31-r11.1 (unsure of the ending) | LGPL v2.1 | |
 | libdaemon | 0.14 | LGPL v2.1 | Lennart Poettering |
 | xdg_mime | chrome-38 | LGPL v2.0 | Lawrence E. Rosen |
