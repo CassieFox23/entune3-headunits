@@ -12,7 +12,17 @@ From the Linux Foundation's [announcement](https://www.linuxfoundation.org/press
 
 [Wikipedia's Entune page](https://en.wikipedia.org/wiki/Toyota_Entune) says Entune 3.0 is based on AGL, and that earlier Entune versions ran BlackBerry's QNX.
 
-AGL's own code is public and free to download. The main code is on AGL's [Gerrit server](https://gerrit.automotivelinux.org/gerrit/). Its [GitHub organisation](https://github.com/automotive-grade-linux) holds side projects and a few development mirrors, and its description there points back to Gerrit. It's the shared base, though, not Toyota's build of it.
+AGL's own code is public and free to download. The main code is on AGL's [Gerrit server](https://gerrit.automotivelinux.org/gerrit/), and [git.automotivelinux.org](https://git.automotivelinux.org/) is AGL's browsable index of its git repositories. Its [GitHub organisation](https://github.com/automotive-grade-linux) holds side projects and a few development mirrors, and its description there points back to Gerrit. It's the shared base, though, not Toyota's build of it.
+
+### AGL's licences
+
+AGL isn't under one licence. It's a whole Linux distribution, so it's a stack of them. Read on 24 Nov 2026:
+
+- **The build recipes.** The [`LICENSE` file](https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE) in `meta-agl`, AGL's core layer, calls it "a mix of MIT and GPLv2". The recipe metadata is MIT, scripts default to GPL version 2 only, and source kept beside a recipe follows the licence that recipe names. The one in `meta-agl-demo` opens the same way.
+- **AGL's own apps and services.** The three opened here are Apache 2.0: [`agl-service-hvac`](https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE), [`homescreen`](https://git.automotivelinux.org/apps/homescreen/tree/LICENSE) and [`flutter-ics-homescreen`](https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE). That's three of the 209 projects under `apps/` and `src/` on the Gerrit server, a sample and not a survey.
+- **Everything AGL pulls in** keeps its own licence. The Linux kernel, for one, is GPL-2.0.
+
+Why it matters for a head unit: MIT and Apache 2.0 let a maker ship changed code without publishing it. The GPL and LGPL parts are the ones that come with a right to their source. So a unit running AGL doesn't mean its maker owes anyone the whole system, only those parts. Which parts those are is what the unit's own notices should list ([open source notices](#open-source-notices)).
 
 ## An Android exception
 
