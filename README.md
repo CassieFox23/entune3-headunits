@@ -35,7 +35,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 - How much of AGL is in the shipped system? Pioneer's published platform build is plain Yocto Project Linux with no AGL layer ([software](docs/software.md#pioneers-source-release)). Its kernel is set up for SELinux, where AGL used Smack ([software](docs/software.md#what-the-kernel-is-set-up-for)). And one Camry unit studied elsewhere runs Android.
 - Is the system half of a `.kwi` update file really encrypted, and is it signed? It looks encrypted, and its voice-data half is plain ([updates](docs/updates.md#inside-one-update-file)).
 - Is the Corolla's Audio unit really Pioneer's Dione board? The kernel's size in its update file points there. A boot log, a chip marking or the unit's label would settle it ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
-- What unpacks a `.kwi`? Nothing in Pioneer's source release reads one ([software](docs/software.md#quick-boot-what-snapshot-is)).
+- What unpacks a `.kwi`? Nothing in the platform half of Pioneer's source release mentions one, and the apps half wasn't opened ([software](docs/software.md#quick-boot-what-snapshot-is)).
 - Where is the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
 - Which FCC ID is the Corolla's Audio unit, `AJDK101` or `AJDK102`? ([identify](docs/identify.md#fcc-ids))
 - Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)); 2021's trims are in [identify](docs/identify.md#2021-corolla) too.

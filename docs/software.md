@@ -144,7 +144,7 @@ Each tarball carries the kernel settings it was built with (`renesas-backport/.c
 Probably Dione. Two things point there, and neither is proof:
 
 - **The kernel's size.** An update file's header gives a number for each part that looks like its size ([updates](updates.md#the-header-byte-by-byte)). For `KERNEL` it's 3,658,546 in the Corolla's Audio file and 3,658,242 in the 2018 Camry's Audio file. The kernel image Pioneer built for Dione, device tree included, is 3,658,034 bytes: 512 and 208 bytes less. The other three boards' images are about 21,000, 35,000 and 141,000 bytes away.
-- **Wi-Fi.** The Corolla unit's own list names `dhd`, Broadcom's wireless driver ([software-information](software-information.md)). Titan's kernel is built without it.
+- **Wi-Fi.** The Corolla unit's own list names `dhd`, Broadcom's wireless driver ([software-information](software-information.md)). Titan's kernel is built without it. That only rules Titan out if the list is this unit's own. The source page it points to serves all four boards, so the list may be one notice they share.
 
 Why it isn't proof: the kernels in those update files are later builds than the one in this release, and a size can match by chance. A boot log, a readable chip marking or the unit's own label would settle it.
 
@@ -154,9 +154,9 @@ If it is Dione, the Corolla's Audio unit has a Renesas R8A7794 with two Cortex-A
 
 The same in all four boards' kernel settings:
 
-- **Android's drivers are on.** `CONFIG_ANDROID`, the binder, ashmem, the Android logger and the low memory killer are all switched on. On the three boards that have it, the Broadcom driver is told to load its firmware from `/system/vendor/firmware/fw_bcmdhd.bin`, an Android-style path. U-Boot's board files have a setting named "android console". That's the kernel's side only. The published userland is still the Yocto Project build above, and nothing here shows what Toyota's own apps run on.
-- **SELinux, not Smack.** SELinux is built in and set as the default security module. Smack is in the kernel tree but switched off. AGL's [Security Blueprint](https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/) names Smack as its mandatory access control layer (that page is from a later AGL release than these units).
-- **No Bluetooth and no CAN in the kernel.** Neither subsystem is switched on, so Bluetooth isn't run by the kernel's own stack, and the car's CAN bus isn't on this processor. Keen Lab found CAN on a separate board of small controllers in the Lexus unit, and U-Boot's Dione settings have a serial link named `UCOM`.
+- **Android's drivers are on, and Pioneer switched them on.** `CONFIG_ANDROID`, the binder, ashmem, the Android logger and the low memory killer are all set. Renesas's stock settings file for these chips (`shmobile_defconfig`) has none of them. Pioneer's own kernel recipe adds each one by name. On the three boards that have it, the Broadcom driver is told to load its firmware from `/system/vendor/firmware/fw_bcmdhd.bin`, an Android-style path. U-Boot's boot command hands the kernel `androidboot.console` and `init=/init`. That's the kernel's side only. The published userland is still the Yocto Project build above, and nothing here shows what Toyota's own apps run on.
+- **SELinux, not Smack.** SELinux is built in and set as the default security module, both by that same recipe. Smack is in the kernel tree but switched off. AGL's [Security Blueprint](https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/) names Smack as its mandatory access control layer (that page is from a later AGL release than these units).
+- **No Bluetooth and no CAN in the kernel.** Neither subsystem is switched on. So Bluetooth isn't run by the kernel's own stack, and the kernel has no CAN support of its own. Keen Lab found CAN on a separate board of small controllers in the Lexus unit. U-Boot's Dione settings have a serial link named `UCOM`, and its boot record tracks a "SubMicon" with its own A and B sides.
 - **Not switched on:** kernel module signing, dm-crypt and dm-verity. Switched on: kexec and debugfs.
 - **Storage:** an SPI NOR flash chip and an eMMC, the same pair Keen Lab found.
 
@@ -169,7 +169,7 @@ The `SNAPSHOT` part of an update file ([updates](updates.md#the-header-byte-by-b
 - `imgutil`, in the same layer, calls itself a "snapshot image utility". It works through `/dev/falcon` and keeps images in numbered banks: `save`, `restore`, `update`, `setbank`, `getbank`, `erase` and `info`. Its `update` takes one bank as the old image and writes the new one to another.
 - `imgutil`'s update file is its own small format: a CRC-32, then a gzip stream that names the revision it goes from and to and carries page-by-page changes. It isn't a `.kwi`.
 
-Nothing in the release reads a `.kwi`. The word "kwi" isn't in any text file or file name in any of the four tarballs. So whatever unpacks an update file isn't among the published parts.
+Nothing in the platform archive mentions a `.kwi`. The word isn't in any text file or file name in any of the four tarballs. In the Dione tarball, `.kwi` isn't in any of the 599 binary files either, or in the 1,481 files inside its nested archives. The apps archives, `App.zip` and `App_v2.zip`, weren't opened. So whatever unpacks an update file isn't in the platform half of the release.
 
 ### Where the parts live
 
@@ -179,10 +179,12 @@ U-Boot's files for Dione (`include/configs/dione.h` and `board/pioneer/dione/iau
 |---|---|---|
 | SPI NOR flash | U-Boot, side A and side B | from `0x10000` and from `0xB0000` |
 | SPI NOR flash | U-Boot's saved settings | `0x150000`, 64 KiB |
+| SPI NOR flash | the boot record, copy A and copy B | `0x180000` and `0x1C0000`, 512 bytes each |
 | eMMC | kernel A and kernel B | `0x02000000` and `0x02600000`, 6 MB at most |
 | eMMC | ramdisk A and ramdisk B | `0x02C00000` and `0x04600000`, 26 MB at most |
 
 - Everything comes in an A and a B copy, as Keen Lab found on the Lexus unit.
+- The boot record (`lib/iauto_bootcmd.c`) is guarded by a CRC-32. It holds the boot mode (normal, update, test mode or user update), the quick-boot mode (normal, snapshot boot, create snapshot or learning), and which side is live for the kernel, the ramdisk, the snapshot, the system, a "SubMicon" and "VR data". The Camry update file's voice part, `EXTVDATA`, has settings paths like `/data/vr/data` ([updates](updates.md#inside-one-update-file)), so "VR data" is probably that voice data. Whether the boot path checks a signature on anything wasn't read.
 - The flash chip is named in a comment: S25FL164K, with 64 KiB sectors. By its part number that's a 64-megabit chip, which is 8 MB, the size Keen Lab found.
 - The update file's numbers fit these slots. `KERNEL` is about 3.7 MB and `RAMDISK` about 10.4 MB. `UBOOT` is 651,776 bytes, which is `0x9F200`, just under the `0xA0000` between the start of U-Boot's side A and side B. Each side also holds a quick-boot "BIOS" and "handler" at fixed offsets, so `UBOOT` may be one whole side. That last step is a guess from the arithmetic.
 - Dione's device tree gives 1013 MiB of memory, keeps 16 MB back for an audio signal processor, and names three sound chips: an Asahi Kasei AK7738, an NXP Dirana3 and a Pioneer `x8107`.
