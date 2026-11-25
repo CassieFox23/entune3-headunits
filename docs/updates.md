@@ -23,7 +23,7 @@ The first box's four screens line up with the four 2020 Corolla Audio Model IDs 
 
 ## The dealer route
 
-The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. On Toyota's service site the same path answers with a redirect to the login page (checked 25 Nov 2026). Two bulletins for earlier head units, from 2016 and 2017, list `.kwi` files the same way: Panasonic's as `13T…-DA…` ([T-SB-0035-16](sources.md#bulletins)) and Fujitsu Ten's as `15T…-CA…` ([T-SB-0234-17 Rev2](sources.md#bulletins)). So the `.kwi` name is older than Entune 3.0. None of those files was fetched. For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
+The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. On Toyota's service site the same path answers with a redirect to the login page (checked 25 Nov 2026). Two bulletins for earlier head units, from 2016 and 2017, list `.kwi` files the same way: Panasonic's as `13T…-DA…` ([T-SB-0035-16](sources.md#bulletins)) and Fujitsu Ten's as `15T…-CA…` ([T-SB-0234-17 Rev2](sources.md#bulletins)). So the `.kwi` name is older than Entune 3.0. None of the files those bulletins list was fetched. Three `15T…-CA01` files with the same Model IDs as the 2017 bulletin's, at older versions, were read separately ([below](#other-update-files-read)). For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
 
 ## The steps in the car
 
@@ -223,6 +223,28 @@ What is readable is the structure, not the content: the plaintext `RPRO` directo
 No tool for this file turned up. The club-lexus.ru file archive lists KIWI tools for Lexus owners: a disc unpacker, command-line utilities and a note on how navigation discs are compressed ([sources](sources.md#other-pages)). Downloads there need a registered login, and none were downloaded or tried, so whether they handle this file is unknown.
 
 So the navigation payload has two layers: a repeating-XOR scramble, which is undone here, over a packed container that this page can't identify (it may be KIWI) and doesn't parse.
+
+## Other update files read
+
+Seven more `.kwi` files were read on 25 Nov 2026: their headers and a few measurements, nothing run or installed, and none is in this repo. Where each was downloaded from wasn't recorded for this page. The tests are the ones used above: the header fields, the entropy of the first megabyte of payload (8.000 would be random-looking), the share of repeated 16-byte blocks in the first 8 MB, and the entropy of the payload XORed with itself at a shift. A dip at 32 and its multiples is the sign of a 32-byte repeating key.
+
+### A second navigation file
+
+`17TMT2NA-DA50_0066.kwi` (433,995,218 bytes, SHA-256 `365b4a9859109627836f54f01216f51a9afe82f98f219df33a144c1b288303d3`) has the same shape as the `DA02` file ([above](#the-navigation-meu-update)). The header is 466 bytes, with `Navigation`, `program`, version `01150` and the release notes "Navigation : Improved stability" and "Various bug fixes". The payload opens on `RPRO`. About 23% of the 16-byte blocks in the first 8 MB repeat (22% for `DA02`), and the shifted entropy dips at shifts of 32 and 64 only: 6.70 and 5.62, against 7.91 at the other shifts (`DA02`: 7.73 and 7.68, against 7.97). So it carries the same kind of 32-byte repeating scramble. That it's the same key wasn't tested, and the payload wasn't unscrambled or opened. In both files the number at byte 4 of the header is larger than the file, by 21,088,000 bytes here and 17,943,296 for `DA02`. Why wasn't checked.
+
+### Two newer Audio files
+
+`19TDT1NA-EAP8_1790.kwi` (306,460,125 bytes, SHA-256 `957c13ae1e99b6ac4e7a94355d7adb4e6335478df029b8eda6bddb59cc7fa017`) and `19TDT2NA-EAP7_1790.kwi` (300,804,701 bytes, SHA-256 `c56b9cc2a942ba614a2084333e5d9acac9f5bfa9cb53bfa17060ae96efe566c3`) carry Pioneer's `EA…` letters. Both have a 653-byte header (the `17T` files' was 658), the release notes "Audio : Improved product appeal" and "Various bug fixes", and the same five parts, `KERNEL`, `RAMDISK`, `SYSTEM`, `SNAPSHOT` and `UBOOT`. Their versions are `03016700`, with `01000300` for `UBOOT` (the Corolla file's were `01202300` and `01000200`). The payload entropy is 8.000, no 16-byte block repeats and nothing dips at any shift, the same as the Audio files above, so nothing here suggests these are any less locked.
+
+All four Audio files read (`17TDT0NA-EA12`, `17TDT2NA-EA02`, `19TDT1NA-EAP8` and `19TDT2NA-EAP7`) begin their payload with the same 32 bytes. Why isn't known. A shared header block, or the same key and starting value, would both fit, and neither was tested.
+
+### Three older Denso-Ten-pattern files
+
+`15TBDANA-CA01_1127.kwi` (15,164,495 bytes, SHA-256 `39431b79ed849be627c13be586019ceaab34470a534b76c385f73f1748d367ca`), `15TDANNA-CA01_2215.kwi` (61,223,004 bytes, SHA-256 `f971179f82d7aa1362ad54d8e26bc926de1936173dba42fbce8a24e660bf059a`) and `15TDDANA-CA01_2215.kwi` (25,860,972 bytes, SHA-256 `a30a96eddf58901992188dbabcab4c27ceefc3f6cc67937d26d79e9d3c167f3e`). Bulletin [T-SB-0234-17 Rev2](sources.md#bulletins) lists the same three Model IDs for Entune Audio, Entune Audio Plus and Entune Premium Audio, at newer versions (`_1134` and `_2239`). The bulletins' pattern puts `CA…` with Denso-Ten ([who built it](identify.md#who-built-it)).
+
+The header has a different layout from the `17T` and `19T` files: 848 bytes for two and 902 for the Premium one. After the Model ID come entries labelled `name` and `data`, then `nam1` onward, each followed by `update` and a version such as `UU.11.27`, `CU.22.15` or `EU.22.15`. The part names read are `SH Base`, `Middle ware`, `Kernel`, `Device Driver`, `Bluetooth`, `Audio`, `Voice Recognition`, `Boot` and `BootSig`, and the Premium file adds `Navigation`. One entry in each shows no name of four or more characters. What `UU`, `CU` and `EU` stand for wasn't checked.
+
+The payloads begin with the same four bytes in all three files. Their entropy is about 7.44 over the first megabyte, against 8.000 for the Audio files, about 1% of the 16-byte blocks repeat, and the shift tests dip only slightly at 32 and 64 (7.96 and 7.97, against 7.99), nothing like the navigation files. So they aren't built like the `17T` and `19T` files. Whether they're encrypted, compressed or neither wasn't tested.
 
 ## Toyota's sunset notices
 

@@ -27,6 +27,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/sources.md`: two Toyota navigation manuals (OM0E140U and OM62086U) and five pages from denso-ten.com, each with its read time and SHA-256.
 - `docs/software.md`: what two Toyota navigation manuals point at (DENSO's `ivi/toyota` page, which can't be read here) and Denso-Ten's per-product source pages, including a Linux 3.10 LTSI pack that nothing read ties to Toyota. The README's Panasonic and Denso-Ten question says so.
 - `docs/related.md`: Toyota Touch 2, the European head unit line (Harman's part in it, the three tiers, three Harman declarations for Toyota), and Android Auto added after sale in the UK and Australia, with nine entries in `docs/sources.md`. Who builds a 2019 European Corolla's unit, and why US 2020 cars got no such update, weren't found.
+- `docs/updates.md`: "Other update files read", the headers of seven more `.kwi` files: a second navigation file, two newer Audio files and three older Denso-Ten-pattern files. The README and ROADMAP counts say so.
 
 ### Changed
 

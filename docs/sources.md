@@ -9,7 +9,7 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Toyota Motor Sales, USA. (2016, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0035-16). https://static.nhtsa.gov/odi/tsbs/2016/MC-10140580-9999.pdf  
   Read 2026-11-25 06:34 UTC. Covers: Panasonic, earlier head units. 2014–2015 4Runner, Highlander, Highlander HV, Sequoia, Tacoma, Tundra; 2015 Avalon, Avalon HV, Prius V, Sienna, Venza. Its files are named `13T…-DA…`.
 - Toyota Motor Sales, USA. (2017a, July 7). *Entune Audio head unit software update (Fujitsu Ten)* (Technical Service Bulletin T-SB-0234-17 Rev2). https://static.nhtsa.gov/odi/tsbs/2018/MC-10143941-9999.pdf  
-  Read 2026-11-25 06:34 UTC. Covers: Fujitsu Ten, earlier head units. 2016–2017 Camry, Camry HV; 2016–2018 Corolla, Prius C, RAV4, RAV4 HV. Its files are named `15T…-CA…`. Revised 20 July 2018.
+  Read 2026-11-25 06:34 UTC. Covers: Fujitsu Ten, earlier head units. 2016–2017 Camry, Camry HV; 2016–2018 Corolla, Prius C, RAV4, RAV4 HV. Its files are named `15T…-CA…`. Revised 20 July 2018. Read again at 2026-11-25 19:17 UTC for the table's three file names: `15TBDANA-CA01_1134`, `15TDDANA-CA01_2239` and `15TDANNA-CA01_2239`.
 - Toyota Motor Sales, USA. (2017b, August 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0274-17 Rev1). https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf  
   Read 2026-11-25 03:02 UTC. Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1021.kwi`. Revised 4 January 2018.
 - Toyota Motor Sales, USA. (2018a, June 22). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0052-18). https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf  
