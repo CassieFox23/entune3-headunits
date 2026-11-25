@@ -14,6 +14,13 @@ There are two ways to get Toyota's head unit software: the owner portal, which i
 
 Whether a given car has anything waiting only shows up once its VIN is entered.
 
+For one 2020 Corolla on 24 Nov 2026, the page named the car at the top ("2020 COROLLA", "Multimedia Unit Type : Without Navigation"), asked for "a blank USB 2.0 flash drive with a minimum storage capacity of 2 GB", and offered two boxes, each with a Get Updates link:
+
+- "7-in Screen w/Service Connect | 8-in Screen w/ Service Connect | 7-in Screen w/o Service Connect | 8-in Screen w/o Service Connect"
+- "Audio Plus"
+
+The first box's four screens line up with the four 2020 Corolla Audio Model IDs in the bulletins (7-inch and 8-inch, with and without DCM; see [identify](identify.md#2020-corolla)).
+
 ## The dealer route
 
 The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
@@ -49,7 +56,7 @@ No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audi
 
 On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. It was read here without being run or installed, with `xxd`, `binwalk` 3.1.0 (signature scan only) and a short entropy script. It wasn't checked against a checksum, and it isn't in this repo.
 
-**It may not be the Corolla's file.** Its Model ID is `17TDT0NA-EA00`, not the car's `EA12`. In Toyota's bulletins, `EA00` is the **2018 Camry's** Entune 3.0 Audio unit: [T-SB-0274-17](sources.md#bulletins) (`_1021`), [T-SB-0052-18](sources.md#bulletins) (`_1022`), and the Phase 3 zip `17TDT0NA-EA00_1990.zip` in T-SB-0055-19 and T-SB-0044-20. T-SB-0044-20 also lists 1030 among the versions those Camry and Sienna units ran before Phase 3. Why the portal offered it for this car isn't known, and the VIN that was typed in hasn't been double-checked. Version numbers also aren't one sequence across units: this 1030 is older than the Camry's Phase 3 version 1990.
+**It may not be the Corolla's file.** Its Model ID is `17TDT0NA-EA00`, not the car's `EA12`. In Toyota's bulletins, `EA00` is the **2018 Camry's** Entune 3.0 Audio unit: [T-SB-0274-17](sources.md#bulletins) (`_1021`), [T-SB-0052-18](sources.md#bulletins) (`_1022`), and the Phase 3 zip `17TDT0NA-EA00_1990.zip` in T-SB-0055-19 and T-SB-0044-20. T-SB-0044-20 also lists 1030 among the versions those Camry and Sienna units ran before Phase 3. That first lookup also named a 2020 Corolla at the top, but showed a single box, "Audio", where a second lookup of the same car the same night showed the two boxes above. Why the first one gave a Camry file isn't known. Version numbers also aren't one sequence across units: this 1030 is older than the Camry's Phase 3 version 1990.
 
 **A plain header.** The first 516 bytes are readable. Strings carry their length in front (4 bytes, big-endian). The header holds:
 
