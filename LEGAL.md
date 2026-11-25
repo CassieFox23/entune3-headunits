@@ -1,0 +1,97 @@
+# Legal
+
+Who owns what here: the licences on this repo's own files, the open source software the notes talk about, and the trademarks they name. It isn't legal advice; [DISCLAIMER.md](DISCLAIMER.md) and [rights](docs/rights.md) say more. Licences were read on 25 Nov 2026.
+
+## This repository
+
+| What | Licence | Whose | Notes |
+|---|---|---|---|
+| The notes, the diagrams' content, the Discussions forms and the other Markdown files | [GPL-3.0](LICENSE) | Cassie_Fox | The write-up's own licence |
+| [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | CC BY 4.0 | the Contributor Covenant, version 2.1 | Its attribution is at the end of the file |
+| The viewer code inside `docs/diagrams/*.html` | MIT | archify 3.2.0, by tt-a1i and Cocoon AI | Its notice is [below](#archify). archify moved to Apache-2.0 on 25 Oct 2026, after version 3.2.0 came out |
+| The JetBrains Mono font inside the same files | SIL Open Font License 1.1 | The JetBrains Mono Project Authors | The licence text is embedded in each file |
+
+No firmware, update files or Toyota code are in this repo. Quotes from bulletins, manuals and datasheets are short and each links to its source.
+
+### archify
+
+The diagrams were made with [archify](https://github.com/tt-a1i/archify) 3.2.0, and each `.html` file carries its viewer. archify 3.2.0's licence:
+
+```text
+MIT License
+
+Copyright (c) 2026 tt-a1i (Archify)
+Copyright (c) 2025 Cocoon AI
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
+
+## The head unit's open source parts
+
+The unit's own Software Information screen lists 51 entries; some parts show up more than once. By the licence the screen shows for each, as read from a video of it:
+
+| Licence shown | Entries |
+|---|---|
+| LGPL v2.1 | 26, two of them "or later" |
+| GPL v2 | 17, one of them "or later" |
+| LGPL v2.0 | 4 |
+| LGPL, version not read | 2 |
+| Not read | 2 |
+
+Some of those readings are marked unsure. The full list, with versions and copyright lines, is in [software-information](docs/software-information.md). Pioneer publishes the source for them at [oss-pioneer.com/car2/nt/0003](https://www.oss-pioneer.com/car2/nt/0003/) ([software](docs/software.md#pioneers-source-release)). None of it is in this repo.
+
+## Projects and tools the notes link to
+
+Each project's licence as GitHub reports it, or as its own licence file says where GitHub can't name one. "No licence file" means none was found, so the usual rule applies: all rights are kept by the author, and the notes only link to it.
+
+| Project | What the notes use it for | Licence |
+|---|---|---|
+| [DiPlay-Pioneer](https://github.com/gggggggg9910/DiPlay-Pioneer) | Notes on an Android-based Camry unit | GPL-3.0 |
+| [DiPlay](https://github.com/shihabal3amri/DiPlay) | The CarPlay receiver DiPlay-Pioneer adapts | GPL-3.0 |
+| [pioneer-firmware](https://github.com/LennartF22/pioneer-firmware) | The aftermarket Pioneer update format | GPL-3.0 |
+| [wireless-carplay-dongle-reverse-engineering](https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering) | Wireless CarPlay dongles | GPL-3.0 |
+| [unblob](https://github.com/onekey-sec/unblob) | A tool run on the navigation update's data | MIT |
+| [subaru-starlink-research](https://github.com/sgayou/subaru-starlink-research) | Another brand's head unit | MIT |
+| [optskug/docs](https://github.com/optskug/docs) | Toyota's ECU security keys | CC BY 4.0 |
+| [HKG_Gen5W_ReverseEngineer](https://github.com/cantcs/HKG_Gen5W_ReverseEngineer) | Another brand's head unit | No licence file |
+| [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122) | Sound from a Toyota navigation voice file | No licence file |
+| [Linux](https://github.com/torvalds/linux) | Renesas pin-control files and the E2 boards' device trees | GPL-2.0 with the Linux syscall note (its `COPYING` file) |
+| [U-Boot](https://github.com/u-boot/u-boot) | The E2 boards' bootloader files | GPL-2.0, much of it also "any later version" (its `Licenses/README`) |
+| [archify](https://github.com/tt-a1i/archify) | Making the diagrams | Apache-2.0 today; MIT for version 3.2.0, which was used here |
+
+## Trademarks
+
+- Toyota and Lexus are trademarks of Toyota Motor Corporation. Entune is the name Toyota gave these systems, and Toyota filed it as a US trademark in 2010; whether that filing is still live wasn't checked.
+- Pioneer is a trademark of Pioneer Corporation.
+- Panasonic is a trademark of Panasonic Holdings Corporation.
+- DENSO is a trademark of DENSO Corporation.
+- Renesas, R-Car and RZ/G are trademarks of Renesas Electronics Corporation.
+- NXP and i.MX are trademarks of NXP B.V.
+- Arm and Cortex are trademarks of Arm Limited.
+- Apple CarPlay is a trademark of Apple Inc.
+- Android and Android Auto are trademarks of Google LLC.
+- Amazon and Alexa are trademarks of Amazon.com, Inc. or its affiliates.
+- Linux is the registered trademark of Linus Torvalds in the U.S. and other countries.
+- Automotive Grade Linux and Yocto Project are trademarks of The Linux Foundation.
+- The Bluetooth word mark is owned by the Bluetooth SIG, Inc.
+- Wi-Fi is a trademark of the Wi-Fi Alliance.
+- QNX is a trademark of BlackBerry Limited.
+- Qt is a trademark of The Qt Company Ltd.
+
+Other names in these notes, of carmakers, chip and part makers, websites and projects, belong to their owners. They're used only to say what's being talked about. None of these companies made, checked or endorses this repo.

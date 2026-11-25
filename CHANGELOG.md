@@ -19,6 +19,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - The real unit's Setup has a Wi-Fi option, which fits `AJDK102`'s Wi-Fi band.
 - Which 2020 Corolla sedan trim got which tier, from Toyota's November 2018 launch press release, in `docs/identify.md`. The README's open question on it is gone.
 - `docs/chips.md`: Renesas's own E2 boards, Alt and SILK, beside Pioneer's Dione files (console, flash, eMMC, SD, Ethernet, memory, audio). The E2's and the RZ/G1E's pin tables, row by row: the same 340 pins in the same order, with the E2-only functions blanked on the RZ/G1E. SILK's boot-mode table from an early hardware manual. No schematic found.
+- `LEGAL.md`: the licences on the repo's own files (with archify's MIT notice for the viewer inside the diagrams), the head unit's open source parts by licence, the linked projects' licences, and the trademarks the notes name.
 - `DISCLAIMER.md`, and the repo's own rules: `AGENTS.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md` and this changelog. Feedback moves to Discussions, with a form for each category.
 
 ### Changed
