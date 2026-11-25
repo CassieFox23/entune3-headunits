@@ -32,6 +32,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/sources.md`: eight entries for DENSO's Toyota open source site: three pages read through pastes, the two Navigation source archives and the three Display licence files, each with its read time and SHA-256.
 - `docs/software.md`: what DENSO's `ivi/toyota` page offers. Its Navigation source is an Intel MeeGo system with a 2.6.37.6 kernel, its Display entries are T-Kernel licence lists with no source, and nothing read is a Linux 3.x, Yocto or AGL release for the Entune 3.0 years.
 - `docs/sources.md`: three more DENSO-related archives saved by hand (the 2016 Navigation-named source pack and the CCU 2022 source and licence files), with SHA-256s and read times. Their page entries weren't stated.
+- `docs/software.md`: three more DENSO archives. A Linux 3.8.0 Intel Bay Trail pack that names DENSO tickets, and a 2022 set with QNX hypervisor patches and Yocto-style Linux names on Intel x86-64. Neither is Renesas R-Car or AGL, and the 2022 set is later than the Entune 3.0 years.
 
 ### Changed
 
