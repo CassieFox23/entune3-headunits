@@ -19,7 +19,7 @@ For one 2020 Corolla on 24 Nov 2026, the page named the car at the top ("2020 CO
 - "7-in Screen w/Service Connect | 8-in Screen w/ Service Connect | 7-in Screen w/o Service Connect | 8-in Screen w/o Service Connect"
 - "Audio Plus"
 
-The first box's four screens line up with the four 2020 Corolla Audio Model IDs in the bulletins (7-inch and 8-inch, with and without DCM; see [identify](identify.md#2020-corolla)).
+The first box's four screens line up with the four 2020 Corolla Audio Model IDs in the bulletins (7-inch and 8-inch, with and without DCM; see [identify](identify.md#2020-corolla)). Its Get Updates link then asks you to "Choose Your ModelID" from those same four: `17TDT0NA-EA02`, `EA12`, `EA52` and `EA62`. So the Model ID off the Software Update screen is what you pick here.
 
 ## The dealer route
 
