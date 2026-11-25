@@ -25,6 +25,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/related.md`: Toyota's Global Infotainment System Portal, a different head unit family from Entune 3.0 (a Display Audio developed by Faurecia Clarion Electronics, with a Telechips-named Linux 3.18 source zip), with seven entries in `docs/sources.md`. Which cars carry it isn't known.
 - `LEGAL.md`'s trademark list names the companies in the portal note (Suzuki, Clarion, Faurecia, Telechips, Toyota Kirloskar Motor, Toyota Tsusho) and says who owns which marks wasn't checked.
 - `docs/sources.md`: two Toyota navigation manuals (OM0E140U and OM62086U) and five pages from denso-ten.com, each with its read time and SHA-256.
+- `docs/software.md`: what two Toyota navigation manuals point at (DENSO's `ivi/toyota` page, which can't be read here) and Denso-Ten's per-product source pages, including a Linux 3.10 LTSI pack that nothing read ties to Toyota. The README's Panasonic and Denso-Ten question says so.
 
 ### Changed
 
