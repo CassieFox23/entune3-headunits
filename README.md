@@ -29,6 +29,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/rights.md`](docs/rights.md) | What the open source licences, Toyota's own licence and the US law on digital locks each say you can and can't do |
+| [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
 
 ## Open questions
