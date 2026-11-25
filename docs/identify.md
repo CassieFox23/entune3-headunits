@@ -246,7 +246,7 @@ The tables above are what Toyota's bulletins say. This one is for units a person
 
 | Car | Sold in | Model ID | Software | Parts No. | Built with this unit? | Read |
 |---|---|---|---|---|---|---|
-| 2020 Corolla | not recorded | `17TDT0NA-EA12` (Audio) | `1005`, then `1010` after an update | `86140-12350` | not recorded | 24 Nov 2026, by the repo's owner ([more](#seen-on-a-real-unit)) |
+| 2020 Corolla | United States, by its owner's word | `17TDT0NA-EA12` (Audio) | `1005`, then `1010` after an update | `86140-12350` | not recorded | 24 Nov 2026, by the repo's owner ([more](#seen-on-a-real-unit)) |
 
 ### Screen readings that don't match a bulletin
 

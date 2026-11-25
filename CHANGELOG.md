@@ -76,6 +76,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `SECURITY.md`: the CVE Program's page for Panasonic is read by the repo's owner in a browser, so the link is seen to open. The line gives the page's two steps for a report: read the policy, then write to the address it links.
 - `SECURITY.md`: DENSO's sitemap and Contact Us page are read from copies the repo's owner saved. Neither names a place to report a security flaw, so the Denso line still says none found, and gives the general contact page's nearest fit.
 - `AGENTS.md` no longer asks for a line in the README's "Looked for, not found" list whenever a search finds nothing. The list itself stays.
+- `docs/identify.md`: the first row of units seen on real cars says the car was sold in the United States, on its owner's word. Whether its unit is the one the car was built with is still not recorded.
 
 ### Fixed
 
