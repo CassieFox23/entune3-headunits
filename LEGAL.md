@@ -93,5 +93,6 @@ Each project's licence as GitHub reports it, or as its own licence file says whe
 - Wi-Fi is a trademark of the Wi-Fi Alliance.
 - QNX is a trademark of BlackBerry Limited.
 - Qt is a trademark of The Qt Company Ltd.
+- Suzuki, Clarion, Faurecia, Telechips, Toyota Kirloskar Motor and Toyota Tsusho are company or brand names that appear in the note on Toyota's Global Infotainment System Portal ([related](docs/related.md)). They belong to their owners. Which marks each one holds, and who owns them today, wasn't checked.
 
 Other names in these notes, of carmakers, chip and part makers, websites and projects, belong to their owners. They're used only to say what's being talked about. None of these companies made, checked or endorses this repo.

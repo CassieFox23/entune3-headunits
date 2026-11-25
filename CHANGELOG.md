@@ -23,6 +23,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `DISCLAIMER.md`, and the repo's own rules: `AGENTS.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md` and this changelog. Feedback moves to Discussions, with a form for each category.
 - `MILESTONES.md`: the checkpoints the research has reached and the ones next, each linking to the page that backs it. The README's page table and `AGENTS.md`'s layout row name it, and the ROADMAP points to it.
 - `docs/related.md`: Toyota's Global Infotainment System Portal, a different head unit family from Entune 3.0 (a Display Audio developed by Faurecia Clarion Electronics, with a Telechips-named Linux 3.18 source zip), with seven entries in `docs/sources.md`. Which cars carry it isn't known.
+- `LEGAL.md`'s trademark list names the companies in the portal note (Suzuki, Clarion, Faurecia, Telechips, Toyota Kirloskar Motor, Toyota Tsusho) and says who owns which marks wasn't checked.
 
 ### Changed
 
