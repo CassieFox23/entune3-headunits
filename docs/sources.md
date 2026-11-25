@@ -1,6 +1,6 @@
 # Sources
 
-Everything here was read on 24 Nov 2026. Toyota's service bulletins are public on NHTSA's site, and each one names its market (all of these say USA).
+Everything here was opened on 24 Nov 2026. For the bulletins, that means the applicability box, the file tables and the parts quoted, not every page. They're public on NHTSA's site, and every one below names its market as USA.
 
 ## Bulletins
 

@@ -16,7 +16,7 @@ Whether a given car has anything waiting only shows up once its VIN is entered.
 
 ## The dealer route
 
-Each service bulletin links its update files into Toyota's dealer portal, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)). The links inside the bulletin PDFs look like `/t3Portal/calibration/17TDT0NA-EA62_1010`, which is a TIS path, so the files open only with a TIS login. The bulletins also send you to TIS for the USB drive requirements ("TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions"). TIS's current prices and terms haven't been checked for this repo.
+The bulletins say their update files can be downloaded by clicking the file names in their tables. In the PDFs, those links are relative paths like `/t3Portal/calibration/17TDT0NA-EA62_1010`, with no site name, so they go nowhere from NHTSA's copy. For the USB drive requirements, the bulletins send you to Toyota's service site, TIS ([techinfo.toyota.com](https://techinfo.toyota.com)): "TIS – Diagnostics – Reprogramming – Reference Documents – Multimedia Software Download Instructions". Getting into TIS, and what it costs, hasn't been checked for this repo.
 
 ## The steps in the car
 

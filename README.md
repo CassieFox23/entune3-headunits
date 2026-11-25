@@ -11,9 +11,9 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 ## The short version
 
 - **Every unit shows a Model ID.** Menu → Setup → General → Software Update. The first eight characters give the tier: `17TDT0NA` is Audio, `17TDT1NA` Audio Plus, `17TDT2NA` Premium Audio. See [identify](docs/identify.md).
-- **Every 2020 Corolla unit is Pioneer-built.** All three tiers are in Toyota's Pioneer bulletin. Wikipedia's "Audio Plus and Premium are Panasonic" holds for the Camry, not the Corolla.
+- **All three 2020 Corolla tiers are in Toyota's Pioneer bulletin**, so they're most likely all Pioneer-built. Wikipedia's "Audio Plus and Premium are Panasonic" matches the Camry's bulletins, not the Corolla's.
 - **Owners can get updates free, one at a time.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives the update file for that car, if there is one. There's no full system image to download. See [updates](docs/updates.md).
-- **It's meant to be Linux.** Toyota and the Linux Foundation said in 2017 that this generation runs Automotive Grade Linux, and Entune before it ran QNX. But one Pioneer-built Camry unit studied on GitHub runs Android 7.1.2. See [software](docs/software.md).
+- **It's meant to be Linux.** Toyota and the Linux Foundation said in 2017 that this generation runs Automotive Grade Linux. Wikipedia says Entune before it ran QNX. But one Pioneer-built Camry unit studied on GitHub runs Android 7.1.2. See [software](docs/software.md).
 - **Nobody has cracked it open in public**, as far as a search could find. The closest projects are in [related](docs/related.md).
 
 ## What's in here
@@ -31,7 +31,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 - Do the US units, the Pioneer ones especially, run AGL or Android?
 - What's inside a `.kwi` update file: a plain archive, or is it signed or encrypted?
 - Where does Toyota publish the GPL source for these units?
-- Which 2020 Corolla trims got which tier?
+- Which 2020 Corolla trims got which tier? (2021's are in [identify](docs/identify.md#2021-corolla).)
 - Are the slides or a video from the 2019 "Tuning Entune" talk online?
 
 ## Toyota

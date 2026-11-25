@@ -24,7 +24,7 @@ The first eight characters give the tier. This is how the bulletins pair IDs wit
 | `17TDT1NA` | Entune 3.0 Audio Plus |
 | `17TDT2NA` | Entune 3.0 Premium Audio |
 | `17TMT2NA` | A second file that Premium Audio units take as well |
-| `19TDT0NA` | Audio (2020–2021 units, after the "Entune" name was dropped) |
+| `19TDT0NA` | Audio (the 2020–2021 units in T-SB-0025-21) |
 | `19TDT1NA` | Audio **with SiriusXM**, or Audio Plus |
 | `19TDT2NA` | Premium Audio |
 
@@ -47,7 +47,7 @@ That's a pattern seen across [these bulletins](sources.md#bulletins), not someth
 
 ## 2020 Corolla
 
-From [T-SB-0071-20 Rev1](sources.md#bulletins) (Pioneer, July 2020, revised May 2021). All three tiers are in the Pioneer bulletin, so a 2020 Corolla's head unit is Pioneer-built, whatever its tier.
+From [T-SB-0071-20 Rev1](sources.md#bulletins) (Pioneer, July 2020, revised May 2021). All three tiers are in this Pioneer-titled bulletin, so a 2020 Corolla's head unit is most likely Pioneer-built whatever its tier. That's read from the bulletin's title. The Premium unit's second file has a `DA` code, the letters seen in Panasonic bulletins.
 
 | Head unit | Model ID | Notes from the bulletin |
 |---|---|---|
@@ -70,6 +70,16 @@ From [T-SB-0025-21](sources.md#bulletins) (Pioneer, May 2021).
 | Audio with SiriusXM | `19TDT1NA-EAP7` |
 | Audio Plus | `19TDT1NA-EAP8` |
 | Premium Audio | `19TDT2NA-EAP7` and `17TMT2NA-DA50` |
+
+Toyota's [2021 connected-services table](sources.md#toyota-pages) gives the sedan's trims:
+
+| Head unit | Standard on | Optional on |
+|---|---|---|
+| Audio | L, LE, SE, SE Apex Edition, SE Nightshade Edition | |
+| Audio Plus | XLE, XSE, XSE Apex Edition | SE (CVT) |
+| Premium Audio | | XLE, XSE |
+
+That's 2021 only. The 2020 table lists the tiers without trims.
 
 ## Corolla Hatchback
 

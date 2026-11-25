@@ -1,6 +1,6 @@
 # Related projects and leads
 
-Nothing public was found that roots an Entune 3.0 unit or dumps its firmware. These are the closest things, checked on 24 Nov 2026.
+A GitHub search and a few web searches on 24 Nov 2026 found nothing public that roots an Entune 3.0 unit or dumps its firmware. These are the closest things.
 
 ## Toyota head units
 
