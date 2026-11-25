@@ -57,11 +57,14 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Used for: the owner portal.
 - Toyota Motor Sales, U.S.A., Inc. (n.d.-d). *Toyota multimedia system updates: How to download the software update from your computer*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf  
   Used for: the owner portal's download guide.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-e). *Toyota vehicle software end user license agreement*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-e). *Toyota vehicle software end user license agreement*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf  
+  Used for: section 5 on open source software, and on 25 Nov 2026 sections 3, 7 and 9. The PDF was made on 10 August 2021.
 - Toyota Motor Sales, U.S.A., Inc. (2019, December 12). *Connected services | 2020 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf  
   Used for: which tiers each model came with.
 - Toyota Motor Sales, U.S.A., Inc. (2020, October). *Connected services | 2021 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf  
   Used for: which tiers each model came with.
+- Toyota Motor Sales, U.S.A., Inc. (2025, September 16). *Connected services terms of use*. https://www.toyota.com/content/dam/toyota/privacyvts/pdf/connected-services-terms-use.pdf  
+  Used for: section 2, on services and modified software. Read 25 Nov 2026.
 
 ## Other pages
 
@@ -78,11 +81,19 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
 - Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/  
   Used for: AGL's browsable index of its git repositories.
 - cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer
+- Exemptions to Prohibition Against Circumvention, 37 C.F.R. § 201.40 (2024). https://www.ecfr.gov/current/title-37/section-201.40  
+  Used for: the vehicle repair, vehicle data and security research exemptions as they stood on 25 Nov 2026, and the section's history note.
+- Free Software Foundation. (1991). *GNU General Public License, version 2*. https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt  
+  Used for: sections 0 to 3 and 6. Read 25 Nov 2026.
+- Free Software Foundation. (1999). *GNU Lesser General Public License, version 2.1*. https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt  
+  Used for: section 6. Read 25 Nov 2026.
 - gggggggg9910. (2026). *DiPlay-Pioneer* [Source code]. GitHub. https://github.com/gggggggg9910/DiPlay-Pioneer  
   Used for: the platform notes, https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/docs/PIONEER_HEADUNITS.md
 - JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/
 - LennartF22. (2025). *Pioneer AVH/AVIC firmware tools* [Source code]. GitHub. https://github.com/LennartF22/pioneer-firmware  
   Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. Read 25 Nov 2026.
+- Library of Congress, Copyright Office. (2024, October 28). Exemption to prohibition on circumvention of copyright protection systems for access control technologies. *Federal Register, 89*, 85437–85450. https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control  
+  Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes. Read 25 Nov 2026.
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
 - optskug. (2026). *openpilot/etc. on Toyota/Lexus/Subaru with TSK/ECU Security Key/SecOC* [Source code]. GitHub. https://github.com/optskug/docs  
@@ -103,6 +114,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Used for: Toyota's statement on Keen Security Lab's assessment.
 - *Tuning Entune: Exploiting hidden features of your car's computer* [Listing of a talk at Texas Cyber Summit 2019]. (n.d.). infocondb.org. https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer  
   Used for: the talk's listing. The page timed out when opened, so whether slides or a video exist is unknown.
+- U.S. Copyright Office. (n.d.). *Chapter 12: Copyright protection and management systems* (Circular 92). Retrieved November 25, 2026, from https://www.copyright.gov/title17/92chap12.html  
+  Used for: 17 U.S.C. 1201, sections (a), (f) and (j).
 
 ## FCC filings
 

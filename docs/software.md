@@ -65,7 +65,7 @@ Keen wrote that a full report would follow in 2021. Whether it came out wasn't c
 
 ## Open source notices
 
-Linux and many of the parts around it are GPL-licensed, so a car that ships them owes buyers the source for those parts. Toyota's [vehicle software licence](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf), section 5, says the vehicle "may contain free/open source software", and that more information on it "is provided via the Additional Terms – typically, in your Vehicle's Owner's Manual(s)".
+Linux and many of the parts around it are GPL-licensed, so a car that ships them owes buyers the source for those parts. Toyota's [vehicle software licence](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf), section 5, says the vehicle "may contain free/open source software", and that more information on it "is provided via the Additional Terms – typically, in your Vehicle's Owner's Manual(s)". What those licences, Toyota's own and US law each allow is in [rights](rights.md).
 
 A web search on 24 Nov 2026 turned up no public download of Toyota's source for these head units. The unit itself turned out to be the way in.
 
