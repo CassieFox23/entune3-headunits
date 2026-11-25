@@ -13,7 +13,7 @@ These are notes, not legal advice. Nobody with legal training has checked them. 
 | Install Toyota's own update from a USB stick | silent | allows it (section 9) | silent: no lock is broken |
 | Get, read, change and share the source of the listed GPL and LGPL parts | allow it (GPL sections 1 and 2) | points to those parts' own licences (section 5) | silent |
 | Copy or pass on Toyota's own software or its update files | silent for Toyota's own programs | forbids it (section 7 a and e) | silent |
-| Change the software on the unit | allow changing the GPL and LGPL parts; say nothing on whether the unit has to accept them | forbids changing "the Software" (section 7 b) unless the law or Toyota allows it | the texts pull apart; see [how they fit together](#how-they-fit-together) |
+| Change the software on the unit | allow changing the GPL and LGPL parts; whether the unit has to accept them isn't settled here | forbids changing "the Software" (section 7 b) unless the law or Toyota allows it | the texts pull apart; see [how they fit together](#how-they-fit-together) |
 | Reverse engineer Toyota's own programs | LGPL section 6 has a rule for programs that use an LGPL library | forbids it (section 7 c) unless the law or Toyota allows it | one narrow allowance, for making programs work together (section 1201 f) |
 | Get past a lock, such as decrypting an update file | silent | forbids it (section 7 f) | banned, unless an exemption fits (three might; each has limits) |
 | Make or hand out a tool that gets past a lock | silent | forbids making "any workaround" (section 7 f) | banned separately, and the exemptions don't reach it |
@@ -33,7 +33,7 @@ These are notes, not legal advice. Nobody with legal training has checked them. 
 
 The screen's notice is how Pioneer does the source part: it gives an address, and the source is there ([software](software.md#pioneers-source-release)). Whether what's published is complete for what's on the unit wasn't checked.
 
-The GPL version 2 text doesn't say a device has to accept a changed copy of a program. It's about copying, changing and sharing.
+Whether "installation" in that last quote means a device has to accept a changed copy isn't something these notes can settle. The licence's own subject is copying, changing and sharing.
 
 **The LGPL, version 2.1** ([text](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt)) lets a program that isn't open source use an LGPL library, with a condition on that program's own terms (section 6):
 
@@ -88,7 +88,7 @@ What to know about them:
 - **They lift the ban on the act only.** The section's opening says the prohibition "set forth in 17 U.S.C. 1201(a)(1)(A) shall not apply". It doesn't mention the ban on tools.
 - **They aren't a shield against other laws.** Both vehicle entries end: "Eligibility for this exemption is not a safe harbor from, or defense to, liability under other applicable laws". The security research entry says the same and names the Computer Fraud and Abuse Act.
 - **Each has a purpose built in.** Repair, diagnosis or "lawful modification of a vehicle or vessel function". Getting at "operational data". Good-faith security research. Whether reading a head unit's software out of curiosity fits any of them isn't something this page can say.
-- **Head units aren't singled out.** Some news write-ups say the vehicle exemption leaves out entertainment systems. The word "entertainment" isn't in the section as it stands, or in the [2024 rule](https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control) that set it. What it does leave out is "programs accessed through a separate subscription service". What earlier versions of the section said wasn't checked.
+- **Head units aren't singled out.** Some news write-ups say the vehicle exemption leaves out entertainment systems. The word "entertainment" isn't in the section as it stands. In the [2024 rule](https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control) that set it, the word turns up once, in the name of a trade group that opposed a different exemption. What it does leave out is "programs accessed through a separate subscription service". What earlier versions of the section said wasn't checked.
 - **They can change.** The section's history shows new versions in 2015, 2018, 2021 and 2024. In 2024 the repair and security research entries were renewed with nobody opposing.
 
 **Written into the law itself.** Section 1201(f) lets someone who "has lawfully obtained the right to use a copy of a computer program" get past a lock on part of it "for the sole purpose of identifying and analyzing those elements of the program that are necessary to achieve interoperability of an independently created computer program with other programs". Section 1201(j) covers security testing done "with the authorization of the owner or operator" of the computer.
