@@ -30,6 +30,29 @@ So at least one Pioneer-built Toyota unit runs Android, not AGL. The notes don't
 
 **Open question:** do the US Entune 3.0 units, Pioneer ones especially, run AGL or Android?
 
+## Inside a related unit
+
+The closest public teardown is Tencent Keen Security Lab's [write-up](https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/) of a **2017 Lexus NX300**, from March 2020. It isn't a Corolla and it doesn't name the unit's maker, so read it as a relative, not as the unit in these notes. What Keen found:
+
+- The head unit is two parts. The **DCU**, Display Control Unit, is the main one. The **MEU**, Multimedia Extension Unit, only supplies map data. A USB Ethernet cable joins them.
+- The DCU's main board has a Renesas R8A779x chip with two Cortex-A15 cores, a Broadcom BCM4339 for Wi-Fi and Bluetooth, two 512 MB RAM chips, an 8 GB eMMC and an 8 MB SPI NOR flash.
+- U-Boot sits in the NOR flash. The eMMC holds a Linux kernel, a device tree, a ramdisk and ext4 filesystems, plus "a snapshot image of Linux system that is used to enable quick boot". Second copies of the boot parts are kept for A/B updates.
+- A second board, which Keen calls the uCOM board, carries two small controllers that talk to the car's CAN bus.
+- That unit "does not support secure boot".
+- Keen got root on the DCU over Bluetooth, with no touch needed, and from there sent messages onto the car's CAN bus.
+
+Keen calls the system Linux. It doesn't mention AGL or Android.
+
+[Toyota's statement](https://global.toyota/en/newsroom/corporate/32120629.html) says it reproduced the results, that they "do not control steering, braking, or throttle", that vehicles then in production already had a fix, and that owners of some vehicles on the road could update the software.
+
+Why it matters here:
+
+- Toyota's Entune 3.0 bulletins use the same two names, DCU and MEU, and the Corolla's own Software Update screen says DCU ([identify](identify.md#what-the-id-means)).
+- The parts of an Entune 3.0 update file line up with that layout: `UBOOT`, `KERNEL`, `RAMDISK`, `SYSTEM`, and a `SNAPSHOT` that is most likely the same kind of quick-boot image ([updates](updates.md#inside-one-update-file)).
+- A Japanese advisory on a related Bluetooth flaw, [JVNVU#99396686](https://jvn.jp/en/vu/JVNVU99396686/), says the affected "2017 Model Year DCUs" went into the LC, LS, NX, RC, RC-F, **Camry and Sienna** built from October 2016 to October 2019, everywhere but Japan. The 2018 Camry and Sienna are Entune 3.0 cars ([sources](sources.md#bulletins)). The Corolla isn't on that list.
+
+Keen wrote that a full report would follow in 2021. Whether it came out wasn't checked.
+
 ## Open source notices
 
 Linux and many of the parts around it are GPL-licensed, so a car that ships them owes buyers the source for those parts. Toyota's [vehicle software licence](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf), section 5, says the vehicle "may contain free/open source software", and that more information on it "is provided via the Additional Terms – typically, in your Vehicle's Owner's Manual(s)".

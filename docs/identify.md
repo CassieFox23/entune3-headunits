@@ -30,10 +30,11 @@ The first eight characters give the tier. This is how the bulletins pair IDs wit
 | `19TDT1NA` | Audio **with SiriusXM**, or Audio Plus |
 | `19TDT2NA` | Premium Audio |
 
-Two things to know:
+Three things to know:
 
 - On the newer `19` units, a `1` doesn't always mean Audio Plus. [T-SB-0025-21](sources.md#bulletins) gives "Audio w/XM" units a `19TDT1NA` ID too.
-- The Panasonic bulletins label the `17TDT…` file **DCU** and the `17TMT2NA` file **MEU** ([T-SB-0161-19 Rev1](sources.md#bulletins)). What the two letters stand for isn't spelled out in anything read here.
+- The Panasonic bulletins label the `17TDT…` file **DCU** and the `17TMT2NA` file **MEU** ([T-SB-0161-19 Rev1](sources.md#bulletins)). The bulletins don't spell the letters out. Keen Security Lab's write-up of a 2017 Lexus head unit does: the DCU is the Display Control Unit, the main unit, and the MEU is the Multimedia Extension Unit, which supplies map data ([software](software.md#inside-a-related-unit)).
+- The `17` may be the platform's year. A Japanese advisory calls these "2017 Model Year DCUs" ([JVNVU#99396686](sources.md#other-pages)), and Pioneer's FCC names for its units are D172, D172G and D172G5 ([FCC IDs](#fcc-ids)). Nothing read here says so outright.
 
 ### Who built it
 
@@ -133,6 +134,35 @@ From [T-SB-0071-20 Rev1](sources.md#bulletins), Audio only:
 ## Other models
 
 The same bulletins cover the Avalon, C-HR, Camry, Highlander, Prius, RAV4 Prime, Sequoia, Sienna, Tacoma, Tundra and 4Runner. Those tables aren't copied here yet. In a few of them the PDF's layout makes it unclear which row belongs to which model, so check the bulletin itself. They're listed in [sources](sources.md#bulletins).
+
+## FCC IDs
+
+A head unit with Bluetooth or Wi-Fi needs an FCC ID, and the filing behind one is public: test reports, a label, and photos of the outside and the circuit board. These are Pioneer's filings for Toyota units, read on [fccid.io](sources.md#fcc-filings), a mirror of the FCC's records:
+
+| FCC ID | Application date | Pioneer's name for it | On the label exhibit |
+|---|---|---|---|
+| `AJDK099` | 18 Oct 2016 | D171G5 | `PVH-2378ZT`, Toyota part `86140-33660` |
+| `AJDK101` | 8 Feb 2017 | D172 | `AVH-4278ZTS2`, Toyota part `86140-08140` |
+| `AJDK102` | 3 Aug 2017 | D172G | `AVH-4888ZT`, Toyota part `86140-07150` |
+| `AJDK104` | 18 Sep 2017 | D172G5 | `AVH-2298ZT`, Toyota part `86140-12170` |
+
+Each label reads "MAIN UNIT PIONEER", then that name and the FCC ID. Which cars those four part numbers went into wasn't looked up, and whether all four are Entune 3.0 units isn't known.
+
+Pioneer's filings say the unit is "installed in motor vehicle", so its FCC statement is printed in the car's owner's manual instead of a manual of its own. One Corolla owner's manual, [OM12K77U](sources.md#toyota-pages), has it. The Certification box in its Entune audio chapter (page 332) reads:
+
+> FCC ID: AJDK101, AJDK102
+
+That manual covers the sedan with the 1.8 L and 2.0 L engines and all three Entune tiers. Its PDF was made on 26 March 2019, which fits the 2020 model, but no model year was found on the pages read.
+
+So a Corolla that manual covers has one of those two units. Which one the Audio unit [above](#seen-on-a-real-unit) is isn't known:
+
+- Neither label exhibit shows its part number, `86140-12350`.
+- The manual lists both IDs without saying which tier gets which.
+- fccid.io lists only 2402–2480 MHz, the Bluetooth band, for `AJDK101`. For `AJDK102` it also lists 2412–2462 MHz, the 2.4 GHz Wi-Fi channels.
+
+The label on the unit itself would settle it, but that's behind the dash.
+
+The [internal photos](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) for `AJDK102` show the main board: one large processor with smaller chips around it, and a shielded radio module. The chip markings couldn't be read in the copy looked at here.
 
 ## Telling them apart by eye
 

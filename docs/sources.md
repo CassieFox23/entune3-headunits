@@ -28,13 +28,26 @@ These were found with web searches for the bulletin titles, like "Entune Audio H
 - [Audio Multimedia System Updates](https://www.toyota.com/firmware-updates), the owner portal, and its [download guide](https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf)
 - [Multimedia owner's manual OM52L19U](https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf) (2018), page 42 of the PDF: the General settings, including the software information item
 - [Vehicle software end user licence agreement](https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf)
+- [Corolla owner's manual OM12K77U](https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf) (PDF made 26 March 2019), page 332: the FCC IDs in the Entune audio chapter's Certification box. Who runs that download address wasn't checked.
 - [2020 connected services table](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf) and [2021](https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf): which tiers each model came with
+- [Toyota's press release on its next multimedia system](https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/) (2021): it debuts in the fourth quarter of 2021
+- [Toyota Canada's Entune help page](https://www.toyota.ca/en/discover/connected-services/help-centre/entune/): "App Suite services were discontinued in October 2023"
 
 ## Other pages
 
 - [Linux Foundation: AGL platform debuts on the 2018 Toyota Camry](https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry) (31 May 2017)
 - [Wikipedia: Toyota Entune](https://en.wikipedia.org/wiki/Toyota_Entune)
+- [Keen Security Lab: Experimental Security Assessment on Lexus Cars](https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/) (30 March 2020), and [Toyota's statement](https://global.toyota/en/newsroom/corporate/32120629.html) on it
+- [JVNVU#99396686](https://jvn.jp/en/vu/JVNVU99396686/): "A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)" (30 March 2020)
 - The GitHub projects in [related](related.md)
+
+## FCC filings
+
+Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit.
+
+- [AJDK099](https://fccid.io/AJDK099), [AJDK101](https://fccid.io/AJDK101), [AJDK102](https://fccid.io/AJDK102) and [AJDK104](https://fccid.io/AJDK104), all Pioneer Corporation
+- The [internal photos](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) for AJDK102, page 2
+- [Pioneer's other filings](https://fccid.io/AJD), for the dates
 
 ## A real unit
 

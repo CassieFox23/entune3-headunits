@@ -77,7 +77,7 @@ On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` un
 | `PMCSVP` | `20161017` | 2,741,373 |
 | `EXTVDATA` | `01308000` | 541,031,991 |
 
-A U-Boot bootloader, a kernel, a ramdisk and a system image is the usual layout for embedded Linux. Android devices use the same pieces, so this doesn't settle [AGL or Android](software.md). What `SNAPSHOT` and `PMCSVP` are isn't known.
+A U-Boot bootloader, a kernel, a ramdisk and a system image is the usual layout for embedded Linux. Android devices use the same pieces, so this doesn't settle [AGL or Android](software.md). `SNAPSHOT` is most likely a quick-boot image: Keen Security Lab found "a snapshot image of Linux system that is used to enable quick boot" beside the kernel and ramdisk on a 2017 Lexus unit ([software](software.md#inside-a-related-unit)). That's a different unit, so it's a likely match, not a checked one. What `PMCSVP` is isn't known.
 
 **Section one: the system parts, unreadable.** Two numbers near the top of the header add up to the end of this section. The second, `0x105bbad0`, looks like the payload's length, and the first, `0x105bbdd4`, is that plus `0x304`, so the payload seems to start at byte `0x304`. That leaves 256 bytes between the end of the readable header (`0x204`) and `0x304`. That's the size of an RSA-2048 signature, but nothing here proves it is one.
 
