@@ -23,14 +23,17 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | libmtp | 1.1.8 | not read | Linus Walleij |
 | libfuse | 2.9.3 | LGPL, version not read | Miklos Szeredi |
 | simple-mtpfs | | not read | |
-| name not read | | GPLv2 | Wolfgang Denk, DENX Software Engineering |
+| U-Boot | 2013.01 | GPLv2 | Wolfgang Denk, DENX Software Engineering |
 | dhd | | GPLv2 | Broadcom Corporation |
+| linux kernel | 3.10 | not read | |
 | s3ctl | | GPLv2 | Renesas Electronics Corporation |
 | mmngr | | GPLv2 | Renesas Electronics Corporation |
 | uvcs | | GPLv2 | Renesas Electronics Corporation |
 | vspm | | GPLv2 (unsure) | Renesas |
 | sliptty | | GPLv2 | PIONEER CORPORATION, 2015 |
 | SGX Embedded Systems DDK | | GPLv2 | Imagination Technologies Ltd. |
+| alsa-lib | 1.0.27.2 | LGPL v2.1 | Abramo Bagnara |
+| libmemcpy | | LGPL v2.1 | Free Software Foundation |
 | util-linux | | not read | |
 | faad2 | | GPLv2 | M. Bakker, Nero AG |
 | libdaemon | | LGPL v2.1 | |
@@ -60,10 +63,13 @@ In the order they scroll past. "Not read" means the OCR didn't get it, not that 
 | a Thai font file, name partly read | | GPLv2, if the line after it belongs to this entry | Thai government bodies, then PIONEER CORPORATION, 2016 |
 | xtensa proxy-driver | | not read | Tensilica |
 
-Left out because too little of them read: an entry ending in "Bagnara" (LGPL v2.1), one with Thomas Graf's name (LGPL v2.1), one from Discretix Technologies, one mentioning gettext, and a few lines that could be a `libmemcpy`.
+Left out because too little of them read: an entry with Thomas Graf's name (LGPL v2.1), one from Discretix Technologies, and one mentioning gettext.
+
+Six rows were also checked by eye on frames of the video: U-Boot, dhd, linux kernel, SGX Embedded Systems DDK, alsa-lib and TagLib.
 
 ## What it tells us
 
+- **It's the platform in Pioneer's source release.** The screen lists U-Boot 2013.01 and linux kernel 3.10. The platform source has U-Boot v2013.01 and Linux 3.10.31 ([software](software.md#pioneers-source-release)).
 - **The source page fits this unit.** Seven versions here match the build notes in Pioneer's ReadMe archive: iptables 1.4.21, iproute2 3.17.0, TagLib 1.9.1, libdatrie 0.2.8, qrencode 3.4.4, soxr 0.1.2 and libsoup 2.45.3. One differs: the screen shows libthai 0.1.21, and the ReadMe names a 0.1.20 download.
 - **Renesas.** `s3ctl`, `mmngr` and `vspm` are Renesas's, and all three have kernel module recipes in the platform source ([software](software.md#pioneers-source-release)).
 - **Graphics.** "SGX Embedded Systems DDK" is Imagination Technologies' driver kit, so the graphics core is one of theirs.

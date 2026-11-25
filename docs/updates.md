@@ -120,7 +120,7 @@ Past the header it looks as random as the Camry file's system section. Entropy i
 That file went onto the 2020 Corolla's unit ([identify](identify.md#seen-on-a-real-unit)) on 24 Nov 2026 and took it from 1005 to 1010.
 
 - **The drive.** An 8 GB stick that reports itself as USB 2.0, with one FAT32 partition holding only the `.kwi` file at its root. Toyota's guide asks for a blank drive of 2 GB or more, and the portal for USB 2.0. Neither names a format. FAT32 worked.
-- **During.** The screen read "Installing the new software..." and asked to keep the media inserted. A photo taken when the unit's clock read 11:12 shows "Installing 2 of 4". The file's header lists five parts, so how they map to those four steps isn't known.
+- **During.** The screen read "Installing the new software..." and "Please keep the media inserted and do not turn off the engine. Do not connect or disconnect USB devices." A photo taken when the unit's clock read 11:12 shows "Installing 2 of 4". The file's header lists five parts, so how they map to those four steps isn't known.
 - **After.** When the unit's clock read 11:20, Software Update showed Current `1010` and New `–`, and Update History listed Audio, `1010`, 11/24/2026.
 
 The copy on the stick was checked against the download before it went to the car: the same SHA-256, and `cmp` found no difference.

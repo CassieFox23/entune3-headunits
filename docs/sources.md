@@ -1,6 +1,6 @@
 # Sources
 
-Everything here was opened on 24 Nov 2026. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist.
+Everything here was opened on 24 Nov 2026, unless its entry says otherwise. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`. More exist.
 
 ## Bulletins
 

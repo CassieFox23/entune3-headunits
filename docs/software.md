@@ -114,6 +114,7 @@ The ReadMe archives and `PF.zip` were read here without unpacking or running any
 What this settles, and what it doesn't:
 
 - **The chip family.** These boards use Renesas R-Car Gen2 chips, going by the `meta-rcar-gen2` layer. That's the family of the R8A779x chip Keen Lab found in a Lexus unit ([inside a related unit](#inside-a-related-unit)). Which of the four boards the Corolla's Audio unit is isn't known.
-- **AGL.** Nothing in the platform build names AGL. The distro is plain `poky`, and no AGL layer is in the layer list. A source release only has to carry the GPL and LGPL parts, so this doesn't rule out AGL code elsewhere in the shipped system. It does mean the base Pioneer published isn't AGL's own distribution.
+- **This unit.** The Corolla unit's own list names U-Boot 2013.01 and linux kernel 3.10 ([software-information](software-information.md)), the versions in this release.
+- **AGL.** Nothing in the platform release names AGL. In all four tarballs the distro is plain `poky` and the layer list is the same. A search of every path, and of about 3,500 build and text files in each tarball, found no mention of AGL; the kernel tree wasn't searched. A source release only has to carry the GPL and LGPL parts, so this doesn't rule out AGL code elsewhere in the shipped system. It does mean the base Pioneer published isn't AGL's own distribution.
 - **Android.** This is a different platform from the one DiPlay-Pioneer describes ([an Android exception](#an-android-exception)): Linux on Renesas chips here, Android on an NXP chip there.
 - **An odd detail.** The apps ReadMes give an example toolchain path with `cortexa9` in it, which matches none of these boards' cores. Why isn't known.
