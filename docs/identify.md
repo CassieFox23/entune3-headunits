@@ -137,7 +137,7 @@ The same bulletins cover the Avalon, C-HR, Camry, Highlander, Prius, RAV4 Prime,
 
 ## FCC IDs
 
-A head unit with Bluetooth or Wi-Fi needs an FCC ID, and the filing behind one is public: test reports, a label, and photos of the outside and the circuit board. These are Pioneer's filings for Toyota units, read on [fccid.io](sources.md#fcc-filings), a mirror of the FCC's records:
+A head unit with Bluetooth or Wi-Fi needs an FCC ID, and the filing behind one is public: test reports, a label, and photos of the outside and the circuit board. Here are four of Pioneer's filings for Toyota units, read on [fccid.io](sources.md#fcc-filings), a mirror of the FCC's records. Pioneer has others that weren't opened:
 
 | FCC ID | Application date | Pioneer's name for it | On the label exhibit |
 |---|---|---|---|
@@ -148,7 +148,7 @@ A head unit with Bluetooth or Wi-Fi needs an FCC ID, and the filing behind one i
 
 Each label reads "MAIN UNIT PIONEER", then that name and the FCC ID. Which cars those four part numbers went into wasn't looked up, and whether all four are Entune 3.0 units isn't known.
 
-Pioneer's filings say the unit is "installed in motor vehicle", so its FCC statement is printed in the car's owner's manual instead of a manual of its own. One Corolla owner's manual, [OM12K77U](sources.md#toyota-pages), has it. The Certification box in its Entune audio chapter (page 332) reads:
+Pioneer's filings say the unit is "installed in motor vehicle", so its FCC statement is printed in the car's owner's manual instead of a manual of its own. One Corolla owner's manual, [OM12K77U](sources.md#toyota-pages), has it. The Certification box in its Entune audio chapter (printed page 332, page 334 of the PDF) reads:
 
 > FCC ID: AJDK101, AJDK102
 
