@@ -324,6 +324,27 @@ The same close-ups of `AJDK099`, `AJDK102` and `AJDK104` show an SK hynix `H5TQ4
 
 Pioneer's 2020 filings [`AJDK114`](https://fccid.io/AJDK114) (Pioneer's name SA211) and [`AJDK115`](https://fccid.io/AJDK115) (SN211), each a "Car Audio with Bluetooth/WLAN", are a different design. Their exhibits use the same board photos. The processor's lid shows Telechips' name, with the part number hidden under a pen mark. The radio module is labelled `Model: LBEE6ZZ1CL` and `FCC ID: VPYLB1CL`, which fccid.io lists as a Murata Manufacturing communication module, and the chip under its shield is printed `88W8887`. Which cars these two went into wasn't looked up.
 
+## Every identifier, side by side
+
+One row for each unit these notes can name, with each kind of identifier in its own column. Nothing here is new: every cell is told elsewhere on this page, and the last column says where. A dash means this page doesn't have it.
+
+| Unit | Model ID | Toyota part | Maker's model and name | FCC ID | Processor | Told in |
+|---|---|---|---|---|---|---|
+| The 2020 Corolla's Audio unit (8-inch, with DCM) | `17TDT0NA-EA12`, on the car's screen | `86140-12350`, on the car's screen | Pioneer `AVH-3198ZT`, D172G, on the labels of two used units with that part number, not on the car's own | `AJDK102`, on those two labels | probably an R-Car E2 (worked out) | [the car](#seen-on-a-real-unit), [the labels](#which-one-the-audio-unit-is), [the board](software.md#which-board-is-the-corollas-audio-unit) |
+| The unit on `AJDK102`'s own label exhibit | – | `86140-07150` | Pioneer `AVH-4888ZT`, D172G | `AJDK102` | lid reads `7794` | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
+| The unit on `AJDK101`'s label exhibit | – | `86140-08140` | Pioneer `AVH-4278ZTS2`, D172 | `AJDK101` | lid's first line reads `7794` | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
+| The unit on `AJDK099`'s label exhibit | – | `86140-33660` | Pioneer `PVH-2378ZT`, D171G5 | `AJDK099` | lid too blurry to read | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
+| The unit on `AJDK104`'s label exhibit | – | `86140-12170` | Pioneer `AVH-2298ZT`, D172G5 | `AJDK104` | lid reads `7794` | [FCC IDs](#fcc-ids), [board photos](#what-the-board-photos-show) |
+| Pioneer's two 2020 filings | – | – | Pioneer SA211 and SN211 | `AJDK114`, `AJDK115` | Telechips' name on the lid, part number hidden | [board photos](#what-the-board-photos-show) |
+| Units in the Panasonic-titled bulletins | [the 2020 to 2022 table](#panasonic-2020-to-2022) and [the 2018 to 2020 one](#panasonic-2018-to-2020) | – | – | – for a whole unit. One 2018 manual prints `ACJ932YEAP01A727`, which fccid.io lists as a Bluetooth module (secondhand) | – | [FCC IDs](#fcc-ids) |
+| Units in the Denso-Ten-titled bulletin | [its table](#denso-ten) | – | – | – | – | [Denso-Ten](#denso-ten) |
+
+Three things the table shows:
+
+- **`AJDK102` covers two Toyota part numbers:** `86140-07150` on the filing's own label exhibit, and `86140-12350` on the two used units.
+- **The link from the car to `AJDK102` is worked out.** The Pioneer model, Pioneer's name and the FCC ID in the first row are from two used units' labels, tied to the car by its Parts No. The car's own label is behind the dash.
+- **Most cells are empty.** For the four label-exhibit rows, which cars those parts went into wasn't looked up, and whether all four are Entune 3.0 units isn't known. Which cars the 2020 filings' units went into wasn't looked up either. This page has no part number, and no whole-unit FCC ID, for a unit from the Panasonic or Denso-Ten bulletins.
+
 ## Telling them apart by eye
 
 [Wikipedia's Entune page](sources.md#other-pages) has this table for the three Entune 3.0 tiers:
@@ -358,5 +379,6 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | The labels on two used `86140-12350` units | Seen on a real unit | two sellers' photos; neither is the car's own unit |
 | That the Corolla's Audio unit is `AJDK102` | Worked out | those labels, and the Parts No. on the car's own screen |
 | That the processor is an R-Car E2 | Worked out | four digits on a lid in the filings' photos |
+| The table under "Every identifier, side by side" | Worked out | lining up cells that the rows above already grade; its last column says where each is told |
 | What the memory chips' part numbers mean | Secondhand | a distributor's listing |
 | The three-tier table under "Telling them apart by eye" | Secondhand | Wikipedia's Entune page; it doesn't match the Corolla |
