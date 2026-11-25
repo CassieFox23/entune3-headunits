@@ -31,6 +31,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/related.md`: who builds Europe's Toyota Touch 2, secondhand. A German owners' forum's list of Toyota Motor Europe bulletins names Panasonic for the main unit and Harman beside it, and has the retrofit bulletin that added Apple CarPlay and Android Auto. The bulletins themselves weren't read. Three entries in `docs/sources.md`.
 - `docs/sources.md`: eight entries for DENSO's Toyota open source site: three pages read through pastes, the two Navigation source archives and the three Display licence files, each with its read time and SHA-256.
 - `docs/software.md`: what DENSO's `ivi/toyota` page offers. Its Navigation source is an Intel MeeGo system with a 2.6.37.6 kernel, its Display entries are T-Kernel licence lists with no source, and nothing read is a Linux 3.x, Yocto or AGL release for the Entune 3.0 years.
+- `docs/sources.md`: three more DENSO-related archives saved by hand (the 2016 Navigation-named source pack and the CCU 2022 source and licence files), with SHA-256s and read times. Their page entries weren't stated.
 
 ### Changed
 

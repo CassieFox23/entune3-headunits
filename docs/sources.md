@@ -214,6 +214,8 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 05:27 UTC. Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. One package its README links, https://pioneer03.s3.amazonaws.com/firmware/AVH-Z9200BT_DAB_FW_Ver_107.zip, was read in place at 2026-11-25 06:34 UTC (SHA-256 `a1ebe0e2ec8aa7ee8708152ef1541bccb3438293c1398cb88b7f7f2ca212d7d2`). It isn't in this repo.
 - Library of Congress, Copyright Office. (2024, October 28). Exemption to prohibition on circumvention of copyright protection systems for access control technologies. *Federal Register, 89*, 85437–85450. https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control  
   Read 2026-11-25 06:27 UTC. Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes.
+- *License Information_CCU_2022.zip* [Licence texts]. (n.d.-a). Saved by hand; the page it came from and its address weren't stated.  
+  Read 2026-11-25 19:58 UTC. 587,434 bytes, SHA-256 `d112f66f0e9f4bccdf9d0027322e54c251c51c29f2ad9786e8dbb686ae1abdf5`, `unzip -t` clean. It holds one text file, `License Information_CCU_2022.txt` (8,000,654 bytes, dated 21 September 2023 by the zip). Used for: its package list (744 lines ending `corei7_64`, Yocto-style names) and its mentions of QNX and DENSO. Not in this repo.
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry  
   Read 2026-11-25 01:50 UTC.
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering  
@@ -238,6 +240,10 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 01:50 UTC, through GitHub's API.
 - shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay  
   Read 2026-11-25 01:50 UTC, through GitHub's API.
+- *Source Code_CCU_2022.zip* [Source code archive]. (n.d.-b). Saved by hand; the page it came from and its address weren't stated.  
+  Read 2026-11-25 19:58 UTC, by its file list. 731,663,227 bytes, 193 entries, SHA-256 `1086f05c2487f0ee57e3fddf16a9e5c4c617042295262f44c64d5fde63aeabb6`, `unzip -t` clean. Used for: its folders and file names. Never run, and not in this repo.
+- *sourcecode_to16001_00.zip* [Source code archive]. (n.d.-c). Saved by hand; the page it came from and its address weren't stated. Its name matches [DENSO's `sourcecode_to…` archives](sources.md#other-pages).  
+  Read 2026-11-25 19:58 UTC, by its file list, and at 19:59 UTC a search of its RPMs' specs, patches and small source files for Toyota, Lexus, Entune and DENSO. 370,151,876 bytes, 117 entries, SHA-256 `55efb9b139e039eb326df0ed317551322142e1923388eb7b5f2700dc4425774a`, `unzip -t` clean. Used for: its contents, and the kernel RPM's spec and patch names. Never run, and not in this repo.
 - Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/  
   Read 2026-11-25 03:34 UTC.
 - Toyota Corolla Forum. (2019a, October 30). *Navigationssoftware-Update der Multimedia Extension Unit* [Navigation software update of the Multimedia Extension Unit] [Forum thread, page 1]. https://www.toyota-corolla-forum.de/forum/thread/129-navigationssoftware-update-der-multimedia-extension-unit/  
