@@ -115,7 +115,7 @@ None of those is settled here.
 ## What this repo holds
 
 - Notes, with a source on every claim. No firmware, no keys, and no tool for getting past a lock.
-- From two update files: names, version strings, release notes, sizes, and measurements of the part that can't be read. Nothing was decrypted.
+- From the update files read here: names, version strings, release notes, sizes, and measurements of the parts that can't be read. The navigation file's scrambling was undone to test it ([updates](updates.md#its-payload-is-a-repeating-key-xor)); the value that undoes it isn't printed, and nothing from under it is quoted.
 - From Pioneer's source release: notes on source Pioneer itself published, under the GPL, the LGPL and a few BSD-licensed files.
 - Links to other people's projects ([related](related.md)). Some of those are tools for other head units, and the page says what each one does. None is copied in here.
 

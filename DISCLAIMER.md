@@ -23,7 +23,7 @@ Updating, opening or changing a head unit can stop it working, and it may matter
 ## What's in here and what isn't
 
 - No firmware, no update files and no Toyota code. From the update files, only part names, version strings, release notes, sizes and a few file names are quoted.
-- One thing goes further: [updates](docs/updates.md#its-payload-is-a-repeating-key-xor) prints the 32-byte value that undoes the scrambling on the navigation unit's update file. The map data under it is in a format no public tool reads, and none of that file is in here.
+- No keys. The scrambling on the navigation unit's update file was undone to test it, and [updates](docs/updates.md#its-payload-is-a-repeating-key-xor) says how, but the value that undoes it isn't printed. The map data under it is in a format no public tool reads, and none of that file is in here.
 - Quotes from bulletins, manuals and datasheets are short and link back to where they came from. The chip manuals themselves aren't in here.
 - Links to other people's projects are only links. This repo doesn't vouch for them or for what they do.
 - No VINs, and none are wanted. See [Help](README.md#help).

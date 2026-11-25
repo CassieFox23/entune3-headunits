@@ -201,13 +201,9 @@ The payload opens, in the clear, with an `RPRO` container header: the magic `RPR
 - A period scan (the entropy of `byte[i] ^ byte[i+P]`) dips at **every multiple of 32 bytes** and nowhere else — the signature of a 32-byte repeating key.
 - About **1,300 block pairs differ in exactly one byte**, where a real block cipher (which avalanches) gives essentially none. So the transform preserves structure; it is not AES or any strong cipher.
 
-Because the map data is full of zero-padding, the keystream shows through wherever the plaintext is zero (that is what those two million-hit blocks are). That makes the key recoverable with no prior knowledge, by taking the most common byte at each position modulo 32. The recovered 32-byte key is:
+Because the map data is full of zero-padding, the keystream shows through wherever the plaintext is zero (that is what those two million-hit blocks are). That makes the key recoverable with no prior knowledge, by taking the most common byte at each position modulo 32. The recovered 32 bytes aren't printed here.
 
-```
-(left out)
-```
-
-XOR-decrypting with it is self-checking: a region a quarter of the way into the file turns into **97% zero bytes** (entropy 0.35). So the navigation update's "encryption" is a worthless repeating XOR. This is the exact weakness the Audio file was tested for and did not have ([what the encryption protects](#what-the-encryption-protects)): the Audio system image has no repeated blocks, no period, and no recoverable key.
+Undoing the XOR with them is self-checking: a region a quarter of the way into the file turns into **97% zero bytes** (entropy 0.35). So the navigation update's "encryption" is a worthless repeating XOR. This is the exact weakness the Audio file was tested for and did not have ([what the encryption protects](#what-the-encryption-protects)): the Audio system image has no repeated blocks, no period, and no recoverable key.
 
 ### Under the XOR: a proprietary KIWI container
 
