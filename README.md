@@ -1,6 +1,6 @@
 # entune3-headunits
 
-Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: how to tell which one you have, how it gets updated, and what runs inside. It started with one question about a 2020 Corolla.
+Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: how to tell which one you have, how it gets updated, what runs inside, and what the licences and the law let an owner do with it. It started with one question about a 2020 Corolla.
 
 ![Boxes for the bootloader, kernel, system and apps of an Entune 3.0 Audio unit, with the three chips its drivers point at, coloured by where each fact comes from](docs/diagrams/inside-the-unit.png)
 
