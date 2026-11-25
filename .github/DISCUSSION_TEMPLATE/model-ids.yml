@@ -1,0 +1,57 @@
+title: "Model ID: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for adding a car. Read these off the car's own screens: Menu → Setup → General → Software Update, then the Model Information screen.
+        **Leave the VIN out.** It isn't needed and it identifies the car. Crop it and the number plate out of any photo.
+  - type: input
+    id: car
+    attributes:
+      label: Car
+      description: Model and model year, as on the registration or the window sticker.
+      placeholder: 2020 Corolla
+    validations:
+      required: true
+  - type: input
+    id: model-id
+    attributes:
+      label: Model ID
+      description: The whole Model ID from the Software Update screen.
+      placeholder: 17TDT0NA-EA12
+    validations:
+      required: true
+  - type: dropdown
+    id: tier
+    attributes:
+      label: Tier
+      options:
+        - Audio
+        - Audio Plus
+        - Premium Audio
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Software version
+      description: The version on the same screen, if you saw it.
+  - type: input
+    id: parts-no
+    attributes:
+      label: Parts No.
+      description: From the Model Information screen, if you saw it.
+      placeholder: 86140-12350
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: The screen size, a CD slot or MAP button, the trim, or a photo of the screen with nothing personal in it.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you post
+      options:
+        - label: I read these off the car myself, and there's no VIN, plate or name in this post.
+          required: true

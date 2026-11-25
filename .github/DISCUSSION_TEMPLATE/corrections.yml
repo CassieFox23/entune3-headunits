@@ -1,0 +1,33 @@
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for checking the notes. A correction needs a source, so the fix can cite it.
+        Please don't attach or link firmware or update files, and leave out anything personal.
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: The page and section, or a link to it.
+      placeholder: docs/identify.md, "Which one the Audio unit is"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's wrong, and what it should say
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A bulletin, a document, a link, or a photo of a label or screen. If it's from your own car, say how you read it.
+    validations:
+      required: true
+  - type: input
+    id: ai
+    attributes:
+      label: AI tools used, if any
+      description: If an AI tool wrote, translated or checked this post, name it. See AI_POLICY.md.

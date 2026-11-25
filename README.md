@@ -34,6 +34,8 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Not affiliated, not legal advice, your car your risk, and what's in here and what isn't |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md), [`AI_POLICY.md`](AI_POLICY.md), [`SECURITY.md`](SECURITY.md) | How to help, how AI is used here, and where privacy or security problems go |
+| [`ROADMAP.md`](ROADMAP.md), [`CHANGELOG.md`](CHANGELOG.md) | What's being looked into next, and what changed when |
 
 ## Open questions
 
@@ -57,9 +59,9 @@ There's no Toyota firmware or code in this repo. What's quoted from the bulletin
 
 ## Help
 
-Got a question, or spotted something wrong? Open an issue: [github.com/CassieFox23/entune3-headunits/issues](https://github.com/CassieFox23/entune3-headunits/issues)
+Got a question, spotted something wrong, or have a Model ID that isn't in the tables? Post it in [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions), where each kind of post has its own short form. Leave the VIN out: it isn't needed and it identifies the car.
 
-A Model ID from a car that isn't in the tables is welcome, with the model, year and tier. Leave the VIN out: it isn't needed and it identifies the car.
+Issues and pull requests are turned off. Every change to the notes is written by the maintainer, from what's posted and its source. [CONTRIBUTING.md](CONTRIBUTING.md) says what helps most.
 
 ## License
 

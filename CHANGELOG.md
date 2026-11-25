@@ -1,0 +1,28 @@
+# Changelog
+
+Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are notes, so there are no releases: entries go by day, in UTC. Each commit's message says what changed and why.
+
+## 2026-11-25
+
+### Added
+
+- The notes: how to read a unit's Model ID and which tier it is, the Model ID tables from Toyota's bulletins for the 2020 and 2021 Corolla and fourteen other models, the owner portal and the dealer route for updates, the steps in the car and the bulletins' warnings.
+- One real unit: a 2020 Corolla's Audio unit (`17TDT0NA-EA12`, part `86140-12350`), its screens, and its update from version 1005 to 1010.
+- Inside the update files: the `.kwi` header byte by byte, a system part that looks encrypted next to plain voice data, and the navigation unit's file, whose 32-byte repeating XOR is undone, with a KIWI map container under it that no public tool reads.
+- What runs inside: AGL and its licences, the Android exception, Keen Lab's teardown of a related Lexus unit, the unit's own open source list read from a video, and Pioneer's source release (a Yocto Project Linux with kernel 3.10 for four boards on Renesas R-Car Gen2 chips; the Corolla's Audio unit is probably Dione).
+- Related projects: other Toyota and other-brand work, aftermarket Pioneer firmware and its tools, and wireless CarPlay dongles.
+- `docs/rights.md`: the open source licences, Toyota's vehicle software licence and the US law on digital locks, quoted side by side.
+- `docs/chips.md`: the Renesas and NXP chips, which of their manuals are open, and what the open ones say.
+- Seven diagrams, each as a picture with an explorable HTML file beside it.
+- `docs/sources.md`: every source as an APA 7 reference.
+- The Corolla Audio unit's FCC ID: `AJDK102`, going by the labels on two used `86140-12350` units. The FCC test reports and board photos: no radio module named, and processor lids reading `7794`, which fits the E2's R8A7794.
+- `DISCLAIMER.md`, and the repo's own rules: `AGENTS.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md` and this changelog. Feedback moves to Discussions, with a form for each category.
+
+### Changed
+
+- The chip-manuals diagram leaves out the manuals behind a login.
+
+### Fixed
+
+- The 2024 copyright rule does use the word "entertainment" once, in a trade group's name.
+- The board photos' chip markings: an earlier note said they couldn't be read. The photos' own image files show the processor lids.

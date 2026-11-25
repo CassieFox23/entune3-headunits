@@ -1,0 +1,25 @@
+# Contributing
+
+Help is welcome, through [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions). Issues and pull requests are turned off: every change to the notes is written by the maintainer, from what's posted there and its source. This is a hobby project kept by one person, so replies can take a while.
+
+## What to post, and where
+
+- **Model IDs:** a Model ID from a car that isn't in the tables yet, with the model, year and tier, read off the car's own screen (Menu → Setup → General → Software Update). The software version and the Parts No. on the same screens help too.
+- **Corrections:** something here that's wrong or out of date, with a source: a bulletin, a document, a photo of a label or a screen, or a link.
+- **Q&A:** a question about these units, or about something in the notes.
+
+Each category has a short form that asks for these.
+
+## Please leave out
+
+- **The VIN.** It isn't needed and it identifies the car. Crop it, the number plate and anything personal out of photos.
+- **Firmware and update files.** Don't attach or link one. Quote the file name and version instead.
+- **Security problems in a car or a head unit.** See [SECURITY.md](SECURITY.md).
+
+## How a post becomes a change
+
+A post with a source can turn into a line in the notes, with the source in [sources](docs/sources.md) and a link back to the post. A post without one can still help: it becomes an open question until something backs it up. Facts from your own car are fine as a source; say how you read them.
+
+If you used an AI tool to write or check a post, say so ([AI_POLICY.md](AI_POLICY.md)).
+
+Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).

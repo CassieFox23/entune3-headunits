@@ -1,0 +1,18 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ask about these head units or the notes. Check the README's open questions first; yours may be there already.
+        For a security flaw in a car or head unit, see SECURITY.md instead. Leave out the VIN and anything personal.
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: input
+    id: unit
+    attributes:
+      label: Your unit, if it matters
+      description: Car, model year, tier and Model ID.
+      placeholder: 2020 Corolla, Audio, 17TDT0NA-EA12
