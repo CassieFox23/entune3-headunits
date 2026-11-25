@@ -95,10 +95,30 @@ The RZ/G1 chips are a second Renesas line, "for Rich Graphics Applications" on t
 - **The E2 minus its car parts.** Side by side, the RZ/G1E's block diagram is the E2's with 18 blocks gone: the SH-4A, Secure RAM, MediaLB+ and its buffer memory, IEBus, the TS interface, the secure watchdog, timer and up-time clock, the distortion-correction engine, the Audio DSP, DTCP, the gyro and speed-pulse inputs, DARC, the timing controller, the crypto engine and the IR receiver. Every other block has the same name (Renesas, 2015, p. 1-2; Renesas, 2016b, p. 1-2). Its CPU entry matches the E2's, security extension included, but without the "option" note on the second core (Renesas, 2016b, p. 1-3).
 - **A trap in the PDFs.** The text layer of the RZ/G1 manuals still holds words for blocks their pages don't show, so text copied out of them gives the wrong answer. Everything here was checked on the rendered page.
 - **The pin map.** The RZ/G1E manual prints what the E2's withholds: a ball-by-ball top view and the mode-pin table (Renesas, 2016b, pp. 3-1 to 3-3). Both chips' package is printed `FC-BGA2121-501`, and the E2's pin notes use the same mode-pin names, MD0 to MD14, MD18 to MD21, MDT0 and MDT1 (Renesas, 2015, p. 4-27). Whether the balls sit in the same places isn't said anywhere read.
-- **Booting.** On the RZ/G1 chips, pins MD7 and MD6 pick the processor that boots, and MD3 to MD1 pick the boot device: a ROM on the external bus, or a serial flash on QSPI at 39 or 48.75 MHz, and on the RZ/G1E also 78 MHz. For the flash, the chip's own ROM copies the first 16 or 4 KB into on-chip RAM and jumps to it. The table has no SD or eMMC choice (Renesas, 2016a, sec. 18; Renesas, 2016b, p. 3-3). The E2's own pin notes name the same two sources, and Keen Lab found U-Boot in an 8 MB SPI NOR flash on its Lexus unit ([software](software.md#inside-a-related-unit)). That fits, but the table is the sibling's, not the E2's.
+- **The pin tables, row by row.** Table 4.1 in both manuals lists the same 340 pins, numbered 1 to 340 in the same order, with the same GPIO names and mode-pin marks, and the same first-function name on every row but two (pins 110 and 322, below). The RZ/G1E's adds a ball number to each pin; the E2's leaves that column empty (Renesas, 2015, Table 4.1; Renesas, 2016b, Table 4.1). Where they differ, the E2 has a function the RZ/G1E marks "Reserved" or blank: the timing controller's `LCDOUT` pins, the TS interface, the gyro input, IEBus, MediaLB+, the speed-pulse input, the IR receiver and FM-VICS. Those match the blocks the RZ/G1E lacks, except FM-VICS, which the block list doesn't name as such. Three rows stand out. On pin 110 the E2 names the debug pin `ASEBRK#/ACK` where the RZ/G1E has `ACK`. On pin 280 the RZ/G1E has `TPUTO1_B` in the slot where the E2 has FM-VICS's `BPFCLK_C`. And on pin 322 the E2's first function, `MLB_REF`, is "Reserved" on the RZ/G1E. The comparison was made on the PDFs' text and checked on the rendered pages for pins 110, 177, 280 and 322. Same pins, same order and same names strongly suggest one ball map, but they don't prove it.
+- **Booting.** On the RZ/G1 chips, pins MD7 and MD6 pick the processor that boots, and MD3 to MD1 pick the boot device: a ROM on the external bus, or a serial flash on QSPI at 39 or 48.75 MHz, and on the RZ/G1E also 78 MHz. For the flash, the chip's own ROM copies the first 16 or 4 KB into on-chip RAM and jumps to it. The table has no SD or eMMC choice (Renesas, 2016a, sec. 18; Renesas, 2016b, p. 3-3). The E2's own pin notes name the same two sources, and Keen Lab found U-Boot in an 8 MB SPI NOR flash on its Lexus unit ([software](software.md#inside-a-related-unit)). For the E2 itself, an early manual for Renesas's SILK board gives the same eight MD3 to MD1 settings as the RZ/G1E's table, and sets SILK to boot from QSPI at 78 MHz ([below](#renesass-own-e2-boards)).
 - **The common manual.** 4,019 pages in 63 sections, covering the RZ/G1H, G1M, G1N and G1E: clocks, reset, booting, memory, display, video, audio, CAN, Ethernet, SD and MMC, USB, timers, a thermal sensor and electrical characteristics (Renesas, 2016a). It's likely the nearest free stand-in for the locked R-Car Gen2 manual, since the chips share kernel drivers, but how near isn't known. It has no text on secure boot, which says nothing either way about the E2.
 - **RZ/G1M.** Two Cortex-A15 cores, two DDR3L memory controllers, package `FC-BGA2727-831` (Renesas, 2016c, pp. 1-2, 1-22). Pioneer's Titan board, on the M2-W, has a second memory bank ([software](software.md#pioneers-source-release)), which fits a chip with two controllers.
 - **RZ/G1N.** Downloaded, and only its cover was read (Renesas, 2016d).
+
+## Renesas's own E2 boards
+
+Renesas made two E2 boards for developers: Alt, and a cheaper one called SILK, sold as the R-Car E2 Application Development Board. Linux and U-Boot still carry board files for both (Linux kernel contributors, 2026, `arch/arm/boot/dts/renesas/r8a7794-alt.dts` and `r8a7794-silk.dts`; U-Boot contributors, 2026, `board/renesas/alt` and `board/renesas/silk`). Pioneer's source release keeps a 2017 copy of Alt's files right beside Dione's, in the same Linux and U-Boot trees (Pioneer Corporation, 2019, `PF.zip`), so the two can be set side by side:
+
+| | Alt and SILK | Dione |
+|---|---|---|
+| Debug console | SCIF2. Today's Linux sets 115200 baud; Pioneer's 2017 copy of Alt sets 38400. On SILK it goes through a CP2102 USB-to-serial chip to a micro-USB socket | SCIF0 at 460800 baud, in U-Boot and in the quick-boot kernel line (`console=ttySC6`, which Dione's device tree maps to SCIF0) |
+| Boot flash | QSPI: a Spansion S25FL512S at 30 MHz in the device trees. SILK also has a 32-Mbit S25FL032P, picked with a switch | QSPI: a Spansion S25FL164K or a Macronix MX25L6433F, at 48.75 MHz on four data lines |
+| eMMC | MMCIF, 8 bits wide. SILK's chip is a Micron MTFC8GLWDQ, 8 GB | U-Boot reaches its MMC device through the same MMCIF block, and its settings place two copies each of the kernel and the root file system there (A and B). The kernel's device tree describes MMCIF but leaves it switched off, and the quick-boot line's root is `/dev/fsd1`, a name not traced here |
+| SD card | SDHI0 and SDHI1 on Alt, SDHI1 on SILK | SDHI0, with a card-detect line |
+| Ethernet | The chip's own Ethernet MAC | An SMSC LAN9115 chip on the external bus |
+| Memory | 1 GB | 1013 MiB |
+| Audio | An Asahi Kasei AK4643 codec | Device-tree entries for an Asahi Kasei AK7738, an NXP Dirana3 and a Pioneer part called x8107 |
+
+The Dione column is Pioneer's board files, not a reading of the car's own unit, which is still only probably Dione. Alt's U-Boot sets its pins through Renesas's pin tables (`r8a7794_pinmux_init`). Dione's writes raw values straight into the pin controller's registers, so which pins its console uses can't be read off its files without decoding those values against the E2 manual's pin controller section. That's still to do.
+
+- **A schematic.** None was found. eLinux's SILK page, as archived in 2019, linked Renesas's own "Circuit Manual" (`R-Car_E2_ADB_CIRCUIT_REV2.4.pdf`) and "Hardware Manual" (rev 2.02) on renesas.com (eLinux.org contributors, 2016). Those addresses answer 404 now, and the Internet Archive has only redirects and 404 pages for them, no copy of the files. A schematic's E2 symbol would carry the ball numbers the E2 manual leaves out.
+- **An early SILK manual.** silo.tips, a document-sharing site that isn't Renesas, shows the text of the SILK hardware manual's Rev 1.01 of 18 November 2014, marked "Preliminary" (Renesas, 2014). It was read as the site's page text, not as a PDF, and it's an older revision than the one eLinux linked. It has no ball numbers. It does give the E2's boot-device table, the mode-pin settings the public E2 manual leaves out, and its eight MD3 to MD1 settings are the same as the RZ/G1E's: 000 boots from a ROM on the external bus, 010, 100, 101 and 110 boot from QSPI at 48.75, 39, 78 and 39 MHz, and the rest are reserved. It sets SILK's pins to 101. It also names SCIF2 as the board's debug serial port.
 
 ## The i.MX 6 datasheets
 
@@ -113,18 +133,23 @@ The RZ/G1 chips are a second Renesas line, "for Rich Graphics Applications" on t
 - Whether `7794` on the lid means the R8A7794 for certain, and whether the car's own unit has the same chip as the lab's.
 - Which of the E2's "option" blocks Pioneer's part has.
 - Whether the E2 has secure boot, and whether it's used.
-- Whether the E2's balls sit where the RZ/G1E's do.
+- Whether the E2's balls sit where the RZ/G1E's do. The pin tables match row for row, but no E2 ball map or schematic was found.
+- Which pins Dione's console uses. Its port is SCIF0; its pin settings are raw register values in its U-Boot.
 - What the R-Car Gen2 common manual adds over the RZ/G one.
 
 ## What was read
 
 | Document | What was read |
 |---|---|
-| R-Car E2 manual | Front matter. Section 1: the overview, the block diagram (as a picture) and the specification list, most in full and the rest by search. Sections 2 and 3, one page each. Section 4's legends and notes; its pin tables were searched, not read line by line. Section 5, the pin controller's registers, wasn't read. |
-| RZ/G1E manual | The block diagram, CPU and mode-pin pages, as pictures. The rest searched. |
+| R-Car E2 manual | Front matter. Section 1: the overview, the block diagram (as a picture) and the specification list, most in full and the rest by search. Sections 2 and 3, one page each. Section 4's legends and notes, and Table 4.1 compared with the RZ/G1E's line by line, by script, with four rows also checked as pictures. Section 5, the pin controller's registers, wasn't read. |
+| RZ/G1E manual | The block diagram, CPU and mode-pin pages, as pictures. Table 4.1, compared with the E2's. The rest searched. |
 | RZ/G1M manual | The block diagram and package pages, as pictures. |
 | RZ/G1N manual | The cover. |
 | RZ/G common manual | The contents. Section 18, booting, with pages 18-2, 18-3 and 18-5 as pictures. The whole text searched for "secure boot". |
 | IMX6SDLAEC | Cover, contents, ordering table, features, section 5.2. |
 | IMX6DQAEC | Cover, contents, features, section 5.2. |
-| Linux kernel | `drivers/pinctrl/renesas/Makefile` and `Kconfig`, the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`, and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`. |
+| Linux kernel | `drivers/pinctrl/renesas/Makefile` and `Kconfig`, the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`, `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and Alt's and SILK's device trees. |
+| U-Boot | `board/renesas/alt/alt.c`, `board/renesas/silk/silk.c`, their `configs/*_defconfig`, `include/configs/*.h` and `*-u-boot.dts` files. |
+| Pioneer's `PF.zip` | From the `dione` tarball: the 2017 copies of `r8a7794-alt.dts`, `r8a7794-dione.dts`, `r8a7794-dione.dtsi` and `pioneer-board.dtsi`, U-Boot's `include/configs/alt.h` and `dione.h`, `board/renesas/alt/alt.c` and `board/pioneer/dione/dione.c`. |
+| SILK hardware manual, Rev 1.01 | silo.tips' page text: the contents, the mode-pin, QSPI, eMMC and debug-serial sections. |
+| eLinux | Archived copies of the Alt page (last edited 10 November 2017) and the SILK page (captured 21 September 2019). The live pages ask a browser to pass a bot check. |

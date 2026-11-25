@@ -145,7 +145,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 25, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
   Read 2026-11-25 04:32 UTC. Used for: the address on the head unit's Software Information screen, which the screen gives as `http://www.oss-pioneer.com/car2/nt/0003/`.
 - Pioneer Corporation. (2019, August 1). *Car Navigation source code: GPL/LGPL source code* [Source code]. https://www.oss-pioneer.com/car2/nt/0003/files/index.html  
-  Read 2026-11-25 04:32 UTC. Used for: the file list. It has a "Version 1.000 or later" set dated 1 July 2018 and a "Version 2.000 or later" set dated 1 August 2019. Files read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again from 2026-11-25 06:06 UTC, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read at 2026-11-25 06:06 UTC.
+  Read 2026-11-25 04:32 UTC. Used for: the file list. It has a "Version 1.000 or later" set dated 1 July 2018 and a "Version 2.000 or later" set dated 1 August 2019. Files read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again from 2026-11-25 06:06 UTC, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read at 2026-11-25 06:06 UTC. Downloaded again at 2026-11-25 15:22 UTC and read at 15:23 UTC (625,530,194 bytes, SHA-256 `e52146016843a35329b6ddf94588280c016512e9277648d904f5103aad47907b`), inside the `dione` tarball: the 2017 copies of Alt's and Dione's device trees and U-Boot files.
 - profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122  
   Read 2026-11-25 04:04 UTC, through GitHub's API.
 - RUVDS.com. (2020, July 30). *Как расшифровать прошивку автомобиля в неизвестном формате* [How to decrypt a car's firmware in an unknown format]. Habr. https://habr.com/ru/companies/ruvds/articles/513036/  
@@ -171,8 +171,12 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 
 Used on the [chips](chips.md) page. The documents themselves aren't kept in this repo. The letters after a year follow APA's title order. Documents that couldn't be opened have no entry of their own; the page that lists each one is cited instead.
 
+- eLinux.org contributors. (2016, August 4). *R-Car/Boards/SILK*. eLinux.org. http://web.archive.org/web/20190921181726/https://www.elinux.org/R-Car/Boards/SILK  
+  Read 2026-11-25 15:25 UTC, as the Internet Archive's copy of 21 September 2019; the live page asks a browser to pass a bot check. Used for: SILK's hardware list and its links to Renesas's SILK documents, among them the circuit manual `R-Car_E2_ADB_CIRCUIT_REV2.4.pdf` and the hardware manual rev 2.02, which now answer 404 and which the Internet Archive holds only as redirects and 404 pages.
+- eLinux.org contributors. (2017, November 10). *R-Car/Boards/Alt*. eLinux.org. http://web.archive.org/web/20201126133124/https://www.elinux.org/R-Car/Boards/Alt  
+  Read 2026-11-25 15:25 UTC, as the Internet Archive's copy of 26 November 2020. Used for: Alt's debug serial port and its settings, 115200 8N1.
 - Linux kernel contributors. (2026). *Linux* (Commit 4dce97c) [Source code]. GitHub. https://github.com/torvalds/linux/tree/4dce97c6c265544342e716e62fd24bbb232590c5  
-  Read 2026-11-25 06:47 UTC, through GitHub's API. Used for: which chips share a pin-control file (`drivers/pinctrl/renesas/Makefile`), the chip names in `drivers/pinctrl/renesas/Kconfig` and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`. Read from the master branch through GitHub's API; `4dce97c` was its newest commit when checked.
+  Read 2026-11-25 06:47 UTC, through GitHub's API. Used for: which chips share a pin-control file (`drivers/pinctrl/renesas/Makefile`), the chip names in `drivers/pinctrl/renesas/Kconfig` and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`. Read from the master branch through GitHub's API; `4dce97c` was its newest commit when checked. Alt's and SILK's device trees, `arch/arm/boot/dts/renesas/r8a7794-alt.dts` and `r8a7794-silk.dts`, were read at 2026-11-25 15:22 UTC, when `4dce97c` was still the newest commit.
 - NXP Semiconductors. (n.d.-a). *i.MX 6DualLite* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6DL  
   Read 2026-11-25 06:47 UTC. Used for: the reference manual IMX6SDLRM, Rev 5, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
 - NXP Semiconductors. (n.d.-b). *i.MX 6Quad* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6Q  
@@ -185,6 +189,8 @@ Used on the [chips](chips.md) page. The documents themselves aren't kept in this
   Read 2026-11-25 06:46 UTC. Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
 - Renesas Electronics Corporation. (n.d.-b). *R-Car M2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-m2  
   Read 2026-11-25 06:46 UTC. Used for: "Product No.: R8A7791". Its HTML links no documents.
+- Renesas Electronics Corporation. (2014, November 18). *R-Car E2 Application Development Board hardware manual* (Document No. RTP0RC7794LCB00011S, Rev. 1.01) [Preliminary]. silo.tips. https://silo.tips/download/r-car-e2-application-development-board-hardware-manual  
+  Read 2026-11-25 15:29 UTC, as the page text silo.tips shows, not as a PDF and not from Renesas's own site. Used for: SILK's boot-device table for MD3 to MD1 and its own setting, its flash and eMMC chips, and its debug serial port. No ball numbers.
 - Renesas Electronics Corporation. (2015, October 1). *R-Car E2 user's manual: Hardware* (Document No. R01UH0609EJ0110, Rev. 1.10). https://www.renesas.com/en/document/mah/r-car-e2-users-manual-hardware  
   Read 2026-11-25 06:46 UTC. Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
 - Renesas Electronics Corporation. (2016a, September 30). *RZ/G series user's manual: Hardware* (Document No. R01UH0543EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg-series-users-manual-hardware  
@@ -195,6 +201,8 @@ Used on the [chips](chips.md) page. The documents themselves aren't kept in this
   Read 2026-11-25 07:02 UTC. Used for: the block diagram and the package. 184 pages.
 - Renesas Electronics Corporation. (2016d, September 30). *RZ/G1N user's manual: Hardware* (Document No. R01UH0628EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1n-users-manual-hardware  
   Read 2026-11-25 07:13 UTC. Used for: its number and date. Only the cover was read. 172 pages.
+- U-Boot contributors. (2026). *U-Boot* (Commit ece349a) [Source code]. GitHub. https://github.com/u-boot/u-boot/tree/ece349ade2973e220f524ce59e59711cc919263f  
+  Read 2026-11-25 15:22 UTC, through GitHub's API, from its GitHub mirror. Used for: Alt's and SILK's board files, `board/renesas/alt/alt.c`, `board/renesas/silk/silk.c`, their `configs/*_defconfig`, `include/configs/*.h` and `arch/arm/dts/*-u-boot.dts`. `ece349a`, dated 6 July 2026, was the newest commit on master when checked.
 
 ## FCC filings
 

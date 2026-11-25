@@ -12,7 +12,8 @@ What these notes are for, what's being looked into next, and what isn't coming. 
 
 The questions the notes can't answer yet are in the README's [open questions](README.md#open-questions). The leads after those:
 
-- **The E2 chip, from Renesas's own boards.** Linux and U-Boot have board files for Renesas's E2 development boards, Alt and SILK. They'd show how an E2 board wires its console, flash and storage. A public schematic for either would give the pin numbers the E2 manual leaves out. And the E2's pin table can be set beside the RZ/G1E's, row by row ([chips](docs/chips.md)).
+- **Dione's console pins.** Dione's console is SCIF0, but its U-Boot sets the pins with raw register values. Decoding them against the E2 manual's pin controller section would say which pins carry it ([chips](docs/chips.md#renesass-own-e2-boards)).
+- **The E2's ball map.** The E2's pin table matches the RZ/G1E's row for row, but no E2 ball map or board schematic has turned up. SILK's circuit manual was once on Renesas's site ([chips](docs/chips.md#renesass-own-e2-boards)).
 - **Pioneer's source release.** Whether its boot code checks a signature before it starts the system, which serial port Dione's console uses, and what's in the apps archive, `App.zip`, which nobody has opened yet ([software](docs/software.md#pioneers-source-release)).
 - **Bulletins not yet opened.** The flat-file sweep found Entune 3.0-era bulletins nobody has read. They're listed in [sources](docs/sources.md#the-flat-file-sweep).
 - **A second tier's update file.** Its header gives the kernel's size, which can be set beside the four boards' kernels to test the Dione reading ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).

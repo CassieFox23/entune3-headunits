@@ -16,6 +16,8 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - Seven diagrams, each as a picture with an explorable HTML file beside it.
 - `docs/sources.md`: every source as an APA 7 reference.
 - The Corolla Audio unit's FCC ID: `AJDK102`, going by the labels on two used `86140-12350` units. The FCC test reports and board photos: no radio module named, and processor lids reading `7794`, which fits the E2's R8A7794.
+- The real unit's Setup has a Wi-Fi option, which fits `AJDK102`'s Wi-Fi band.
+- `docs/chips.md`: Renesas's own E2 boards, Alt and SILK, beside Pioneer's Dione files (console, flash, eMMC, SD, Ethernet, memory, audio). The E2's and the RZ/G1E's pin tables, row by row: the same 340 pins in the same order, with the E2-only functions blanked on the RZ/G1E. SILK's boot-mode table from an early hardware manual. No schematic found.
 - `DISCLAIMER.md`, and the repo's own rules: `AGENTS.md`, `CONTRIBUTING.md`, `AI_POLICY.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `ROADMAP.md` and this changelog. Feedback moves to Discussions, with a form for each category.
 
 ### Changed
