@@ -45,6 +45,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/software.md` and `docs/sources.md`: Denso-Ten's `14f` and `gi3` source pages opened. `14f` is a Linux 2.6.35.7 pack on Renesas `mach-shmobile` boards; `gi3`'s licence lists name a 3.10 kernel and a 2014-style userland. Where looked (`gi3`'s four lists by text, `14f`'s zip by file names), neither names Toyota, Lexus or Entune. The `17CY` label on the `oem/17` pack also appears in Pioneer's own release, so it reads as a project or year label that more than one maker's code carries.
 - A table of units seen on real cars, in `docs/identify.md`, kept apart from the bulletins' tables. It starts with the one 2020 Corolla already in the notes, and has a place for screen readings that don't match a bulletin (none so far). Model ID posts become rows there.
 - A "Looked for, not found" list in the README: eight dead ends the pages already record, and three sources that were found but sit behind a login. `AGENTS.md` asks for a line there whenever a search finds nothing.
+- Four grades for how sure a claim is (seen on a real unit, read in a document, secondhand, worked out), defined in `docs/sources.md`. `docs/identify.md` is the first page to use them, in a table at its end with a row for each part of the page. The other pages aren't brought over yet.
 
 ### Changed
 

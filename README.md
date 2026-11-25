@@ -61,7 +61,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/rights.md`](docs/rights.md) | What the open source licences, Toyota's own licence and the US law on digital locks each say you can and can't do |
 | [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |
-| [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
+| [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list, and the four grades for how sure a claim is |
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Not affiliated, not legal advice, your car your risk, and what's in here and what isn't |
 | [`LEGAL.md`](LEGAL.md) | The licences on this repo's own files, the head unit's open source parts and the projects the notes link to, and the trademarks they name |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md), [`AI_POLICY.md`](AI_POLICY.md), [`SECURITY.md`](SECURITY.md) | How to help, how AI is used here, and where privacy or security problems go |

@@ -2,6 +2,8 @@
 
 Every Entune 3.0 head unit shows a **Model ID** on its Software Update screen. That ID tells you the tier, and Toyota's service bulletins tell you who built it and which update file goes with it.
 
+How each part of this page is known is in [a table at the end](#how-each-part-is-known).
+
 ## Read the Model ID
 
 These are the steps from Toyota's own update procedure ([T-SB-0071-20 Rev1](sources.md#bulletins)), steps 1 to 5:
@@ -333,3 +335,27 @@ Pioneer's 2020 filings [`AJDK114`](https://fccid.io/AJDK114) (Pioneer's name SA2
 | Built-in cellular (DCM) | no | yes | yes |
 
 That table matches the Camry bulletins. It doesn't match the Corolla: Corolla Audio units come with or without DCM, all three Corolla tiers are Pioneer, and the 2020 Corolla Audio unit [above](#seen-on-a-real-unit) has a MAP button. The Software Update screen is the reliable way.
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| The steps to read the Model ID | Read in a document | T-SB-0071-20 Rev1 |
+| What the 2020 Corolla's own screens show | Seen on a real unit | the repo's owner's car, 24 and 25 Nov 2026 |
+| The tier table and every Model ID table | Read in a document | the bulletin named above each table |
+| What DCU and MEU stand for | Read in a document | Keen Security Lab's write-up of its own teardown of a related Lexus unit; the bulletins don't spell the letters out |
+| What the `17` stands for | Worked out | an advisory's wording, Pioneer's FCC names and a kernel option; nothing read says it outright |
+| Which letters go with which maker | Worked out | a pattern across the bulletins' titles; Toyota doesn't state it |
+| That a 2020 Corolla's unit is Pioneer-built | Worked out | the bulletin's title |
+| Which trim got which tier | Read in a document | Toyota's 2018 press release for the 2020 car, and its connected-services table for 2021 |
+| That Android Auto came with the 2021 cars | Read in a document | Toyota's July 2020 announcement |
+| The rows under "Seen on real cars" | Seen on a real unit | each row's own reading |
+| The FCC ID table, the test reports and the board photos | Read in a document | Pioneer's filings, in the copies fccid.io hosts, and one owner's manual |
+| The radio bands and the kind of part that fccid.io gives for an FCC ID | Secondhand | fccid.io's own listing; for the two Corolla IDs the test reports say the same |
+| The labels on two used `86140-12350` units | Seen on a real unit | two sellers' photos; neither is the car's own unit |
+| That the Corolla's Audio unit is `AJDK102` | Worked out | those labels, and the Parts No. on the car's own screen |
+| That the processor is an R-Car E2 | Worked out | four digits on a lid in the filings' photos |
+| What the memory chips' part numbers mean | Secondhand | a distributor's listing |
+| The three-tier table under "Telling them apart by eye" | Secondhand | Wikipedia's Entune page; it doesn't match the Corolla |
