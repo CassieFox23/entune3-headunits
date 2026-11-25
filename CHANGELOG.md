@@ -66,6 +66,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `SECURITY.md`: the Toyota line now rests on Toyota's HackerOne page itself, read by the repo's owner in a browser. Vehicles are in scope, and the line gives the limits the page puts on a vehicle report. Its source entry moves to Toyota pages, under Toyota Motor North America.
 - `SECURITY.md`: the Panasonic line now rests on Panasonic's own PSIRT page, read by the repo's owner in a browser. It leads to an inquiry form, says details may be passed to a Panasonic Group company, and says there is no bug bounty.
 - `SECURITY.md`: DENSO's home page is read from a copy the repo's owner saved. It has no link naming security or vulnerability reporting, so the Denso line still says none found, and says which pages weren't read.
+- `SECURITY.md`: the CVE Program's page for Panasonic is read by the repo's owner in a browser, so the link is seen to open. The line gives the page's two steps for a report: read the policy, then write to the address it links.
 
 ### Fixed
 
