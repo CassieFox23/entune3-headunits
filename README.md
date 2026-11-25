@@ -33,6 +33,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | [`docs/rights.md`](docs/rights.md) | What the open source licences, Toyota's own licence and the US law on digital locks each say you can and can't do |
 | [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list |
+| [`DISCLAIMER.md`](DISCLAIMER.md) | Not affiliated, not legal advice, your car your risk, and what's in here and what isn't |
 
 ## Open questions
 
