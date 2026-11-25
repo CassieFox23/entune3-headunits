@@ -28,6 +28,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - The README is lighter: two or three sentences per finding, four of the diagrams between them, and a one-line version of each open question. The end-of-life detail moved to a new section in `docs/updates.md`, "Toyota's sunset notices".
 - `docs/sources.md` gives each source the UTC time it was read, taken from the research sessions' logs, and writes document dates one way.
 - The navigation file's XOR value is left out, here and in the history. The method that finds it stays in `docs/updates.md`.
+- The README and `CONTRIBUTING.md` said the maintainer writes every change. They now say what `AI_POLICY.md` says: Claude writes each change for the maintainer, who owns it.
 
 ### Fixed
 

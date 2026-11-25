@@ -90,7 +90,7 @@ There's no Toyota firmware or code in this repo. What's quoted from the bulletin
 
 Got a question, spotted something wrong, or have a Model ID that isn't in the tables? Post it in [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions), where each kind of post has its own short form. Leave the VIN out: it isn't needed and it identifies the car.
 
-Issues and pull requests are turned off. Every change to the notes is written by the maintainer, from what's posted and its source. [CONTRIBUTING.md](CONTRIBUTING.md) says what helps most.
+Issues and pull requests are turned off. The notes are written with AI: Claude, Anthropic's model, writes each change for the maintainer, who owns it, from what's posted and its source ([AI_POLICY.md](AI_POLICY.md)). [CONTRIBUTING.md](CONTRIBUTING.md) says what helps most.
 
 ## License
 

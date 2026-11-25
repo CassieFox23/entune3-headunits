@@ -1,6 +1,6 @@
 # Contributing
 
-Help is welcome, through [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions). Issues and pull requests are turned off: every change to the notes is written by the maintainer, from what's posted there and its source. This is a hobby project kept by one person, so replies can take a while.
+Help is welcome, through [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions). Issues and pull requests are turned off: every change to the notes is written with Claude, Anthropic's model, for the maintainer, who owns it ([AI_POLICY.md](AI_POLICY.md)), from what's posted there and its source. This is a hobby project kept by one person, so replies can take a while.
 
 ## What to post, and where
 
