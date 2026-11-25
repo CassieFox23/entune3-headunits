@@ -78,6 +78,25 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 - Which tier is FCC ID `AJDK101`? The Corolla's Audio unit is `AJDK102` ([identify](docs/identify.md#which-one-the-audio-unit-is)).
 - Are the slides or a video from the 2019 "Tuning Entune" talk online ([related](docs/related.md))?
 
+## Looked for, not found
+
+Dead ends, so nobody has to walk them twice. Each one links to the page that tells it, and gives the day of the search where that page does.
+
+- **A public project that opens one of these units.** A GitHub search and a few web searches on 24 and 25 Nov 2026 found none that roots an Entune 3.0 unit or dumps its firmware ([related](docs/related.md)).
+- **Slides or a video of the 2019 "Tuning Entune" talk.** Neither its listing nor the conference's schedule page links any, and two searches found none ([related](docs/related.md#toyota-head-units)). It's still among the [open questions](#open-questions).
+- **A public download of Toyota's source for these units.** A web search on 24 Nov 2026 turned up none. The unit's own screen turned out to be the way in for Pioneer's, and for the other makers' units it's still open ([software](docs/software.md#open-source-notices)).
+- **The full report Keen Security Lab said would follow in 2021,** on a related Lexus unit. A search on 25 Nov 2026 found none ([software](docs/software.md#inside-a-related-unit)).
+- **The car's printed owner's manual, OM12L73U, online.** A search on 24 Nov 2026 didn't find it ([identify](docs/identify.md#fcc-ids)).
+- **Renesas's manuals for the R-Car M2-N and M2-W.** Two guessed addresses answered 404, and two web searches found none ([chips](docs/chips.md#whats-open-and-what-isnt)).
+- **A schematic or a ball map for Renesas's own E2 boards.** The old links answer 404 and the Internet Archive has no copy of the files ([chips](docs/chips.md#renesass-own-e2-boards)).
+- **A place to report a security flaw to Denso or Denso-Ten.** None found on 25 Nov 2026 ([SECURITY.md](SECURITY.md)).
+
+Found, but shut:
+
+- **TIS, Toyota's service site.** Only its login page was reached ([sources](docs/sources.md#toyota-pages)).
+- **Toyota Europe's bulletins on the Touch 2 units.** By a forum's guide they're on Toyota-Tech.eu, behind an account and a subscription, and they weren't read ([related](docs/related.md#toyota-head-units)).
+- **Renesas's common manual for its second-generation R-Car chips.** A guessed address leads to a myRenesas login, and which document sits behind it isn't confirmed ([chips](docs/chips.md#whats-open-and-what-isnt)).
+
 ## Toyota
 
 I'm not affiliated with Toyota at all. Nobody there asked for this, helped with it or looked it over.

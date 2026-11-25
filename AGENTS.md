@@ -8,7 +8,7 @@ These are notes, not code. Nothing here builds or runs.
 
 | Part | Holds |
 |---|---|
-| `README.md` | the short version, the page list and the open questions |
+| `README.md` | the short version, the page list, the open questions and the dead ends |
 | `docs/*.md` | one page per subject: `identify`, `updates`, `software`, `software-information`, `chips`, `related`, `rights`, `diagrams`, and `sources`, the reference list every page cites |
 | `docs/diagrams/` | each diagram as an explorable `.html` file with a `.png` beside it |
 | `out/` | git-ignored work folders for the diagrams; never committed |
@@ -17,7 +17,7 @@ These are notes, not code. Nothing here builds or runs.
 ## Rules
 
 1. **A source on every claim.** Each fact links to its entry in `docs/sources.md`, an APA 7 reference list. A new source gets an entry there, with the UTC time it was read (`Read 2026-11-25 03:32 UTC.`) and what it was used for. Dates printed on a document are written like `20 July 2018`.
-2. **Say what wasn't checked.** A claim nobody checked says so in the same sentence. A guess is never written as a fact, and "I don't know" is an allowed answer.
+2. **Say what wasn't checked.** A claim nobody checked says so in the same sentence. A guess is never written as a fact, and "I don't know" is an allowed answer. A search that found nothing is written down too, with its day, and gets a line in the README's "Looked for, not found" list.
 3. **Nothing Toyota's to give away.** No firmware, no update files, no keys, no Toyota code and no chip manuals. From an update file, quote only part names, version strings, release notes, sizes and a few file names. From a document, quote a short passage and link to it.
 4. **Other people's files are read, never run.** An update file, an archive or someone's tool is opened in an empty scratch folder outside the repo and read with static tools only. Nothing from it is installed, built or run on the machine doing the work.
 5. **No personal details.** No VINs, number plates, owners' names, home paths, user names, host names or email addresses in any file, picture, commit message or commit author line. Photos of someone's car or of a used part stay out of the repo; cite the listing instead.
