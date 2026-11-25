@@ -13,6 +13,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 - **Every unit shows a Model ID.** Menu → Setup → General → Software Update. The first eight characters give the tier: `17TDT0NA` is Audio, `17TDT1NA` Audio Plus, `17TDT2NA` Premium Audio. See [identify](docs/identify.md).
 - **All three 2020 Corolla tiers are in Toyota's Pioneer bulletin**, so they're most likely all Pioneer-built. Wikipedia's "Audio Plus and Premium are Panasonic" matches the Camry's bulletins, not the Corolla's.
 - **Owners can get updates free, one at a time.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives the update file for that car, if there is one. That file carries the bootloader, kernel and system, but that half looks encrypted; the voice data in it is plain. One file it gave for a 2020 Corolla's VIN carried a 2018 Camry's Model ID. Picking the Model ID on a second try gave the right one, so check yours before installing. See [updates](docs/updates.md).
+- **A car with navigation has a second update file, and its lock is weak.** The navigation unit (MEU) ships its map data in its own `.kwi`. The payload is wrapped in a 32-byte repeating-key XOR — not real encryption — which came apart here in one pass, key and all. Under it sits a proprietary Denso/Aisin **KIWI** map container that no public tool can read, so the map data stays packed. The Audio unit's system image shows none of this weakness and is still locked. See [updates](docs/updates.md#the-navigation-meu-update).
 - **It's meant to be Linux.** Toyota and the Linux Foundation said in 2017 that this generation runs [Automotive Grade Linux](https://www.automotivelinux.org/) (AGL). Wikipedia says Entune before it ran QNX. But one Pioneer-built Camry unit studied on GitHub runs Android 7.1.2. See [software](docs/software.md).
 - **Pioneer publishes source for the open source parts.** The unit's own Software Information screen gives the address. The platform archive there is a Yocto Project Linux, kernel 3.10, for four boards with dual-core Renesas chips and 1 to 2 GB of memory. No AGL layer is in its build, and its kernel has Android's drivers switched on. The Corolla's Audio unit is probably its smallest board, Dione. See [software](docs/software.md#pioneers-source-release).
 - **Nobody has cracked an Entune 3.0 unit open in public**, as far as a search could find. The closest is a security lab's 2020 teardown and root of a 2017 Lexus unit, which names the two parts Toyota's bulletins call DCU and MEU. See [software](docs/software.md#inside-a-related-unit) and [related](docs/related.md).
@@ -24,7 +25,7 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 | Path | What it is |
 |---|---|
 | [`docs/identify.md`](docs/identify.md) | Reading the Model ID, the Model ID tables for the Corolla and fourteen other models, and Pioneer's FCC IDs |
-| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside one update file, and one real install |
+| [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside the Audio and navigation update files, and one real install |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |
 | [`docs/software-information.md`](docs/software-information.md) | The open source parts one unit's own Software Information screen lists, as far as a video of it could be read |
 | [`docs/chips.md`](docs/chips.md) | The Renesas and NXP chips, which of their manuals are open, and what the open ones say, with two diagrams |
@@ -36,9 +37,10 @@ It's notes, not tools. There's no firmware or Toyota software in here.
 ## Open questions
 
 - How much of AGL is in the shipped system? Pioneer's published platform build is plain Yocto Project Linux with no AGL layer ([software](docs/software.md#pioneers-source-release)). Its kernel is set up for SELinux, where AGL used Smack ([software](docs/software.md#what-the-kernel-is-set-up-for)). And one Camry unit studied elsewhere runs Android.
-- Is the system half of a `.kwi` update file really encrypted, and is it signed? It looks encrypted, and its voice-data half is plain ([updates](docs/updates.md#inside-one-update-file)).
+- Is the Audio unit's system image really encrypted, and is it signed? Every test points to encryption and none breaks it, but that isn't proof; the 256-byte block in front of the payload is signature-sized but unidentified, and the voice-data half is plain ([updates](docs/updates.md#inside-one-update-file)).
 - Is the Corolla's Audio unit really Pioneer's Dione board? The kernel's size in its update file points there. A boot log, a chip marking or the unit's label would settle it ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - What unpacks a `.kwi`? Nothing in the platform half of Pioneer's source release mentions one, and the apps half wasn't opened ([software](docs/software.md#quick-boot-what-snapshot-is)).
+- Can the navigation unit's KIWI map data be read? The XOR over it is broken, but the KIWI container underneath has no public reader; getting at the maps would mean writing a custom parser ([updates](docs/updates.md#under-the-xor-a-proprietary-kiwi-container)).
 - Where is the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen ([software](docs/software.md#open-source-notices)).
 - Which FCC ID is the Corolla's Audio unit, `AJDK101` or `AJDK102`? ([identify](docs/identify.md#fcc-ids))
 - Which 2020 Corolla trims got which tier? One 2020 Corolla had Audio ([identify](docs/identify.md#seen-on-a-real-unit)); 2021's trims are in [identify](docs/identify.md#2021-corolla) too.
@@ -50,7 +52,7 @@ I'm not affiliated with Toyota at all. Nobody there asked for this, helped with 
 
 Toyota and Entune are Toyota's trademarks. The names are only here because that's what this is about.
 
-There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From one update file, only part names, version strings, a release note and a few file names are quoted. No update file is in here. From one unit's Software Information screen, what's listed is the names, versions and licences of its open source parts.
+There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From the update files read here, only part names, version strings, release notes and a few file names are quoted. No update file is in here. From one unit's Software Information screen, what's listed is the names, versions and licences of its open source parts.
 
 ## Help
 
