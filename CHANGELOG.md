@@ -46,6 +46,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - A table of units seen on real cars, in `docs/identify.md`, kept apart from the bulletins' tables. It starts with the one 2020 Corolla already in the notes, and has a place for screen readings that don't match a bulletin (none so far). Model ID posts become rows there.
 - A "Looked for, not found" list in the README: eight dead ends the pages already record, and three sources that were found but sit behind a login. `AGENTS.md` asks for a line there whenever a search finds nothing.
 - Four grades for how sure a claim is (seen on a real unit, read in a document, secondhand, worked out), defined in `docs/sources.md`. `docs/identify.md` is the first page to use them, in a table at its end with a row for each part of the page. The other pages aren't brought over yet.
+- The README says near its top which one unit was seen first-hand: a 2020 Corolla's Audio unit, with its Model ID, Parts No., software versions and the date.
 
 ### Changed
 
