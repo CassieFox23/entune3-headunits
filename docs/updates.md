@@ -121,6 +121,14 @@ Cut into those 16-byte blocks, this file's payload has no block that turns up tw
 
 Those two checks were run on 24 Nov 2026 with a short Python script, reading a copy of the download in a scratch folder. The file's SHA-256 is `ffbe96fc2d0dc8e1bd07ba5065900577c7f43cfa330f472894f03d62929c76ff`.
 
+### What the encryption protects
+
+The lock is on the *update file*, not on the running system.
+
+Keen Security Lab's teardown of a same-era R-Car unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). So the encryption here guards the copy Toyota hands out, not the software once it's installed. The realistic way to read a unit's actual software is a hardware dump of its own eMMC or NOR flash — Keen desoldered the SPI-NOR and read it with `flashrom` — not decrypting a `.kwi`.
+
+One Toyota firmware's obfuscation has been broken in public, but it was a different, weaker thing: a reversible scramble on an ECU calibration file, breakable because equal input blocks gave equal output blocks ([related](related.md#other-toyota-firmware-reverse-engineered)). This file's payload shows none of that — no repeated 16-byte blocks in 287 MB — so that method doesn't apply, and no public tool decrypts a head-unit `.kwi`.
+
 ### Installing it on a real unit
 
 That file went onto the 2020 Corolla's unit ([identify](identify.md#seen-on-a-real-unit)) on 24 Nov 2026 and took it from 1005 to 1010.
