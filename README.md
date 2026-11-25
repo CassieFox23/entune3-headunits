@@ -10,7 +10,7 @@ Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: 
 
 The short of it: you can update the unit yourself for free, but you can't read most of what you install. The system half of the update file looks encrypted, and as far as a search found, nobody has opened one of these units up in public.
 
-New to this? Start with [identify](docs/identify.md) to find out which unit you have.
+New to this? Start with [identify](docs/identify.md) to find out which unit you have, or walk the six steps in [check your own unit](docs/check-your-unit.md).
 
 **Seen first-hand so far:** one unit, the Audio unit in a 2020 Corolla. Its screens gave Model ID `17TDT0NA-EA12`, Parts No. `86140-12350`, and software `1005`, then `1010` after an update, on 24 Nov 2026 ([identify](docs/identify.md#seen-on-a-real-unit)). What's true of that unit may not be true of yours.
 
@@ -55,6 +55,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 
 | Path | What it is |
 |---|---|
+| [`docs/check-your-unit.md`](docs/check-your-unit.md) | Six things you can check on your own car, in order, each linked to the page with the detail |
 | [`docs/identify.md`](docs/identify.md) | Reading the Model ID, which 2020 Corolla trim got which tier, the Model ID tables for the Corolla and fourteen other models, the units seen on real cars, and Pioneer's FCC IDs |
 | [`docs/updates.md`](docs/updates.md) | The owner portal, the dealer route, the steps in the car, the warnings, what's inside the Audio and navigation update files, one real install, and Toyota's sunset notices |
 | [`docs/software.md`](docs/software.md) | AGL, the Android exception, a teardown of a related Lexus unit, open source notices, and Pioneer's source release |

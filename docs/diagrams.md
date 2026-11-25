@@ -44,7 +44,7 @@ Left off, because only a month is known: Toyota Canada says App Suite services w
 
 ![Three columns: sources, the repo's pages, and the open question each page leaves, joined by arrows](diagrams/research-map.png)
 
-Which sources feed which page, and the open question each page leaves. The purple lines are first-hand, from the unit itself. The dashed lines are gaps. Each source is drawn to its main page, not to every page that uses it.
+Which sources feed which page, and the open question each page leaves. The purple lines are first-hand, from the unit itself. The dashed lines are gaps. Each source is drawn to its main page, not to every page that uses it. It's a snapshot: the glossary and the check-your-unit page came later and aren't on it. Neither has sources of its own.
 
 [Explorable version](diagrams/research-map.html)
 

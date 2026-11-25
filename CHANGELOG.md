@@ -49,6 +49,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - The README says near its top which one unit was seen first-hand: a 2020 Corolla's Audio unit, with its Model ID, Parts No., software versions and the date.
 - A table in `docs/identify.md` that sets every identifier side by side for each unit the notes can name: Model ID, Toyota part, maker's model and name, FCC ID and processor. Every cell is already told on the page, and a dash shows what the page doesn't have.
 - A glossary, `docs/glossary.md`: eighteen terms in plain words, each linked to the page that explains it.
+- A page of steps, `docs/check-your-unit.md`: six things an owner can check on their own car, in order, each linked to the page with the detail. `docs/diagrams.md` marks the research map as a snapshot from before it and the glossary.
 
 ### Changed
 
