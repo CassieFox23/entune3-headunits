@@ -70,11 +70,11 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 ## Toyota pages
 
 - Toyota Canada. (n.d.). *Toyota Entune 3.0: Help centre*. Retrieved November 25, 2026, from https://www.toyota.ca/en/discover/connected-services/help-centre/entune/  
-  Read 2026-11-25 03:48 UTC. Used for: "App Suite services were discontinued in October 2023".
+  Read 2026-11-25 03:48 UTC, and again at 15:48 UTC. Used for: "App Suite services were discontinued in October 2023"; "Support for Scout GPS Link ended on October 30, 2023"; the 2020 Corolla in both of the page's tables of affected Canadian models.
 - Toyota Motor North America. (2020, July 15). *2021 Toyota Corolla Apex Edition aims for the curves in bold style* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/  
   Read 2026-11-25 06:38 UTC. Used for: Android Auto arriving with the 2021 Corolla.
 - Toyota Motor North America. (2021, June 11). *Toyota Motor North America introduces next-generation multimedia system to deliver best in-car user experience* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/  
-  Read 2026-11-25 03:49 UTC. Used for: it debuts in the fourth quarter of 2021.
+  Read 2026-11-25 03:49 UTC, and again at 15:49 UTC. Used for: it debuts in the fourth quarter of 2021, and it doesn't name Entune.
 - Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 25, 2026, from https://techinfo.toyota.com  
   Read 2026-11-25 04:03 UTC; only its login page was reached. Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
 - Toyota Motor Sales, U.S.A., Inc. (n.d.-a). *Corolla owner's manual* (Publication No. OM12K77U). Retrieved November 25, 2026, from https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf  
