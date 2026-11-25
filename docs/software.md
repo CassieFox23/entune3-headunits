@@ -38,7 +38,7 @@ Why it matters for a head unit: MIT and Apache 2.0 let a maker ship changed code
 
 So at least one Pioneer-built Toyota unit runs Android, not AGL. The notes don't say which country's Camry that is. The repo was made on 23 Nov 2026, and its notes say every claim was checked on that one unit. Nothing in it has been checked here beyond reading its docs.
 
-**Open question:** do the US Entune 3.0 units, Pioneer ones especially, run AGL or Android? For Pioneer's Renesas boards, its own source release points to neither name: see [Pioneer's source release](#pioneers-source-release).
+**Open question:** do the US Entune 3.0 units, Pioneer ones especially, run AGL or Android? For Pioneer's Renesas boards, its own source release is a Yocto Project build that never names AGL, and its kernel has Android's drivers switched on: see [Pioneer's source release](#pioneers-source-release) and [what the kernel is set up for](#what-the-kernel-is-set-up-for).
 
 ## Inside a related unit
 
@@ -107,14 +107,102 @@ The ReadMe archives and `PF.zip` were read here without unpacking or running any
 - The kernel is Linux 3.10.31-ltsi, in a tree named `renesas-backport`. The bootloader is U-Boot v2013.01.
 - The build notes name the outputs: a kernel image with its device tree, `u-boot.bin` and a root filesystem. That lines up with the `KERNEL`, `UBOOT` and `SYSTEM` parts of an update file ([updates](updates.md#inside-one-update-file)).
 - `meta-pioneer` has a kernel module recipe named `snapshot-module`, beside `gles-module`, `adsp-module` and others.
-- Each board's machine file sets a serial console at 38400 baud. A fifth machine file, `saturn15` (R8A7791), is there too, with no tarball of its own.
+- Each board's machine file sets a serial console at 38400 baud. A fifth machine file, `saturn15` (R8A7791), is there too, with no tarball of its own. Two more board names, `ganymede` and `europa`, turn up in `configs/` and in a GStreamer settings folder.
+- The four tarballs are nearly one tree. Of 50,311 paths across them, 45,834 files are the same in all four, byte for byte. What differs is build output, each board's kernel settings, and a few source files.
 
 **The apps side (`App_ReadMe.zip`).** Build notes for twenty parts, among them Qt 5.4.2, ffmpeg, PulseAudio, TagLib 1.9.1 and a "WebService" built from Blink's content shell. The version 2 ReadMe archive is the same file, byte for byte.
 
 What this settles, and what it doesn't:
 
-- **The chip family.** These boards use Renesas R-Car Gen2 chips, going by the `meta-rcar-gen2` layer. That's the family of the R8A779x chip Keen Lab found in a Lexus unit ([inside a related unit](#inside-a-related-unit)). Which of the four boards the Corolla's Audio unit is isn't known.
+- **The chip family.** These boards use Renesas R-Car Gen2 chips, going by the `meta-rcar-gen2` layer. That's the family of the R8A779x chip Keen Lab found in a Lexus unit ([inside a related unit](#inside-a-related-unit)). The Corolla's Audio unit is probably the Dione board, the smallest of the four ([below](#which-board-is-the-corollas-audio-unit)).
 - **This unit.** The Corolla unit's own list names U-Boot 2013.01 and linux kernel 3.10 ([software-information](software-information.md)), the versions in this release.
-- **AGL.** Nothing in the platform release names AGL. In all four tarballs the distro is plain `poky` and the layer list is the same. A search of every path, and of about 3,500 build and text files in each tarball, found no mention of AGL; the kernel tree wasn't searched. A source release only has to carry the GPL and LGPL parts, so this doesn't rule out AGL code elsewhere in the shipped system. It does mean the base Pioneer published isn't AGL's own distribution.
-- **Android.** This is a different platform from the one DiPlay-Pioneer describes ([an Android exception](#an-android-exception)): Linux on Renesas chips here, Android on an NXP chip there.
+- **AGL.** Nothing in the platform release names AGL. In all four tarballs the distro is plain `poky` and the layer list is the same. A search on 25 Nov 2026 of every text file in all four tarballs, the kernel tree included (about 40,900 files in each), found no "Automotive Grade", no `automotivelinux` and no GENIVI. The word "AGL" turns up in two stock kernel files only, as the name of a register block on Cavium Octeon network chips. The kernel's security settings point away from AGL as well ([below](#what-the-kernel-is-set-up-for)). A source release only has to carry the GPL and LGPL parts, so this doesn't rule out AGL code elsewhere in the shipped system. It does mean the base Pioneer published isn't AGL's own distribution.
+- **Android.** This is a different platform from the one DiPlay-Pioneer describes ([an Android exception](#an-android-exception)): a Yocto Project Linux on Renesas chips here, Android on an NXP chip there. But this kernel is built with Android's own drivers switched on ([below](#what-the-kernel-is-set-up-for)).
 - **An odd detail.** The apps ReadMes give an example toolchain path with `cortexa9` in it, which matches none of these boards' cores. Why isn't known.
+
+### What tells the four boards apart
+
+Each tarball carries the kernel settings it was built with (`renesas-backport/.config`). Read on 25 Nov 2026, the four agree on all but 43 options. The ones that matter:
+
+| | Dione | Mimas | Rhea | Titan |
+|---|---|---|---|---|
+| Broadcom wireless driver (`BCMDHD`) | on | on | on | off |
+| USB network host (`USB_USBNET`, CDC Ethernet, RNDIS) | off | on | on | off |
+| MOST audio (`SND_SOC_RCAR_MOST`, `OS81092`) | off | off | on | off |
+| Digital TV input (`DTV_TSIF`) | off | off | off | on |
+| "17CY opening feature" (`DRM_RCAR_17CY_OPENING`) | on | on | on | off |
+| Sound chip drivers | AK7738, Dirana3, X8107 | AK5720, CWX4627, Dirana3, X8107 | AK5720, CWX4627, Dirana3, OS81092 | AK4388, AK5720, CXD4907 |
+| Built kernel with its device tree (`uImage+dtb`) | 3,658,034 bytes | 3,679,547 | 3,693,533 | 3,516,972 |
+
+- **Titan is the odd one out.** No Wi-Fi driver, a digital TV input, and no "17CY opening feature". The `17` in these units' Model IDs may be that same 17CY ([identify](identify.md#what-the-id-means)).
+- **Mimas and Rhea can talk to a second box over USB.** Keen Lab's Lexus unit joined its two halves with a USB Ethernet cable ([inside a related unit](#inside-a-related-unit)), and only these two have USB network host drivers on. That fits them being the boards with a navigation box, but nothing in the source says so.
+- **Rhea alone has MOST**, a car audio network. Its image recipe also adds a part named `dtcpdrv`.
+- **Dione is the small one**: the two-core Cortex-A7 chip, and its own set of sound chips.
+
+### Which board is the Corolla's Audio unit?
+
+Probably Dione. Two things point there, and neither is proof:
+
+- **The kernel's size.** An update file's header gives a number for each part that looks like its size ([updates](updates.md#the-header-byte-by-byte)). For `KERNEL` it's 3,658,546 in the Corolla's Audio file and 3,658,242 in the 2018 Camry's Audio file. The kernel image Pioneer built for Dione, device tree included, is 3,658,034 bytes: 512 and 208 bytes less. The other three boards' images are about 21,000, 35,000 and 141,000 bytes away.
+- **Wi-Fi.** The Corolla unit's own list names `dhd`, Broadcom's wireless driver ([software-information](software-information.md)). Titan's kernel is built without it.
+
+Why it isn't proof: the kernels in those update files are later builds than the one in this release, and a size can match by chance. A boot log, a readable chip marking or the unit's own label would settle it.
+
+If it is Dione, the Corolla's Audio unit has a Renesas R8A7794 with two Cortex-A7 cores and 1013 MiB of memory.
+
+### What the kernel is set up for
+
+The same in all four boards' kernel settings:
+
+- **Android's drivers are on.** `CONFIG_ANDROID`, the binder, ashmem, the Android logger and the low memory killer are all switched on. On the three boards that have it, the Broadcom driver is told to load its firmware from `/system/vendor/firmware/fw_bcmdhd.bin`, an Android-style path. U-Boot's board files have a setting named "android console". That's the kernel's side only. The published userland is still the Yocto Project build above, and nothing here shows what Toyota's own apps run on.
+- **SELinux, not Smack.** SELinux is built in and set as the default security module. Smack is in the kernel tree but switched off. AGL's [Security Blueprint](https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/) names Smack as its mandatory access control layer (that page is from a later AGL release than these units).
+- **No Bluetooth and no CAN in the kernel.** Neither subsystem is switched on, so Bluetooth isn't run by the kernel's own stack, and the car's CAN bus isn't on this processor. Keen Lab found CAN on a separate board of small controllers in the Lexus unit, and U-Boot's Dione settings have a serial link named `UCOM`.
+- **Not switched on:** kernel module signing, dm-crypt and dm-verity. Switched on: kexec and debugfs.
+- **Storage:** an SPI NOR flash chip and an eMMC, the same pair Keen Lab found.
+
+### Quick boot: what SNAPSHOT is
+
+The `SNAPSHOT` part of an update file ([updates](updates.md#the-header-byte-by-byte)) is a quick-boot image, and the code behind it is Ubiquitous Corp.'s:
+
+- `snapshot-module` builds a kernel module named `falcon.ko`. Its source files carry "Copyright (c) 2010-2011, Ubiquitous Corp.", and its recipe fetches from a repository path ending `QuickBoot/snapshot.git`. The kernel is built with `CONFIG_FALCON`.
+- A comment in U-Boot's `saturn15` board file reads "17CY ubiquitous quick boot solution to boot snapshot". Dione's board file lists the boot modes: test, normal, quick boot, quick-boot create and quick-boot learning.
+- `imgutil`, in the same layer, calls itself a "snapshot image utility". It works through `/dev/falcon` and keeps images in numbered banks: `save`, `restore`, `update`, `setbank`, `getbank`, `erase` and `info`. Its `update` takes one bank as the old image and writes the new one to another.
+- `imgutil`'s update file is its own small format: a CRC-32, then a gzip stream that names the revision it goes from and to and carries page-by-page changes. It isn't a `.kwi`.
+
+Nothing in the release reads a `.kwi`. The word "kwi" isn't in any text file or file name in any of the four tarballs. So whatever unpacks an update file isn't among the published parts.
+
+### Where the parts live
+
+U-Boot's files for Dione (`include/configs/dione.h` and `board/pioneer/dione/iauto_dione.h`) give the layout. The second is marked "Copyright @ 2014 Suntec Software(Shanghai) Co., Ltd.", and its settings are all named `IAUTO`.
+
+| Where | What | Slot |
+|---|---|---|
+| SPI NOR flash | U-Boot, side A and side B | from `0x10000` and from `0xB0000` |
+| SPI NOR flash | U-Boot's saved settings | `0x150000`, 64 KiB |
+| eMMC | kernel A and kernel B | `0x02000000` and `0x02600000`, 6 MB at most |
+| eMMC | ramdisk A and ramdisk B | `0x02C00000` and `0x04600000`, 26 MB at most |
+
+- Everything comes in an A and a B copy, as Keen Lab found on the Lexus unit.
+- The flash chip is named in a comment: S25FL164K, with 64 KiB sectors. By its part number that's a 64-megabit chip, which is 8 MB, the size Keen Lab found.
+- The update file's numbers fit these slots. `KERNEL` is about 3.7 MB and `RAMDISK` about 10.4 MB. `UBOOT` is 651,776 bytes, which is `0x9F200`, just under the `0xA0000` between the start of U-Boot's side A and side B. Each side also holds a quick-boot "BIOS" and "handler" at fixed offsets, so `UBOOT` may be one whole side. That last step is a guess from the arithmetic.
+- Dione's device tree gives 1013 MiB of memory, keeps 16 MB back for an audio signal processor, and names three sound chips: an Asahi Kasei AK7738, an NXP Dirana3 and a Pioneer `x8107`.
+
+### Other parts of Pioneer's layer
+
+Going by each recipe's own description:
+
+- `sliptty`: "PIONEER Slip TTY driver", three kernel modules.
+- `xtensa-hifi`: "TATA xtensa hifi driver". The unit's own list has an "xtensa proxy-driver" ([software-information](software-information.md)).
+- USB modules marked UQUEST: a host NCM driver, an NCM gadget driver, a "VUC/NCM composite" driver and an "HSML" driver.
+- The kernel tree also has `drivers/usb/class/dcm-acm.c`, a changed copy of the stock USB modem driver, and a folder named `iAuto_crash_dump`.
+
+### The same release at two more addresses
+
+Pioneer's site answers at `/car2/nt/0001/` and `/car2/nt/0002/` as well as the `/0003/` on the Corolla's screen. Checked on 25 Nov 2026 by the sizes and tags the server reports, without downloading:
+
+- `PF.zip` is the same file at all three: 625,530,194 bytes and the same tag.
+- `0001` lists the same two sets as `0003`, and its `App.zip` is the same file. Its `App_v2.zip` is the same size as `0003`'s but carries a different tag.
+- `0002` lists only the "Version 1.000 or later" set, and its `App.zip` is a different file (505,686,446 bytes).
+- Every file was last changed on 15 Feb 2021.
+
+So one platform archive sits behind at least three of Pioneer's source pages. Which products `0001` and `0002` belong to isn't known.
