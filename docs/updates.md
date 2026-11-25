@@ -92,3 +92,25 @@ That points to encryption, but these tests can't prove it. In a control run on t
 **Section two: voice data, readable.** From `0x105bbdd4` to the end (about 516 MiB) is `EXTVDATA`. It starts with the magic `CWYLZXLC`, the name `EXTVDATA`, the version and a table of little-endian offsets. The contents are in the clear: voice-recognition and text-to-speech files with Nuance copyright lines, voice files named after the voices Ava, Chantal and Paulina, `VBT_Grammar.fsth`, small ZIP archives, settings files with paths like `/data/vr/data`, and one self-signed root certificate ("CCTSL Root Authority", Kirkland, Washington, valid 2016–2066) whose owner isn't known. The header's size for `EXTVDATA` leaves 90,169 bytes of the file unaccounted for.
 
 So the voice data can be read straight from the update file. The kernel and system can't be read with these tools, and if they're encrypted, no public key or tool for them turned up.
+
+### The Corolla's own file
+
+Picking `17TDT0NA-EA12` on the portal gave `17TDT0NA-EA12_1010.kwi`, 287,178,658 bytes. That's the same file name T-SB-0071-20 lists for this Model ID. The portal page said:
+
+- the update fixes these on Entune Audio version 1008 or earlier: slow voice recognition, volume not lowered during voice recognition, and audio or CarPlay not resuming after shifting out of reverse
+- it sets the Audio version to 1010
+- it was released on 31 Aug 2021
+
+Its header has the same layout as the Camry file's, which settles the two numbers at the top. The first is the header's length, counting the 256 unexplained bytes (`0x292` here, `0x304` in the Camry file). The second is the length up to the end of the system section. In this file that's the whole file, 287,178,658 bytes, which also shows the download came through complete.
+
+The release notes read `Audio : Improved operation stability` and `Various bug fixes`. It has five parts and no voice data:
+
+| Part | Version | Number after it (looks like a size) |
+|---|---|---|
+| `KERNEL` | `01202300` | 3,658,546 |
+| `RAMDISK` | `01202300` | 10,432,214 |
+| `SYSTEM` | `01202300` | 469,762,560 |
+| `SNAPSHOT` | `01202300` | 149,713,408 |
+| `UBOOT` | `01000200` | 651,776 |
+
+Past the header it looks as random as the Camry file's system section. Entropy is 7.99992 or more per 16 MiB block and above 7.99 in every 64 KiB block, and chi-square runs 222–319 per 16 MiB block.
