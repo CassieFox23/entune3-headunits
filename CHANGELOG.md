@@ -21,6 +21,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 ### Changed
 
 - The chip-manuals diagram leaves out the manuals behind a login.
+- `docs/sources.md` gives each source the UTC time it was read, taken from the research sessions' logs, and writes document dates one way.
 
 ### Fixed
 

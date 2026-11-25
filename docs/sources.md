@@ -1,57 +1,57 @@
 # Sources
 
-Everything here was opened on 24 Nov 2026, unless its entry says otherwise. The references are in APA 7 style. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "opened" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`, and on 25 Nov 2026 the list was checked against NHTSA's own files ([the flat-file sweep](#the-flat-file-sweep)).
+The references are in APA 7 style. Under each one, the first line says when it was read, in UTC (`Read 2026-11-25 03:32 UTC`), taken from the research sessions' own logs. The research ran on the evening of 24 Nov 2026 in US Eastern time, which was already 25 Nov in UTC, so every read here falls on 25 Nov. Where APA asks for a retrieval date, for pages that carry no date of their own, it's that same UTC date. Dates printed on the documents themselves are written like 20 July 2018. The bulletins are public on NHTSA's site, and each names its market as USA. For the bulletins, "read" means the applicability box, the file tables and the parts quoted, not every page. They were found with web searches for the bulletin titles, like "Entune Audio Head Unit Software Update", on `static.nhtsa.gov`, and at 2026-11-25 06:40 UTC the list was checked against NHTSA's own files ([the flat-file sweep](#the-flat-file-sweep)).
 
 ## Bulletins
 
 Model coverage in the Covers lines is from each bulletin's applicability box or, where that wasn't read, its file table. The date in each reference is the one printed at the top of the bulletin. Where a bulletin has a revision notice, its date is in the Covers line.
 
 - Toyota Motor Sales, USA. (2016, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0035-16). https://static.nhtsa.gov/odi/tsbs/2016/MC-10140580-9999.pdf  
-  Covers: Panasonic, earlier head units. 2014–2015 4Runner, Highlander, Highlander HV, Sequoia, Tacoma, Tundra; 2015 Avalon, Avalon HV, Prius V, Sienna, Venza. Its files are named `13T…-DA…`. Opened 25 Nov 2026.
+  Read 2026-11-25 06:34 UTC. Covers: Panasonic, earlier head units. 2014–2015 4Runner, Highlander, Highlander HV, Sequoia, Tacoma, Tundra; 2015 Avalon, Avalon HV, Prius V, Sienna, Venza. Its files are named `13T…-DA…`.
 - Toyota Motor Sales, USA. (2017a, July 7). *Entune Audio head unit software update (Fujitsu Ten)* (Technical Service Bulletin T-SB-0234-17 Rev2). https://static.nhtsa.gov/odi/tsbs/2018/MC-10143941-9999.pdf  
-  Covers: Fujitsu Ten, earlier head units. 2016–2017 Camry, Camry HV; 2016–2018 Corolla, Prius C, RAV4, RAV4 HV. Its files are named `15T…-CA…`. Revised 20 Jul 2018. Opened 25 Nov 2026.
+  Read 2026-11-25 06:34 UTC. Covers: Fujitsu Ten, earlier head units. 2016–2017 Camry, Camry HV; 2016–2018 Corolla, Prius C, RAV4, RAV4 HV. Its files are named `15T…-CA…`. Revised 20 July 2018.
 - Toyota Motor Sales, USA. (2017b, August 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0274-17 Rev1). https://static.nhtsa.gov/odi/tsbs/2018/MC-10129201-9999.pdf  
-  Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1021.kwi`. Revised 4 Jan 2018.
+  Read 2026-11-25 03:02 UTC. Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1021.kwi`. Revised 4 January 2018.
 - Toyota Motor Sales, USA. (2018a, June 22). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0052-18). https://static.nhtsa.gov/odi/tsbs/2018/MC-10142907-9999.pdf  
-  Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1022.kwi`.
+  Read 2026-11-25 03:02 UTC. Covers: Pioneer. 2018 Camry: `17TDT0NA-EA00_1022.kwi`.
 - Toyota Motor Sales, USA. (2018b, November 28). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0143-18 Rev1). https://static.nhtsa.gov/odi/tsbs/2019/MC-10162252-9999.pdf  
-  Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 15 May 2019.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 15 May 2019.
 - Toyota Motor Sales, USA. (2018c, November 28). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0143-18 Rev2). https://static.nhtsa.gov/odi/tsbs/2019/MC-10162742-9999.pdf  
-  Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 7 Jun 2019.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. Includes 2020 Corolla. Revision notice dated 7 June 2019.
 - Toyota Motor Sales, USA. (2019a, January 7). *Entune 3.0 App Suite Connect* (Technical Service Bulletin T-SB-0008-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10153269-9999.pdf  
-  Covers: no maker named. Entune 3.0 App Suite Connect setup.
+  Read 2026-11-25 01:41 UTC. Covers: no maker named. Entune 3.0 App Suite Connect setup.
 - Toyota Motor Sales, USA. (2019b, April 10). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0041-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10173742-9999.pdf  
-  Covers: Panasonic. Camry, Sienna. Revision notice dated 4 Mar 2020.
+  Read 2026-11-25 01:47 UTC. Covers: Panasonic. Camry, Sienna. Revision notice dated 4 March 2020.
 - Toyota Motor Sales, USA. (2019c, April 10). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0041-19 Rev2). https://static.nhtsa.gov/odi/tsbs/2020/MC-10173989-9999.pdf  
-  Covers: Panasonic. Camry, Sienna. Revision notice dated 27 Mar 2020.
+  Read 2026-11-25 01:47 UTC. Covers: Panasonic. Camry, Sienna. Revision notice dated 27 March 2020.
 - Toyota Motor Sales, USA. (2019d, May 6). *Multimedia system enhancements - Phase 3 (Pioneer)* (Technical Service Bulletin T-SB-0055-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2019/MC-10161542-9999.pdf  
-  Covers: Pioneer. 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20. Revision notice dated 28 May 2019.
+  Read 2026-11-25 03:02 UTC. Covers: Pioneer. 2018 Camry, Sienna: the Phase 3 zips, replaced by T-SB-0044-20. Revision notice dated 28 May 2019.
 - Toyota Motor Sales, USA. (2019e, October 16). *Entune Audio head unit software update (Denso-Ten)* (Technical Service Bulletin T-SB-0146-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10168522-9999.pdf  
-  Covers: Denso-Ten. Includes Tundra Audio Plus.
+  Read 2026-11-25 01:47 UTC. Covers: Denso-Ten. Includes Tundra Audio Plus.
 - Toyota Motor Sales, USA. (2019f, October 16). *Audio head unit software update (Denso-Ten)* (Technical Service Bulletin T-SB-0146-19 Rev2). https://static.nhtsa.gov/odi/tsbs/2021/MC-10187274-9999.pdf  
-  Covers: Denso-Ten. 2020–2021 Highlander, Highlander HV, RAV4, RAV4 HV, Tundra. Revision notice dated 5 Jan 2021. Opened 25 Nov 2026.
+  Read 2026-11-25 06:43 UTC. Covers: Denso-Ten. 2020–2021 Highlander, Highlander HV, RAV4, RAV4 HV, Tundra. Revision notice dated 5 January 2021.
 - Toyota Motor Sales, USA. (2019g, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19). https://static.nhtsa.gov/odi/tsbs/2019/MC-10169333-9999.pdf  
-  Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20.
 - Toyota Motor Sales, USA. (2019h, November 18). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0160-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171450-9999.pdf  
-  Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20. Revision notice dated 15 Jan 2020.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. Includes 2020 Corolla and 2019 Corolla Hatchback. Replaced by T-SB-0071-20. Revision notice dated 15 January 2020.
 - Toyota Motor Sales, USA. (2019i, November 20). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0161-19 Rev1). https://static.nhtsa.gov/odi/tsbs/2020/MC-10171442-9999.pdf  
-  Covers: Panasonic. 2020 4Runner, Camry, Camry HV, Sequoia, Tundra. Revision notice dated 13 Jan 2020.
+  Read 2026-11-25 01:47 UTC. Covers: Panasonic. 2020 4Runner, Camry, Camry HV, Sequoia, Tundra. Revision notice dated 13 January 2020.
 - Toyota Motor Sales, USA. (2020a, May 1). *Multimedia system enhancements - Phase 3 (Pioneer)* (Technical Service Bulletin T-SB-0044-20). https://static.nhtsa.gov/odi/tsbs/2020/MC-10176281-9999.pdf  
-  Covers: Pioneer. 2018 Camry, Sienna: the "Phase 3" reformat.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. 2018 Camry, Sienna: the "Phase 3" reformat.
 - Toyota Motor Sales, USA. (2020b, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0046-20). https://static.nhtsa.gov/odi/tsbs/2020/MC-10176349-9999.pdf  
-  Covers: Panasonic. 2018–2019 Camry, Sienna.
+  Read 2026-11-25 01:47 UTC. Covers: Panasonic. 2018–2019 Camry, Sienna.
 - Toyota Motor Sales, USA. (2020c, July 23). *Entune Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0071-20 Rev1). https://static.nhtsa.gov/odi/tsbs/2021/MC-10198135-9999.pdf  
-  Covers: Pioneer. 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna. Revised 19 May 2021.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. 2019–2020 Avalon; 2019 C-HR, Corolla Hatchback, RAV4; 2018–2019 Camry; 2020 Corolla, Prius; 2018–2020 Sienna. Revised 19 May 2021.
 - Toyota Motor Sales, USA. (2021a, May 3). *Audio head unit software update (Pioneer)* (Technical Service Bulletin T-SB-0025-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10198104-9999.pdf  
-  Covers: Pioneer. 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime.
+  Read 2026-11-25 01:47 UTC. Covers: Pioneer. 2020–2021 4Runner, C-HR, Camry, Corolla Hatchback, Highlander, RAV4, Tacoma, Tundra; 2021 Avalon, Corolla, Prius, RAV4 Prime.
 - Toyota Motor Sales, USA. (2021b, June 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0043-21 Rev1). https://static.nhtsa.gov/odi/tsbs/2022/MC-10207940-9999.pdf  
-  Covers: Panasonic. 2020–2022 4Runner, Camry, Camry HV, Highlander, Highlander HV, Sequoia; 2021–2022 Sienna HV, Venza HV; 2020–2021 Tundra. Replaces T-SB-0066-20. Revision notice dated 7 Jan 2022. Opened 25 Nov 2026.
+  Read 2026-11-25 06:43 UTC. Covers: Panasonic. 2020–2022 4Runner, Camry, Camry HV, Highlander, Highlander HV, Sequoia; 2021–2022 Sienna HV, Venza HV; 2020–2021 Tundra. Replaces T-SB-0066-20. Revision notice dated 7 January 2022.
 - Toyota Motor Sales, USA. (2021c, July 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0053-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf  
-  Covers: Panasonic. Camry, Sienna.
+  Read 2026-11-25 01:47 UTC. Covers: Panasonic. Camry, Sienna.
 
 ### The flat-file sweep
 
-NHTSA publishes every manufacturer communication it receives as tab-separated files, in five-year pieces. On 25 Nov 2026 the 2015–2019 and 2020–2024 pieces were read (about 4.5 million lines) and filtered to Toyota entries that mention Entune, a head unit, multimedia, Audio Plus, navigation software, CarPlay or Android Auto. That left 271 communications from 2012 to 2024, and 73 of them are about a software update, Phase 3 or Entune 3.0.
+NHTSA publishes every manufacturer communication it receives as tab-separated files, in five-year pieces. At 2026-11-25 06:40 UTC the 2015–2019 and 2020–2024 pieces were downloaded and read (about 4.5 million lines) and filtered to Toyota entries that mention Entune, a head unit, multimedia, Audio Plus, navigation software, CarPlay or Android Auto. That left 271 communications from 2012 to 2024, and 73 of them are about a software update, Phase 3 or Entune 3.0.
 
 The ones for Entune 3.0-era units that weren't opened, going by the file's own summaries:
 
@@ -69,185 +69,203 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 
 ## Toyota pages
 
-- Toyota Canada. (n.d.). *Toyota Entune 3.0: Help centre*. Retrieved November 24, 2026, from https://www.toyota.ca/en/discover/connected-services/help-centre/entune/  
-  Used for: "App Suite services were discontinued in October 2023".
+- Toyota Canada. (n.d.). *Toyota Entune 3.0: Help centre*. Retrieved November 25, 2026, from https://www.toyota.ca/en/discover/connected-services/help-centre/entune/  
+  Read 2026-11-25 03:48 UTC. Used for: "App Suite services were discontinued in October 2023".
 - Toyota Motor North America. (2020, July 15). *2021 Toyota Corolla Apex Edition aims for the curves in bold style* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/  
-  Used for: Android Auto arriving with the 2021 Corolla. Read 25 Nov 2026.
+  Read 2026-11-25 06:38 UTC. Used for: Android Auto arriving with the 2021 Corolla.
 - Toyota Motor North America. (2021, June 11). *Toyota Motor North America introduces next-generation multimedia system to deliver best in-car user experience* [Press release]. Toyota USA Newsroom. https://pressroom.toyota.com/toyota-motor-north-america-introduces-next-generation-multimedia-system-to-deliver-best-in-car-user-experience/  
-  Used for: it debuts in the fourth quarter of 2021.
-- Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 24, 2026, from https://techinfo.toyota.com  
-  Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-a). *Corolla owner's manual* (Publication No. OM12K77U). Retrieved November 24, 2026, from https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf  
-  Used for: printed page 332, page 334 of the PDF: the FCC IDs in the Entune audio chapter's Certification box. The PDF was made on 26 March 2019. Who runs that download address wasn't checked.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-b). *Multimedia owner's manual* (Publication No. OM52L19U). Retrieved November 24, 2026, from https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf  
-  Used for: page 42 of the PDF: the General settings, including the software information item. The PDF was made in 2018.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-c). *Toyota audio multimedia system updates*. Toyota Software. Retrieved November 24, 2026, from https://www.toyota.com/firmware-updates  
-  Used for: the owner portal.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-d). *Toyota multimedia system updates: How to download the software update from your computer*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf  
-  Used for: the owner portal's download guide.
-- Toyota Motor Sales, U.S.A., Inc. (n.d.-e). *Toyota vehicle software end user license agreement*. Retrieved November 24, 2026, from https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf  
-  Used for: section 5 on open source software, and on 25 Nov 2026 sections 3, 7 and 9. The PDF was made on 10 August 2021.
+  Read 2026-11-25 03:49 UTC. Used for: it debuts in the fourth quarter of 2021.
+- Toyota Motor Sales, Inc. (n.d.). *TIS*. Retrieved November 25, 2026, from https://techinfo.toyota.com  
+  Read 2026-11-25 04:03 UTC. Used for: Toyota's service site, TIS, which the bulletins name for the USB drive requirements.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-a). *Corolla owner's manual* (Publication No. OM12K77U). Retrieved November 25, 2026, from https://s3.amazonaws.com/toyota.site.p01/toyota/manuals/OM12K77U/OM12K77U.pdf  
+  Read 2026-11-25 03:42 UTC. Used for: printed page 332, page 334 of the PDF: the FCC IDs in the Entune audio chapter's Certification box. The PDF was made on 26 March 2019. Who runs that download address wasn't checked.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-b). *Multimedia owner's manual* (Publication No. OM52L19U). Retrieved November 25, 2026, from https://assets.sia.toyota.com/publications/en/omnav-s/OM52L19U/pdf/OM52L19U.pdf  
+  Read 2026-11-25 02:47 UTC. Used for: page 42 of the PDF: the General settings, including the software information item. The PDF was made in 2018.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-c). *Toyota audio multimedia system updates*. Toyota Software. Retrieved November 25, 2026, from https://www.toyota.com/firmware-updates  
+  Read 2026-11-25 01:39 UTC. Used for: the owner portal.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-d). *Toyota multimedia system updates: How to download the software update from your computer*. Retrieved November 25, 2026, from https://www.toyota.com/content/dam/sdp/toyota/assets/ToyotaSDPUserGuide.pdf  
+  Read 2026-11-25 01:39 UTC. Used for: the owner portal's download guide.
+- Toyota Motor Sales, U.S.A., Inc. (n.d.-e). *Toyota vehicle software end user license agreement*. Retrieved November 25, 2026, from https://www.toyota.com/content/dam/toyota/privacyvts/pdf/vehicle-software-end-user-license-agreement.pdf  
+  Read 2026-11-25 01:42 UTC. Used for: section 5 on open source software, and, read again at 2026-11-25 06:17 UTC, sections 3, 7 and 9. The PDF was made on 10 August 2021.
 - Toyota Motor Sales, U.S.A., Inc. (2019, December 12). *Connected services | 2020 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY20_Connected_Services_Table.pdf  
-  Used for: which tiers each model came with.
+  Read 2026-11-25 01:54 UTC. Used for: which tiers each model came with.
 - Toyota Motor Sales, U.S.A., Inc. (2020, October). *Connected services | 2021 vehicles*. https://www.toyota.com/content/dam/toyota/audio-multimedia/pdf/new/MY21_Connected_Services_Table.pdf  
-  Used for: which tiers each model came with.
+  Read 2026-11-25 01:54 UTC. Used for: which tiers each model came with.
 - Toyota Motor Sales, U.S.A., Inc. (2025, September 16). *Connected services terms of use*. https://www.toyota.com/content/dam/toyota/privacyvts/pdf/connected-services-terms-use.pdf  
-  Used for: section 2, on services and modified software, and section 11 and Appendix 1, on the cars that lost features when Verizon's 3G network closed. Read 25 Nov 2026.
+  Read 2026-11-25 06:27 UTC. Used for: section 2, on services and modified software, and section 11 and Appendix 1, on the cars that lost features when Verizon's 3G network closed.
 
 ## Other pages
 
-- Automotive Grade Linux. (n.d.-a). *Automotive Grade Linux*. Retrieved November 24, 2026, from https://www.automotivelinux.org/
-- Automotive Grade Linux. (n.d.-b). *Automotive Grade Linux* [GitHub organisation]. GitHub. Retrieved November 24, 2026, from https://github.com/automotive-grade-linux  
-  Used for: the organisation's own description says its main code is at gerrit.automotivelinux.org.
-- Automotive Grade Linux. (n.d.-c). *Gerrit Code Review*. Retrieved November 24, 2026, from https://gerrit.automotivelinux.org/gerrit/
-- Automotive Grade Linux. (n.d.-d). *LICENSE - agl-service-hvac - hvac service* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE
-- Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE
-- Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE
-- Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE
+- Automotive Grade Linux. (n.d.-a). *Automotive Grade Linux*. Retrieved November 25, 2026, from https://www.automotivelinux.org/  
+  Read 2026-11-25 04:02 UTC.
+- Automotive Grade Linux. (n.d.-b). *Automotive Grade Linux* [GitHub organisation]. GitHub. Retrieved November 25, 2026, from https://github.com/automotive-grade-linux  
+  Read 2026-11-25 03:46 UTC, through GitHub's API. Used for: the organisation's own description says its main code is at gerrit.automotivelinux.org.
+- Automotive Grade Linux. (n.d.-c). *Gerrit Code Review*. Retrieved November 25, 2026, from https://gerrit.automotivelinux.org/gerrit/  
+  Read 2026-11-25 03:46 UTC.
+- Automotive Grade Linux. (n.d.-d). *LICENSE - agl-service-hvac - hvac service* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE  
+  Read 2026-11-25 04:09 UTC.
+- Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE  
+  Read 2026-11-25 04:09 UTC.
+- Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE  
+  Read 2026-11-25 04:09 UTC.
+- Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE  
+  Read 2026-11-25 04:09 UTC.
 - Automotive Grade Linux. (n.d.-h). *Platform*. AGL Documentation. Retrieved November 25, 2026, from https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/  
-  Used for: the Security Blueprint names Smack as AGL's mandatory access control layer. The page is from the Quillback release's documentation.
-- Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 24, 2026, from https://git.automotivelinux.org/  
-  Used for: AGL's browsable index of its git repositories.
-- cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer
+  Read 2026-11-25 06:14 UTC. Used for: the Security Blueprint names Smack as AGL's mandatory access control layer. The page is from the Quillback release's documentation.
+- Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/  
+  Read 2026-11-25 04:09 UTC. Used for: AGL's browsable index of its git repositories.
+- cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer  
+  Read 2026-11-25 01:50 UTC, through GitHub's API.
 - Exemptions to Prohibition Against Circumvention, 37 C.F.R. § 201.40 (2024). https://www.ecfr.gov/current/title-37/section-201.40  
-  Used for: the vehicle repair, vehicle data and security research exemptions as they stood on 25 Nov 2026, and the section's history note.
+  Read 2026-11-25 06:17 UTC. Used for: the vehicle repair, vehicle data and security research exemptions as they stood when read, and the section's history note.
 - fail0verflow. (2014, May 12). *Enhancing the AVIC-5000NEX*. https://fail0verflow.com/blog/2014/enhancing-the-avic-5000nex/  
-  Used for: an older aftermarket Pioneer unit's chip, system and locked card. Read 25 Nov 2026.
+  Read 2026-11-25 06:32 UTC. Used for: an older aftermarket Pioneer unit's chip, system and locked card.
 - Free Software Foundation. (1991). *GNU General Public License, version 2*. https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt  
-  Used for: sections 0 to 3 and 6. Read 25 Nov 2026.
+  Read 2026-11-25 06:17 UTC. Used for: sections 0 to 3 and 6.
 - Free Software Foundation. (1999). *GNU Lesser General Public License, version 2.1*. https://www.gnu.org/licenses/old-licenses/lgpl-2.1.txt  
-  Used for: section 6. Read 25 Nov 2026.
+  Read 2026-11-25 06:17 UTC. Used for: section 6.
 - gggggggg9910. (2026). *DiPlay-Pioneer* [Source code]. GitHub. https://github.com/gggggggg9910/DiPlay-Pioneer  
-  Used for: the platform notes, https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/docs/PIONEER_HEADUNITS.md
-- JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/
+  Read 2026-11-25 01:44 UTC, through GitHub's API. Used for: the platform notes, https://github.com/gggggggg9910/DiPlay-Pioneer/blob/main/docs/PIONEER_HEADUNITS.md
+- JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/  
+  Read 2026-11-25 03:39 UTC.
 - LennartF22. (2025). *Pioneer AVH/AVIC firmware tools* [Source code]. GitHub. https://github.com/LennartF22/pioneer-firmware  
-  Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. Read 25 Nov 2026. One package its README links, https://pioneer03.s3.amazonaws.com/firmware/AVH-Z9200BT_DAB_FW_Ver_107.zip, was read in place the same day (SHA-256 `a1ebe0e2ec8aa7ee8708152ef1541bccb3438293c1398cb88b7f7f2ca212d7d2`). It isn't in this repo.
+  Read 2026-11-25 05:27 UTC. Used for: the aftermarket Pioneer firmware package format, and that its builder has no decryption step. One package its README links, https://pioneer03.s3.amazonaws.com/firmware/AVH-Z9200BT_DAB_FW_Ver_107.zip, was read in place at 2026-11-25 06:34 UTC (SHA-256 `a1ebe0e2ec8aa7ee8708152ef1541bccb3438293c1398cb88b7f7f2ca212d7d2`). It isn't in this repo.
 - Library of Congress, Copyright Office. (2024, October 28). Exemption to prohibition on circumvention of copyright protection systems for access control technologies. *Federal Register, 89*, 85437–85450. https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control  
-  Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes. Read 25 Nov 2026.
-- Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry
-- ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering
+  Read 2026-11-25 06:27 UTC. Used for: the 2024 rule's discussion of the vehicle repair, vehicle data and security research classes.
+- Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry  
+  Read 2026-11-25 01:50 UTC.
+- ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering  
+  Read 2026-11-25 01:50 UTC, through GitHub's API.
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
-  Used for: the flat-file sweep of Toyota's head unit bulletins. The field layout is at https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS.txt
+  Read 2026-11-25 06:40 UTC. Used for: the flat-file sweep of Toyota's head unit bulletins. The field layout is at https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS.txt
 - onekey-sec. (2026). *unblob* (Version 26.6.4) [Computer software]. GitHub. https://github.com/onekey-sec/unblob  
-  Used for: the attempt to carve the de-XOR'd navigation data; it recognised no standard format. Run 25 Nov 2026.
+  Run 2026-11-25 06:46 UTC, as a container image; the repository page itself wasn't opened. Used for: the attempt to carve the de-XOR'd navigation data; it recognised no standard format.
 - optskug. (2026). *openpilot/etc. on Toyota/Lexus/Subaru with TSK/ECU Security Key/SecOC* [Source code]. GitHub. https://github.com/optskug/docs  
-  Used for: the SecOC / ECU Security Key notes, including that the control-ECU protection is authentication rather than encryption. Read 25 Nov 2026.
-- Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 24, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
-  Used for: the address on the head unit's Software Information screen, which the screen gives as `http://www.oss-pioneer.com/car2/nt/0003/`.
+  Read 2026-11-25 05:35 UTC, through GitHub's API. Used for: the SecOC / ECU Security Key notes, including that the control-ECU protection is authentication rather than encryption.
+- Pioneer Corporation. (n.d.). *Source code license*. Retrieved November 25, 2026, from https://www.oss-pioneer.com/car2/nt/0003/  
+  Read 2026-11-25 04:32 UTC. Used for: the address on the head unit's Software Information screen, which the screen gives as `http://www.oss-pioneer.com/car2/nt/0003/`.
 - Pioneer Corporation. (2019, August 1). *Car Navigation source code: GPL/LGPL source code* [Source code]. https://www.oss-pioneer.com/car2/nt/0003/files/index.html  
-  Used for: the file list. It has a "Version 1.000 or later" set dated Jul 1, 2018 and a "Version 2.000 or later" set dated Aug 1, 2019. Read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again on 25 Nov 2026, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read on 25 Nov 2026.
-- profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122
+  Read 2026-11-25 04:32 UTC. Used for: the file list. It has a "Version 1.000 or later" set dated 1 July 2018 and a "Version 2.000 or later" set dated 1 August 2019. Files read: `PF.zip`, `PF_ReadMe.zip`, `App_ReadMe.zip` and `App_ReadMe_v2.zip`. Read again from 2026-11-25 06:06 UTC, inside `PF.zip`: each board's kernel settings, Pioneer's `meta-pioneer` layer, U-Boot's files for the Dione board, the Dione device tree, and the `imgutil` and `snapshot` sources. The same list is at https://www.oss-pioneer.com/car2/nt/0001/files/index.html and a shorter one at https://www.oss-pioneer.com/car2/nt/0002/files/index.html, both read at 2026-11-25 06:06 UTC.
+- profi-max. (2024). *CD-I_ADPCM_audio_codec_KIWI_122* [Source code]. GitHub. https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122  
+  Read 2026-11-25 04:04 UTC, through GitHub's API.
 - RUVDS.com. (2020, July 30). *Как расшифровать прошивку автомобиля в неизвестном формате* [How to decrypt a car's firmware in an unknown format]. Habr. https://habr.com/ru/companies/ruvds/articles/513036/  
-  Used for: the reverse-engineered obfuscation and LZF compression on a Toyota ECU calibration file. The page's metadata doesn't name an individual author. Read 25 Nov 2026.
-- sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research
-- shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay
-- Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/
+  Read 2026-11-25 03:35 UTC. Used for: the reverse-engineered obfuscation and LZF compression on a Toyota ECU calibration file. The page's metadata doesn't name an individual author.
+- sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research  
+  Read 2026-11-25 01:50 UTC, through GitHub's API.
+- shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay  
+  Read 2026-11-25 01:50 UTC, through GitHub's API.
+- Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/  
+  Read 2026-11-25 03:34 UTC.
 - Toyota Entune. (2025, March 12). In *Wikipedia*. https://en.wikipedia.org/w/index.php?title=Toyota_Entune&oldid=1280150750  
-  Used for: the revision behind https://en.wikipedia.org/wiki/Toyota_Entune
+  Read 2026-11-25 03:48 UTC. Used for: the revision behind https://en.wikipedia.org/wiki/Toyota_Entune
 - Toyota Motor Corporation. (2020, March 30). *Toyota acknowledges Tencent Keen Security Lab's initiatives for improving automotive cybersecurity* [Press release]. https://global.toyota/en/newsroom/corporate/32120629.html  
-  Used for: Toyota's statement on Keen Security Lab's assessment.
+  Read 2026-11-25 03:39 UTC. Used for: Toyota's statement on Keen Security Lab's assessment.
 - *Tuning Entune: Exploiting hidden features of your car's computer* [Listing of a talk at Texas Cyber Summit 2019]. (n.d.). infocondb.org. https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer  
-  Used for: the talk's date, length, presenter and summary. The page timed out when opened directly, so it was read on 25 Nov 2026 from the Internet Archive's copy of 10 June 2026, http://web.archive.org/web/20260610191758/https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer
+  Read 2026-11-25 06:37 UTC, from the Internet Archive's copy of 10 June 2026, because the page itself timed out every time it was opened. Used for: the talk's date, length, presenter and summary. The archived copy: http://web.archive.org/web/20260610191758/https://infocondb.org/con/texas-cyber-summit/texas-cyber-summit-2019/ch-2028-tuning-entuner-exploiting-hidden-features-of-your-cars-computer
 - U.S. Copyright Office. (n.d.). *Chapter 12: Copyright protection and management systems* (Circular 92). Retrieved November 25, 2026, from https://www.copyright.gov/title17/92chap12.html  
-  Used for: 17 U.S.C. 1201, sections (a), (f) and (j).
+  Read 2026-11-25 06:19 UTC. Used for: 17 U.S.C. 1201, sections (a), (f) and (j).
 - Zero Day Initiative. (2025, January 20). *Looking at the attack surfaces of the Pioneer DMH-WT7600NEX IVI*. https://www.thezdi.com/blog/2025/1/16/looking-at-the-attack-surfaces-of-the-pioneer-dmh-wt7600nex-ivi  
-  Used for: an aftermarket Pioneer unit's storage layout and update format. Read 25 Nov 2026.
+  Read 2026-11-25 06:32 UTC. Used for: an aftermarket Pioneer unit's storage layout and update format.
 
 ## Chip manuals
 
-Used on the [chips](chips.md) page, and all opened on 25 Nov 2026. The documents themselves aren't kept in this repo. The letters after a year follow APA's title order. Documents that couldn't be opened have no entry of their own; the page that lists each one is cited instead.
+Used on the [chips](chips.md) page. The documents themselves aren't kept in this repo. The letters after a year follow APA's title order. Documents that couldn't be opened have no entry of their own; the page that lists each one is cited instead.
 
 - Linux kernel contributors. (2026). *Linux* (Commit 4dce97c) [Source code]. GitHub. https://github.com/torvalds/linux/tree/4dce97c6c265544342e716e62fd24bbb232590c5  
-  Used for: which chips share a pin-control file (`drivers/pinctrl/renesas/Makefile`), the chip names in `drivers/pinctrl/renesas/Kconfig` and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`. Read from the master branch through GitHub's API; `4dce97c` was its newest commit when checked.
+  Read 2026-11-25 06:47 UTC, through GitHub's API. Used for: which chips share a pin-control file (`drivers/pinctrl/renesas/Makefile`), the chip names in `drivers/pinctrl/renesas/Kconfig` and `Documentation/devicetree/bindings/soc/renesas/renesas.yaml`, and the first lines of `pfc-r8a7791.c` and `pfc-r8a7794.c`. Read from the master branch through GitHub's API; `4dce97c` was its newest commit when checked.
 - NXP Semiconductors. (n.d.-a). *i.MX 6DualLite* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6DL  
-  Used for: the reference manual IMX6SDLRM, Rev 5, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
+  Read 2026-11-25 06:47 UTC. Used for: the reference manual IMX6SDLRM, Rev 5, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
 - NXP Semiconductors. (n.d.-b). *i.MX 6Quad* [Product page]. Retrieved November 25, 2026, from https://www.nxp.com/products/i.MX6Q  
-  Used for: the reference manual IMX6DQRM, Rev 6, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
+  Read 2026-11-25 06:49 UTC. Used for: the reference manual IMX6DQRM, Rev 6, 22 May 2020, marked "Account Required". Read through a fetch tool, not directly.
 - NXP Semiconductors. (2018a, November). *i.MX 6Dual/6Quad automotive and infotainment applications processors* (Document No. IMX6DQAEC, Rev. 6) [Data sheet]. https://www.nxp.com/docs/en/data-sheet/IMX6DQAEC.pdf  
-  Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 170 pages.
+  Read 2026-11-25 06:49 UTC. Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 170 pages.
 - NXP Semiconductors. (2018b, November). *i.MX 6Solo/6DualLite automotive and infotainment applications processors* (Document No. IMX6SDLAEC, Rev. 9) [Data sheet]. https://www.nxp.com/docs/en/data-sheet/IMX6SDLAEC.pdf  
-  Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 169 pages.
+  Read 2026-11-25 06:47 UTC. Used for: core counts, the package, the boot ROM and the boot sources (section 5.2). 169 pages.
 - Renesas Electronics Corporation. (n.d.-a). *R-Car E2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-e2  
-  Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
+  Read 2026-11-25 06:45 UTC. Used for: "Product No.: R-Car E2 (R8A7794)", and the link to the E2 manual.
 - Renesas Electronics Corporation. (n.d.-b). *R-Car M2* [Product page]. Retrieved November 25, 2026, from https://www.renesas.com/en/products/r-car-m2  
-  Used for: "Product No.: R8A7791". Its HTML links no documents.
+  Read 2026-11-25 06:45 UTC. Used for: "Product No.: R8A7791". Its HTML links no documents.
 - Renesas Electronics Corporation. (2015, October 1). *R-Car E2 user's manual: Hardware* (Document No. R01UH0609EJ0110, Rev. 1.10). https://www.renesas.com/en/document/mah/r-car-e2-users-manual-hardware  
-  Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
+  Read 2026-11-25 06:45 UTC. Used for: the E2's blocks, memory, boot pins, package and power, what needs an NDA, and the list of related Renesas manuals. 138 pages.
 - Renesas Electronics Corporation. (2016a, September 30). *RZ/G series user's manual: Hardware* (Document No. R01UH0543EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg-series-users-manual-hardware  
-  Used for: the contents and section 18, booting. It comes as a zip holding one 4,019-page PDF.
+  Read 2026-11-25 07:02 UTC. Used for: the contents and section 18, booting. It comes as a zip holding one 4,019-page PDF.
 - Renesas Electronics Corporation. (2016b, September 30). *RZ/G1E user's manual: Hardware* (Document No. R01UH0544EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1e-users-manual-hardware  
-  Used for: the block diagram, the CPU entry, the ball map's existence and the mode-pin table. 141 pages.
+  Read 2026-11-25 06:52 UTC. Used for: the block diagram, the CPU entry, the ball map's existence and the mode-pin table. 141 pages.
 - Renesas Electronics Corporation. (2016c, September 30). *RZ/G1M user's manual: Hardware* (Document No. R01UH0626EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1m-users-manual-hardware  
-  Used for: the block diagram and the package. 184 pages.
+  Read 2026-11-25 07:02 UTC. Used for: the block diagram and the package. 184 pages.
 - Renesas Electronics Corporation. (2016d, September 30). *RZ/G1N user's manual: Hardware* (Document No. R01UH0628EJ0100, Rev. 1.00). https://www.renesas.com/en/document/mah/rzg1n-users-manual-hardware  
-  Used for: its number and date. Only the cover was read. 172 pages.
+  Read 2026-11-25 07:13 UTC. Used for: its number and date. Only the cover was read. 172 pages.
 
 ## FCC filings
 
 Read on fccid.io, which mirrors the FCC's records. For each one: the listing page, the label exhibit and the user manual exhibit, unless its entry says otherwise.
 
 - Continental Automotive Systems, Inc. (2015, October 14). *Module with multi-band LTE and WCDMA, FCC ID LHJ-TVN* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/LHJ-TVN  
-  Used for: the FCC ID in the printed manual's Toyota Entune chapter, which is the cellular module's.
-- fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 24, 2026, from https://fccid.io/AJD  
-  Used for: Pioneer's other filings, for the dates.
+  Read 2026-11-25 04:32 UTC. Used for: the FCC ID in the printed manual's Toyota Entune chapter, which is the cellular module's.
+- fccid.io. (n.d.). *Pioneer Corporation FCC ID applications (AJD)*. Retrieved November 25, 2026, from https://fccid.io/AJD  
+  Read 2026-11-25 03:39 UTC. Used for: Pioneer's other filings, for the dates.
 - Murata Manufacturing Co., Ltd. (2016, January 21). *Communication module, FCC ID VPYLB1CL* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/VPYLB1CL  
-  Used for: who makes the radio module in AJDK114 and AJDK115. Listing page only. Read 25 Nov 2026.
+  Read 2026-11-25 07:55 UTC. Used for: who makes the radio module in AJDK114 and AJDK115. Listing page only.
 - Panasonic Corporation of North America. (2013, July 4). *Bluetooth module assy, FCC ID ACJ932YEAP01A727* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/ACJ932YEAP01A727  
-  Used for: what the FCC ID in manual OM52L19U belongs to. Read 25 Nov 2026.
-- Pioneer Corporation. (2016a, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099
+  Read 2026-11-25 06:38 UTC. Used for: what the FCC ID in manual OM52L19U belongs to.
+- Pioneer Corporation. (2016a, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099  
+  Read 2026-11-25 03:40 UTC.
 - Pioneer Corporation. (2016b, October 18). *Test report(DSS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DSS-3167002  
-  Used for: whether it names the radio module. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
 - Pioneer Corporation. (2016c, October 18). *Test report(DTS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DTS-3167033  
-  Used for: whether it names the radio module. Read 25 Nov 2026.
-- Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101
+  Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
+- Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101  
+  Read 2026-11-25 03:40 UTC.
 - Pioneer Corporation. (2017b, February 8). *Test report(DSS), FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Test-Report/Test-report-DSS-3278824  
-  Used for: sections 2 and 4: the unit, its radio, its country of mass production and what was on the test bench. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: sections 2 and 4: the unit, its radio, its country of mass production and what was on the test bench.
 - Pioneer Corporation. (2017c, April 17). *Internal photos, FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Internal-Photos/Internal-photos-3167038  
-  Used for: the processor's lid and the memory chips. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: the processor's lid and the memory chips.
 - Pioneer Corporation. (2017d, August 3). *03 FCC Test Report_DSS, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Test-Report/03-FCC-Test-Report-DSS-3495347  
-  Used for: sections 2 and 4: the unit, its Bluetooth radio, its country of mass production and what was on the test bench. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: sections 2 and 4: the unit, its Bluetooth radio, its country of mass production and what was on the test bench.
 - Pioneer Corporation. (2017e, August 3). *03 FCC Test Report_DTS, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Test-Report/03-FCC-Test-Report-DTS-3495366  
-  Used for: sections 2 and 4: the Wi-Fi radio and its power settings. Read 25 Nov 2026.
-- Pioneer Corporation. (2017f, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102
+  Read 2026-11-25 07:47 UTC. Used for: sections 2 and 4: the Wi-Fi radio and its power settings.
+- Pioneer Corporation. (2017f, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102  
+  Read 2026-11-25 03:34 UTC.
 - Pioneer Corporation. (2017g, August 7). *Internal photos, FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838  
-  Used for: the internal photos for AJDK101: page 2, and the processor's lid in the close-up's own image file, read 25 Nov 2026.
+  Read 2026-11-25 03:43 UTC. Used for: the internal photos for AJDK101: page 2, and, at 2026-11-25 07:52 UTC, the processor's lid in the close-up's own image file.
 - Pioneer Corporation. (2017h, September 18). *03 FCC Test Report_DSS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DSS-3567505  
-  Used for: whether it names the radio module. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
 - Pioneer Corporation. (2017i, September 18). *03 FCC Test Report_DTS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DTS-3567538  
-  Used for: whether it names the radio module. Read 25 Nov 2026.
-- Pioneer Corporation. (2017j, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104
+  Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
+- Pioneer Corporation. (2017j, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104  
+  Read 2026-11-25 03:40 UTC.
 - Pioneer Corporation. (2018a, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
-  Used for: the internal photos for AJDK102: page 2, and the processor's lid and memory chips in the close-up's own image file, read 25 Nov 2026.
+  Read 2026-11-25 03:43 UTC. Used for: the internal photos for AJDK102: page 2, and, at 2026-11-25 07:52 UTC, the processor's lid and memory chips in the close-up's own image file.
 - Pioneer Corporation. (2018b, March 18). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3567534  
-  Used for: the processor's lid and the memory chips. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: the processor's lid and the memory chips.
 - Pioneer Corporation. (2020a, July 9). *Car audio with Bluetooth/WLAN, FCC ID AJDK114* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK114  
-  Used for: Pioneer's name for it, SA211, and its dates. Listing page only. Read 25 Nov 2026.
+  Read 2026-11-25 03:40 UTC. Used for: Pioneer's name for it, SA211, and its dates. Listing page only.
 - Pioneer Corporation. (2020b, July 9). *Car audio with Bluetooth/WLAN, FCC ID AJDK115* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK115  
-  Used for: Pioneer's name for it, SN211, and its dates. Listing page only. Read 25 Nov 2026.
+  Read 2026-11-25 03:40 UTC. Used for: Pioneer's name for it, SN211, and its dates. Listing page only.
 - Pioneer Corporation. (2021a, January 5). *04 Short-Term Confidential_Internal Photo, FCC ID AJDK115* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK115/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-4792932  
-  Used for: the processor's lid and the radio module. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: the processor's lid and the radio module.
 - Pioneer Corporation. (2021b, January 6). *04 Short-Term Confidential_Internal Photo, FCC ID AJDK114* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK114/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-4798973  
-  Used for: the processor's lid and the radio module. Read 25 Nov 2026.
+  Read 2026-11-25 07:47 UTC. Used for: the processor's lid and the radio module.
 
 ## Parts for sale
 
 Listings for used head units and for the chips on the boards. The photos aren't in this repo.
 
 - AH Parts Inc. (n.d.). *2020 Toyota Corolla radio & screen display assembly 86140-02A50* [Product listing]. Retrieved November 25, 2026, from https://ahparts.com/buy-used/2020-toyota-corolla-radio-screen-display-assembly-86140-02a50-8614002a50/439133-1  
-  Used for: the last of its 24 photos, the unit's label: Toyota part 86140-12350, AVH-3198ZT, D172G, FCC ID AJDK102. The listing was marked sold.
+  Read 2026-11-25 07:45 UTC. Used for: the last of its 24 photos, the unit's label: Toyota part 86140-12350, AVH-3198ZT, D172G, FCC ID AJDK102. The listing was marked sold.
 - CD4Car. (n.d.). *2020 Toyota Corolla OEM multi media Bluetooth Car Play radio receiver with bezel* [Product listing]. Retrieved November 25, 2026, from https://www.cd4car.com/2020-toyota-corolla-oem-multi-media-bluetooth-car-play-radio-receiver-with-bezel/  
-  Used for: the label photo, which reads the same four lines. Its photos are watermarked "Original Car Audio".
+  Read 2026-11-25 07:45 UTC. Used for: the label photo, which reads the same four lines. Its photos are watermarked "Original Car Audio".
 - LCSC Electronics. (n.d.-a). *H5TQ4G63CFR-RDC* [Product listing]. Retrieved November 25, 2026, from https://www.lcsc.com/product-detail/DDR-SDRAM_SK-HYNIX-H5TQ4G63CFR-RDC_C390898.html  
-  Used for: the chip's size and kind, 4 Gbit DDR3 SDRAM.
+  Read 2026-11-25 07:58 UTC. Used for: the chip's size and kind, 4 Gbit DDR3 SDRAM.
 - LCSC Electronics. (n.d.-b). *THGBMHG6C1LBAIL* [Product listing]. Retrieved November 25, 2026, from https://www.lcsc.com/product-detail/C391257.html  
-  Used for: the chip's size and kind, 8 GB e-MMC 5.1.
+  Read 2026-11-25 07:58 UTC. Used for: the chip's size and kind, 8 GB e-MMC 5.1.
 
 ## A real unit
 
-- One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
-- Photos of one 2020 Corolla's Software Update and Model Information screens, 24 Nov 2026. The photos aren't in this repo.
-- The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it on 24 Nov 2026. The file isn't in this repo.
-- Photos of the same unit during and after the update to 1010, 24 Nov 2026: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
-- Three photos and a two-minute video of that unit's Software Information screen, 24 Nov 2026. They aren't in this repo.
-- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, 24 Nov 2026. They aren't in this repo.
-- The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it on 25 Nov 2026. The file isn't in this repo.
+- One update file from the owner portal, `17TDT0NA-EA00_1030.kwi`, read without running it from 2026-11-25 02:56 UTC. The file isn't in this repo.
+- Photos of one 2020 Corolla's Software Update and Model Information screens, received 2026-11-25 02:45 UTC. The photos aren't in this repo.
+- The Corolla's own update file from the owner portal, `17TDT0NA-EA12_1010.kwi`, read without running it from 2026-11-25 03:09 UTC. The file isn't in this repo.
+- Photos of the same unit during and after the update to 1010, received 2026-11-25 04:31 UTC: the install screen, Software Update, Update History and Model Information. The photos aren't in this repo.
+- Three photos and a two-minute video of that unit's Software Information screen, received 2026-11-25 04:31 UTC. They aren't in this repo.
+- Photos of pages from the Toyota Entune chapter of the car's printed owner's manual, OM12L73U, pages 219 and 220 among them, received 2026-11-25 04:31 UTC. They aren't in this repo.
+- The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it from 2026-11-25 06:18 UTC. The file isn't in this repo.
