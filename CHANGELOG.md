@@ -48,6 +48,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - Four grades for how sure a claim is (seen on a real unit, read in a document, secondhand, worked out), defined in `docs/sources.md`. `docs/identify.md` is the first page to use them, in a table at its end with a row for each part of the page. The other pages aren't brought over yet.
 - The README says near its top which one unit was seen first-hand: a 2020 Corolla's Audio unit, with its Model ID, Parts No., software versions and the date.
 - A table in `docs/identify.md` that sets every identifier side by side for each unit the notes can name: Model ID, Toyota part, maker's model and name, FCC ID and processor. Every cell is already told on the page, and a dash shows what the page doesn't have.
+- A glossary, `docs/glossary.md`: eighteen terms in plain words, each linked to the page that explains it.
 
 ### Changed
 
