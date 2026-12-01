@@ -4,6 +4,10 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 ## 2026-12-01
 
+### Added
+
+- `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
+
 ### Fixed
 
 - `docs/diagrams.md`: the explorable HTML files keep their dark colours when set to light as well. The page had said only dark mode carried them.

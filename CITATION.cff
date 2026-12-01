@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite them as below."
+type: dataset
+title: "entune3-headunits: notes on Toyota's Entune 3.0 head units"
+abstract: >-
+  Notes on Toyota's Entune 3.0 head units in US cars from about 2018 to 2022:
+  how to tell which one you have, how it gets updated, what runs inside, and
+  what the licences and the law let an owner do with it. Every claim links to
+  an entry in a dated APA 7 reference list, and each page grades how sure its
+  claims are.
+authors:
+  - name: Cassie_Fox
+    website: "https://github.com/CassieFox23"
+repository-code: "https://github.com/CassieFox23/entune3-headunits"
+url: "https://github.com/CassieFox23/entune3-headunits"
+license: GPL-3.0
+keywords:
+  - toyota
+  - entune
+  - head-unit
+  - infotainment
+  - firmware
+  - automotive-grade-linux
+  - reverse-engineering
+  - corolla
