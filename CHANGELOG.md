@@ -14,6 +14,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 ### Changed
 
+- `MILESTONES.md` and `ROADMAP.md` catch up with what was added on 25 Nov and today: units seen on real cars, the grades, the owner pages, the empty searches, and the second tier's kernel size.
 - Long paragraphs in `docs/software.md` and `docs/related.md` are split into short lists, with nothing dropped.
 - The README sends newcomers to the six owner steps and the glossary before its findings, which use terms like Dione and R-Car E2.
 
