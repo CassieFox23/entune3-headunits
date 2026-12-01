@@ -270,11 +270,12 @@ The payloads begin with the same four bytes in all three files. Their entropy is
 
 ## Checked again with REA
 
-On 1 Dec 2026 the nine update files above were run through [REA](sources.md#other-pages) 6.10.1, a reverse-engineering toolkit made for AI agents, from its command line. They went through REA 7.0.0 the same day, and every number below came out the same. The copies sat in an empty scratch folder, and nothing in them was run. It's the first time REA was used on these notes. The earlier reads were done with `xxd`, binwalk, unblob and short Python scripts. Three of its commands were used:
+On 1 Dec 2026 the nine update files above were run through [REA](sources.md#other-pages) 6.10.1, a reverse-engineering toolkit made for AI agents, from its command line. They went through REA 7.0.0 the same day, and every number below came out the same. The copies sat in an empty scratch folder, and nothing in them was run. It's the first time REA was used on these notes. The earlier reads were done with `xxd`, binwalk, unblob and short Python scripts. Four of its commands were used:
 
 - `inspect-artifact` turned all nine down as an "unsupported binary format". REA has no reader for `.kwi` files.
 - `inspect-byte-entropy` measured each whole file in 64 KiB blocks.
 - `inspect-firmware-regions` hands the file to binwalk 3.1.0 ([ReFirmLabs, 2024](sources.md#other-pages)). It takes files up to 128 MiB, so the six bigger files went through in 128 MiB pieces.
+- `extract-firmware` hands the file to unblob 26.6.4 ([onekey-sec, 2026](sources.md#other-pages)), which carves out the parts it recognises. It ran on 7.0.0 only, once unblob was installed on the machine, on the same 128 MiB pieces.
 
 The table counts the full 64 KiB blocks after the first one, which holds the header.
 
@@ -290,8 +291,9 @@ The table counts the full 64 KiB blocks after the first one, which holds the hea
 - binwalk returned 2,397 candidates across the nine files, mostly zlib, GPG and Motorola S-record signatures. REA runs binwalk with `--search-all`, which tries every signature at every offset. Run without that option on the same 128 MiB pieces, binwalk found none in the Audio and navigation files, where REA's run found 2,222.
 - In the older files, binwalk without `--search-all` found 12 of REA's 175: ten CRC-32 tables and two copyright strings.
 - In the Audio files every candidate sits in blocks measuring 7.9959 or more. S-record files are text, which can't be that random, so the S-record candidates there aren't real. The rest of the 2,385 that need `--search-all` look like chance matches too, but they weren't checked one by one.
+- unblob recognised nothing in any of the nine files. Each of the 22 pieces came back as one unclassified range, with no chunks and no files carved out.
 
-Not run: REA's `extract-firmware`, because REA needs unblob installed on the machine, and it isn't on the one that did this. The earlier unblob run used a container image. No REA decompiler was used. The Camry's `EA00` file wasn't on hand, so its voice data wasn't checked again.
+Not run: no REA decompiler was used. The Camry's `EA00` file wasn't on hand, so its voice data wasn't checked again.
 
 ## Toyota's sunset notices
 
@@ -324,7 +326,7 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | What the numbers in the header mean (header length, section end, sizes) | Worked out | lining up the fields across files; the page marks several as "purpose not established" |
 | That the 256 unexplained bytes may be an RSA signature | Worked out | their size alone, and the Pioneer aftermarket format in [related](related.md); the page says it is unproven |
 | That the payloads look encrypted | Worked out | entropy, chi-square, repeated-block and shift measurements the notes ran on the files; the page says they can't prove it |
-| What REA reported on the nine files: the format check, the block entropy and binwalk's candidates | Worked out | the reports from REA 6.10.1 and 7.0.0, which match, run on 1 Dec 2026 without running anything in the files |
+| What REA reported on the nine files: the format check, the block entropy, binwalk's candidates and unblob's result | Worked out | the reports from REA 6.10.1 and 7.0.0, which match, run on 1 Dec 2026 without running anything in the files |
 | That the binwalk candidates that need `--search-all` are chance matches | Worked out | none of them shows up without that option on the same 128 MiB pieces, and in the Audio files they sit in blocks measuring 7.9959 or more; they weren't checked one by one |
 | That the part sizes are unpacked sizes, and how a loader would use them | Worked out | adding the sizes up; the loader steps are the usual pattern, not read from the unit |
 | That `SNAPSHOT` is a quick-boot image | Worked out | Keen Security Lab's teardown of a different unit and Pioneer's source release; the page calls it likely, not checked |

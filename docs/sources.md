@@ -269,7 +269,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - morluto. (2026a). *rea* (Version 6.10.1) [Computer software]. GitHub. https://github.com/morluto/rea  
   Run 2026-12-01 22:00 UTC, from its command line. The repository's details and its 6.10.1 release were read at 22:06 UTC, through GitHub's API. Used for: the format check, the block entropy and the binwalk candidates in the REA part of the updates page.
 - morluto. (2026b). *rea* (Version 7.0.0) [Computer software]. GitHub. https://github.com/morluto/rea  
-  Run 2026-12-01 from 22:28 UTC, from its command line. Its 7.0.0 release was read at 22:38 UTC, through GitHub's API. Used for: the same three checks run again, which gave the same numbers as 6.10.1.
+  Run 2026-12-01 from 22:28 UTC, from its command line. Its 7.0.0 release was read at 22:38 UTC, through GitHub's API. Used for: the same three checks run again, which gave the same numbers as 6.10.1, and `extract-firmware`, run from 22:40 UTC.
 - Murata, K. (n.d.). *Development of worldwide map data format (KIWI format) for car navigation system* (Paper IPC2001/F122) [Conference paper abstract]. FISITA. Retrieved November 25, 2026, from https://go.fisita.com/store/papers/IPC2001/F122  
   Read 2026-11-25 18:00 UTC. Used for: the abstract only (the paper is sold, and wasn't bought): Murata writes for Toyota, says Toyota and several navigation makers worked on KIWI from 1996, that version 1.22 dates from May 2000, and that they "have made the map format and specification open". The page prints no date; the code IPC2001 suggests 2001, which is unverified.
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
@@ -277,7 +277,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - NXP Semiconductors. (n.d.). *Terms of use*. Retrieved November 25, 2026, from https://www.nxp.com/pages/terms-of-use:TERMSOFUSE  
   Read 2026-11-25 20:26 UTC. Used for: its list of marks that "are trademarks of NXP B.V.", which doesn't name i.MX, and its own caution that "This list is not comprehensive". The page carries "© 2021 NXP B.V."
 - onekey-sec. (2026). *unblob* (Version 26.6.4) [Computer software]. GitHub. https://github.com/onekey-sec/unblob  
-  Run 2026-11-25 06:46 UTC, as a container image; the repository page itself wasn't opened. Used for: the attempt to carve the de-XOR'd navigation data; it recognised no standard format.
+  Run 2026-11-25 06:46 UTC, as a container image; the repository page itself wasn't opened. Used for: the attempt to carve the de-XOR'd navigation data; it recognised no standard format. Run again on 2026-12-01 from 22:40 UTC, installed on the machine, through REA 7.0.0's `extract-firmware`: it recognised nothing in the nine update files.
 - optskug. (2026). *openpilot/etc. on Toyota/Lexus/Subaru with TSK/ECU Security Key/SecOC* [Source code]. GitHub. https://github.com/optskug/docs  
   Read 2026-11-25 05:35 UTC, through GitHub's API. Used for: the SecOC / ECU Security Key notes, including that the control-ECU protection is authentication rather than encryption.
 - Panasonic Holdings Corporation. (n.d.). *Panasonic Product Security Incident Response Team* [Web page leading to the PSIRT inquiry form]. Retrieved November 25, 2026, from https://www.panasonic.com/global/corporate/product-security/sec/psirt/policy.html  

@@ -12,7 +12,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/identify.md`: what to do when your Model ID isn't in the tables. `docs/glossary.md`: KIWI, the XOR scramble and the Yocto Project.
 - The pages on the units now end with a "How each part is known" table in the four grades, as `docs/identify.md` did: `docs/software.md`, `docs/software-information.md`, `docs/chips.md`, `docs/rights.md`, `docs/updates.md` and `docs/related.md`.
 - `docs/updates.md`: the seventh extra update file, `17TDT2NA-EA02`, the 2020 Corolla's Premium Audio file, read and measured. Its kernel size matches the Audio file's.
-- `docs/updates.md`: the same REA checks run again on REA 7.0.0, out on 30 Nov; every number matched 6.10.1's. `docs/sources.md` lists both versions.
+- `docs/updates.md`: the same REA checks run again on REA 7.0.0, out on 30 Nov; every number matched 6.10.1's. With unblob now installed, REA's `extract-firmware` ran too and carved nothing. `docs/sources.md` lists both versions and the new unblob run.
 - `docs/updates.md`: the nine update files on hand checked again with REA 6.10.1, the first use of REA here: its format check, the entropy of each whole file in 64 KiB blocks, and binwalk's candidates, with why their count jumps under `--search-all`. `docs/sources.md` gets entries for REA and binwalk.
 - `docs/sources.md`: "Used for" on the twenty references that lacked it, and an entry for the `EA02` file. The bulletins keep their own "Covers" line.
 
