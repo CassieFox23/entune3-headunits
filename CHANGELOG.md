@@ -2,6 +2,12 @@
 
 Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are notes, so there are no releases: entries go by day, in UTC. Each commit's message says what changed and why.
 
+## 2026-12-01
+
+### Fixed
+
+- `docs/diagrams.md`: the explorable HTML files keep their dark colours when set to light as well. The page had said only dark mode carried them.
+
 ## 2026-11-25
 
 ### Added

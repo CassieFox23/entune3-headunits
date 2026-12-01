@@ -2,7 +2,7 @@
 
 Five pictures of what these notes say so far, drawn on 25 Nov 2026 from the pages themselves. Each one shows only what a page already says, and marks what isn't known.
 
-Under each picture is a link to an explorable version. That's an HTML file: download it and open it in a browser, and you can zoom, click a box for its details, and switch between light and dark.
+Under each picture is a link to an explorable version. That's an HTML file: download it and open it in a browser, and you can zoom and click a box for its details.
 
 ## What's inside the unit
 
@@ -51,5 +51,5 @@ Which sources feed which page, and the open question each page leaves. The purpl
 ## How they were made
 
 - Drawn with [archify](https://github.com/tt-a1i/archify), which is MIT-licensed, from short description files, then recoloured by hand. Archify's automated checks ran on the versions before the recolouring.
-- The pictures are the HTML files rendered in dark mode. The HTML files follow your system's light or dark setting, and only dark mode carries the new colours.
+- The pictures are the HTML files rendered in dark mode. The HTML files keep those dark colours even when your system or the viewer's own switch is set to light. This was seen on 1 Dec 2026, when the research map was rendered in light mode; the other HTML files in `docs/diagrams/` carry the same colour block.
 - The HTML files carry archify's viewer code and an embedded font under the SIL Open Font License.
