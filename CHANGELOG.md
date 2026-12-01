@@ -7,6 +7,11 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 ### Added
 
 - `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
+- `docs/identify.md`: what to do when your Model ID isn't in the tables. `docs/glossary.md`: KIWI, the XOR scramble and the Yocto Project.
+
+### Changed
+
+- The README sends newcomers to the six owner steps and the glossary before its findings, which use terms like Dione and R-Car E2.
 
 ### Fixed
 
