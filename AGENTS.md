@@ -22,7 +22,7 @@ These are notes, not code. Nothing here builds or runs.
 4. **Other people's files are read, never run.** An update file, an archive or someone's tool is opened in an empty scratch folder outside the repo and read with static tools only. Nothing from it is installed, built or run on the machine doing the work.
 5. **No personal details.** No VINs, number plates, owners' names, home paths, user names, host names or email addresses in any file, picture, commit message or commit author line. Photos of someone's car or of a used part stay out of the repo; cite the listing instead.
 6. **Plain words.** Short sentences, everyday words, and a term explained the first time it's used. Tables when a comparison is easier to see than read.
-7. **Diagrams** are made with archify, kept as `.html` plus `.png` in `docs/diagrams/`, with their work folders in `out/`. A diagram that disagrees with the text gets fixed or marked as a snapshot, never left silent.
+7. **Diagrams** are made with archify, kept as `.html` plus `.png` in `docs/diagrams/`, with their work folders in `out/`. A diagram that disagrees with the text gets fixed or marked as a snapshot, never left silent. The one chart, `docs/entropy-map.png`, is drawn with matplotlib from REA's measurements, and the page that shows it says so.
 8. **Commits.** One per piece of work, staged by named path, and the message says what changed and why. Never push.
 9. **A human owner.** Every change belongs to a named person who answers for it ([AI_POLICY.md](AI_POLICY.md)). An agent never posts in Discussions or anywhere else on its own.
 

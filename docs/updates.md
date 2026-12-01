@@ -287,6 +287,10 @@ The table counts the full 64 KiB blocks after the first one, which holds the hea
 | Navigation: `DA02`, `DA50` | 42% and 38% | 4.7264 | 440 and 486 |
 | Older: the three `CA01` files | 57% to 87% | 0 | 23 to 103 per file |
 
+![Nine strips of entropy, one per update file. The four Audio files sit flat at the top. The two navigation files dip to about 4.7 in places. The three older files sit near the top and drop in their last 0.3 MB or so](entropy-map.png)
+
+<sub>Each strip runs the whole length of its file. Drawn with matplotlib from REA 7.0.0's block entropy.</sub>
+
 - The Audio files measure random-looking all the way through, as [the Corolla's own file](#the-corollas-own-file) did by hand. For `EA02`, `EAP8` and `EAP7` that now covers the whole file. Before, only the first megabyte of each was measured.
 - About two in five of the navigation files' blocks dip below 7.99, and none goes under 4.7264. A 32-byte key over zero bytes gives at most 32 different byte values, which is 5 bits per byte, so that floor fits [the XOR scramble](#its-payload-is-a-repeating-key-xor). The block map shows the dips but not the 32-byte period. That took the shift test above.
 - The older files are the least random of the three groups, as their first megabyte was ([above](#three-older-denso-ten-pattern-files)).
