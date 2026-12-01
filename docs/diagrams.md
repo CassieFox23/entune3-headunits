@@ -1,6 +1,6 @@
 # Diagrams
 
-Five pictures of what these notes say so far, drawn on 25 Nov 2026 from the pages themselves. Each one shows only what a page already says, and marks what isn't known.
+Six pictures of what these notes say so far, drawn from the pages themselves: five on 25 Nov 2026 and the last on 1 Dec 2026. Each one shows only what a page already says, and marks what isn't known.
 
 Under each picture is a link to an explorable version. That's an HTML file: download it and open it in a browser, and you can zoom and click a box for its details.
 
@@ -44,9 +44,17 @@ Left off, because only a month is known: Toyota Canada says App Suite services w
 
 ![Three columns: sources, the repo's pages, and the open question each page leaves, joined by arrows](diagrams/research-map.png)
 
-Which sources feed which page, and the open question each page leaves. The purple lines are first-hand, from the unit itself. The dashed lines are gaps. Each source is drawn to its main page, not to every page that uses it. It's a snapshot: the glossary and the check-your-unit page came later and aren't on it. Neither has sources of its own.
+Which sources feed which page, and the open question each page leaves. The purple lines are first-hand, from the unit itself. The dashed lines are gaps. Each source is drawn to its main page, not to every page that uses it. The glossary and the check-your-unit page aren't on it, since neither has sources of its own. The next picture shows where they lead.
 
 [Explorable version](diagrams/research-map.html)
+
+## Where an owner starts
+
+![check-your-unit.md on the left, with lines to identify.md, Toyota's bulletins, the unit's open source list, the glossary and Discussions, each labelled with the step that leads there](diagrams/owner-start.png)
+
+Where each of the six steps on [check your own unit](check-your-unit.md) sends you: steps 1 to 3 and 5 to [identify](identify.md), step 4 to the bulletins, step 6 to [the unit's open source list](software-information.md), a word you don't know to the [glossary](glossary.md), and what you read, if you'd like to help, to a Model IDs post in Discussions.
+
+[Explorable version](diagrams/owner-start.html)
 
 ## How they were made
 
