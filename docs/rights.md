@@ -126,3 +126,24 @@ None of those is settled here.
 - The owner's manual's own "additional terms" for the head unit.
 - State law, and any country's law but the US's.
 - The earlier versions of 37 CFR 201.40.
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| The "At a glance" table | Worked out | the page's own reading of the texts below; nobody with legal training has checked it |
+| The count of 51 entries, 47 versions and the licence tally | Worked out | a tally of the partial reading of the Corolla's Software Information screen ([software-information](software-information.md)) |
+| What the GPL version 2 and LGPL version 2.1 say | Read in a document | the Free Software Foundation's texts, sections as cited |
+| That LGPL section 6 would apply if Toyota's or Pioneer's programs use Qt | Worked out | Qt on the screen's list and the licence text; the page says nothing read shows whether they do |
+| That Pioneer gives an address for the source, and the source is there | Read in a document | Pioneer's file list ([software](software.md#pioneers-source-release)); whether it's complete for the unit wasn't checked |
+| What Toyota's licence says (sections 3, 5, 7 and 9, and arbitration) | Read in a document | Toyota's vehicle software licence, a PDF made on 10 Aug 2021; whether it's the wording the 2020 owner agreed to isn't known |
+| What the Connected Services Terms of Use say | Read in a document | section 2 of the terms effective 16 Sep 2025 |
+| What 17 U.S.C. 1201 says, including (f) and (j) | Read in a document | the Copyright Office's text of chapter 12 |
+| What 37 CFR 201.40 says, and its list of changes | Read in a document | the section as printed in the 2025 edition; eCFR's current page wasn't compared |
+| That the word "entertainment" isn't in the section, and appears once in the 2024 rule | Read in a document | the section and the Federal Register's 2024 rule |
+| That some news write-ups say the vehicle exemption leaves out entertainment systems | Secondhand | the page names no write-up; none was read |
+| That the 2024 renewals were unopposed | Read in a document | the page doesn't say which document this line comes from |
+| That an update file's system half may be encrypted | Worked out | [updates](updates.md#inside-one-update-file); the page says it isn't proven |
+| "How they fit together" and its open questions | Worked out | the quotes above set side by side; nothing is settled |

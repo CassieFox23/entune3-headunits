@@ -96,3 +96,17 @@ Pioneer's source release has the files for those four parts. It's the platform s
 | libsoup | 2.45.3 | `COPYING` is the GNU Library General Public License, version 2, and the README says "libsoup is licensed under the LGPL" |
 
 Those come from the release's files, not from the screen, so the screen's own wording on these four rows is still unread.
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| The screen's layout and the table of parts | Seen on a real unit | OCR of a two-minute video of one 2020 Corolla's Audio unit, 24 Nov 2026; this page doesn't say whose car, and the table is partial, with unsure entries marked |
+| The eight rows checked by eye | Seen on a real unit | frames of the same video |
+| That the screen is the platform in Pioneer's source release | Worked out | the screen's U-Boot and kernel versions against the release's |
+| That the source page fits this unit (nine matching versions, one mismatch) | Worked out | the screen's versions against Pioneer's ReadMe archive |
+| What `fdpm`, `s3ctl`, `mmngr` and `vspm`, SGX and `dhd` point to | Worked out | the names on the screen and the release's recipes; the page's own inference |
+| The browser engine from the `chrome-38` tags | Worked out | the tags on the screen and Pioneer's ReadMes |
+| The four licences filled in from Pioneer's release | Read in a document | the release's files; the screen's own wording on those rows wasn't read, and the Corolla's build may differ |

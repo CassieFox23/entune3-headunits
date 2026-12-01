@@ -79,7 +79,24 @@ The Navigation entry has two sub-entries, "2015 Model or later" and "2013-14 Mod
 
 The Display entry has three sub-entries, "2019 Model or later", "2017 Model or later" and "2015 Model", with a licence list and no source download. All three licence files were read. The 2015 and 2017 files are the same text apart from blank lines. They open with `eT-Kernel` and credit eSOL's changes to T-Kernel, the T-Engine Forum's real-time kernel. The 2019 file credits T-Kernel itself, "under T-License granted by the T-Engine Forum". After that, all three are permissive notices, mostly BSD-style (NetBSD, Berkeley and others). There's no Linux, GPL or LGPL text in any of them, and none of the distinctive packages from the [Corolla's Audio unit](software-information.md) list that were checked (iptables, TagLib, libsoup, Qt, the SGX driver kit, the Renesas parts and `chrome-38`). No source is offered, and BSD-style licences don't require it (general knowledge).
 
-Three more archives were saved from the same site. One came from the site's `navi_2016model_us` folder, the "TOYOTA US PRIUS PRIME / PRIUS Navigation" page, which was read through a paste ([DENSO's pages](sources.md#other-pages)). The other two came from the `navi_2022model_rev` folder, whose name fits the "TOYOTA Multimedia (2022 Model or later)" entry; that page wasn't opened. `sourcecode_to16001_00.zip` (370,151,876 bytes) holds source RPMs tagged `.kc23`: eglibc 2.13, systemd 44, zypper, `AudioManager` and `dlt-daemon` (names from the GENIVI automotive project), bluez 5.30, and Intel graphics and media parts. Its kernel is `plk-adaptation-byt-ivi-brd-3.8.0-41.79.1.kc23`, built from `linux-3.8.0.tar.bz2` with patches whose names mention Intel's Bay Trail (`byt`), EMGD graphics and Tizen IVI 1.2. Some patch text says "Denso ticket" or "denso: emgd". So that's Linux 3.8 on an Intel x86 board built for DENSO, and not a Yocto, AGL or R-Car one as far as the names show. A search of every RPM's specs, patches and small files found DENSO and no Toyota, Lexus or Entune. That page has two entries, "2019Model or later" and "2016-18 Model", each with a License Information and a Source Code link. The 2019-or-later Source Code link answered 404 when tried by hand in a browser on 25 Nov 2026, and so did a zip named `sourcecode_to16003_00.zip` tried earlier, so that pack wasn't read. The maintainer says `license_to16001_00.txt` is the 2016-18 entry's licence file, so `to16001` is the 2016-18 entry. The 404 link fits the 2019-or-later one by the numbers, though nothing says so outright.
+Three more archives were saved from the same site.
+
+- One came from the site's `navi_2016model_us` folder, the "TOYOTA US PRIUS PRIME / PRIUS Navigation" page, which was read through a paste ([DENSO's pages](sources.md#other-pages)).
+- The other two came from the `navi_2022model_rev` folder, whose name fits the "TOYOTA Multimedia (2022 Model or later)" entry. That page wasn't opened.
+
+`sourcecode_to16001_00.zip` (370,151,876 bytes) holds source RPMs tagged `.kc23`:
+
+- The RPMs are eglibc 2.13, systemd 44, zypper, `AudioManager` and `dlt-daemon` (names from the GENIVI automotive project), bluez 5.30, and Intel graphics and media parts.
+- Its kernel is `plk-adaptation-byt-ivi-brd-3.8.0-41.79.1.kc23`, built from `linux-3.8.0.tar.bz2`.
+- The patches' names mention Intel's Bay Trail (`byt`), EMGD graphics and Tizen IVI 1.2. Some patch text says "Denso ticket" or "denso: emgd".
+- So that's Linux 3.8 on an Intel x86 board built for DENSO, and not a Yocto, AGL or R-Car one as far as the names show.
+- A search of every RPM's specs, patches and small files found DENSO and no Toyota, Lexus or Entune.
+
+The Prius page has two entries, "2019Model or later" and "2016-18 Model". Each has a License Information and a Source Code link.
+
+- The 2019-or-later Source Code link answered 404 when tried by hand in a browser on 25 Nov 2026. So did a zip named `sourcecode_to16003_00.zip`, tried earlier, so that pack wasn't read.
+- The maintainer says `license_to16001_00.txt` is the 2016-18 entry's licence file, so `to16001` is the 2016-18 entry.
+- The 404 link fits the 2019-or-later one by the numbers, though nothing says so outright.
 
 `Source Code_CCU_2022.zip` (731,663,227 bytes) and `License Information_CCU_2022.zip` go together, going by their names. The source folders are `Linux/` (glibc 2.24, glib 2.48.2, GStreamer 1.10.2, `AudioManager`, `dlt-daemon`, and no kernel archive among the file names), `Graphics/` (an Intel IPU4 capture source named for a DENSO "jp-hv-ivi"), `QNX-PF/`, and three Japanese-named folders for telematics, navigation and a hypervisor, the last holding QNX 7.0 patches. The licence text lists 744 package lines ending `corei7_64`, Yocto-style names such as `busybox-1.24.1-r0.corei7_64`, and mentions QNX 24 times and DENSO 22. That looks like a QNX hypervisor with a Yocto-built Linux on Intel x86-64. The licence file inside the zip is dated 21 September 2023 and the folder name says 2022, so it's later than Entune 3.0.
 
@@ -95,7 +112,19 @@ For `tm/toyota`, no page text was pasted, only two licence texts, one after the 
 
 Set beside each other, the Highlander manual prints a QNX copyright line on its 12.3-inch screen's "Toyota multi-operation touch" settings (page 32, above), and a `grep` count finds no QNX in any of the five licence lists saved from `ivi/toyota` (the three Display ones and the two Prius ones). QNX is in the CCU 2022 list (24 lines) and in both `tm/toyota` texts. So the Display (2019 or later) list, which the manual's pointer leads to, doesn't plainly cover that screen. The Highlander's `ivi/tmot` entry is a candidate, and that's an inference from names and counts: its list wasn't read.
 
-**Denso-Ten's source pages.** Denso-Ten, the maker the bulletins give for the `CA` files, publishes source at `denso-ten.com/support/source/oem/<code>/`, one page per product code. There's no index (the folder addresses answer 404) and the pages read name no product. [OM62086U](sources.md#toyota-pages) prints one, code `pvm`, in a "Software license" note on its Panoramic view monitor page (vehicles with Toyota Teammate Advanced Park); that page holds eT-Kernel notices ([denso-ten.com](sources.md#other-pages)). Another, `oem/17`, offers `OSS_SOFT_PACK.zip` (230,096,727 bytes, dated 19 June 2024 by its server). It was downloaded and read, never run, and it isn't in this repo. Inside is a folder `Open_SRC-17CY-r1067` with 94 source archives, many named like Yocto recipes (`eglibc_2.19-r0`, `busybox_1.22.1-r0`), and a U-Boot archive. One is `linux-kernel-3.10.101-ltsi_3.10+svnr836-r0`; its root `Makefile` reads version 3.10.101 with the extra "-ltsi". It carries board files named `ften` for Renesas R-Car M2 and M2-N chips (`board-ften-r8a7791.c`, `board-ften-r8a7793.c`), ten `ften_*` default configurations, and device trees whose model names include "MOP NA-CD", "MOP ROW-DVD" and "MOP-SMP". `ften` fits Fujitsu Ten: the files carry lines such as "Copyright (c) 2014 FUJITSU TEN LIMITED and Sky Co., LTD." (`drivers/gpu/drm/rcar-du/rcar_du_lvdscon.c`) and "Copyright (c) 2015, FUJITSU TEN LIMITED" (`rcar_du_kms.c`). That company later became Denso-Ten (general knowledge, not read here). It's the same shape as [Pioneer's release](#pioneers-source-release): a Linux 3.10 kernel, U-Boot and a Yocto-style userland on R-Car Gen2 chips.
+**Denso-Ten's source pages.** Denso-Ten, the maker the bulletins give for the `CA` files, publishes source at `denso-ten.com/support/source/oem/<code>/`, one page per product code.
+
+- There's no index (the folder addresses answer 404), and the pages read name no product.
+- [OM62086U](sources.md#toyota-pages) prints one, code `pvm`, in a "Software license" note on its Panoramic view monitor page (vehicles with Toyota Teammate Advanced Park). That page holds eT-Kernel notices ([denso-ten.com](sources.md#other-pages)).
+- Another, `oem/17`, offers `OSS_SOFT_PACK.zip` (230,096,727 bytes, dated 19 June 2024 by its server). It was downloaded and read, never run, and it isn't in this repo.
+
+What `OSS_SOFT_PACK.zip` holds:
+
+- A folder `Open_SRC-17CY-r1067` with 94 source archives, many named like Yocto recipes (`eglibc_2.19-r0`, `busybox_1.22.1-r0`), and a U-Boot archive.
+- One archive is `linux-kernel-3.10.101-ltsi_3.10+svnr836-r0`. Its root `Makefile` reads version 3.10.101 with the extra "-ltsi".
+- That kernel carries board files named `ften` for Renesas R-Car M2 and M2-N chips (`board-ften-r8a7791.c`, `board-ften-r8a7793.c`), ten `ften_*` default configurations, and device trees whose model names include "MOP NA-CD", "MOP ROW-DVD" and "MOP-SMP".
+- `ften` fits Fujitsu Ten. The files carry lines such as "Copyright (c) 2014 FUJITSU TEN LIMITED and Sky Co., LTD." (`drivers/gpu/drm/rcar-du/rcar_du_lvdscon.c`) and "Copyright (c) 2015, FUJITSU TEN LIMITED" (`rcar_du_kms.c`). That company later became Denso-Ten (general knowledge, not read here).
+- It's the same shape as [Pioneer's release](#pioneers-source-release): a Linux 3.10 kernel, U-Boot and a Yocto-style userland on R-Car Gen2 chips.
 
 Nothing read ties this pack to Toyota or to Entune 3.0. Every file under 8 MB in all 95 entries was searched for Toyota, Lexus, Entune, Scion and other car makers' names. Toyota and Lexus turned up only in stock files, such as a TV tuner driver's `TOYOTA388`, a domain-name list and a SCSI card's "Lexus" name. The one car-maker trace that isn't stock is a library path named `Nissan0601` in an Eclipse project file inside `evo_socket_adapter_rca13`. A folder name doesn't say whose unit this is. Whether `17CY` is a model year, and whether a "MOP" board is any car's head unit, wasn't checked. Pioneer's own source release carries the label too (a U-Boot comment reading "17CY ubiquitous quick boot solution", a "17CY opening feature" setting, and the library branch names above), so `17CY` looks like a project or year label that more than one maker's code carries. It names no car maker. The `eclipse/17` page next door lists AVN model numbers, not Toyota's ([denso-ten.com](sources.md#other-pages)). Two other codes, `14f` and `gi3`, are in the next paragraph.
 
@@ -256,3 +285,42 @@ Pioneer's site answers at `/car2/nt/0001/` and `/car2/nt/0002/` as well as the `
 - Every file was last changed on 15 Feb 2021.
 
 So one platform archive sits behind at least three of Pioneer's source pages. Which products `0001` and `0002` belong to isn't known.
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| That Toyota adopted AGL, and the 2018 Camry came first | Read in a document | the Linux Foundation's announcement of 31 May 2017; it states plans, and Toyota's own words weren't read |
+| That Entune 3.0 is AGL-based and earlier Entune ran QNX | Secondhand | Wikipedia's Entune page |
+| AGL's licences (`meta-agl`, three apps, 209 projects) | Read in a document | AGL's own `LICENSE` files and Gerrit's list; three apps are a sample, not a survey |
+| What those licences mean for a head unit | Worked out | the licence files above; the page gives no further source for the step from them to the head unit |
+| The Android Camry unit | Secondhand | one developer's notes on the DiPlay-Pioneer repo; nothing in them was checked here |
+| What Keen Lab found in the Lexus NX300 | Read in a document | Keen Lab's write-up of its own teardown; it's a relative, not the Corolla |
+| Toyota's reply to Keen Lab | Read in a document | Toyota's own statement |
+| Which Camry and Sienna units had the Bluetooth flaw | Secondhand | a Japanese advisory relaying the affected models; Toyota's own list wasn't read |
+| That the bulletins' DCU and MEU and an update file's parts line up with Keen's layout | Worked out | the bulletins, one update file and Keen's write-up; the page says `SNAPSHOT` is "most likely" the same kind of image |
+| That no fuller Keen report appeared | Worked out | one web search on 25 Nov 2026, which proves nothing either way |
+| Toyota's licence on open source parts | Read in a document | section 5 of Toyota's vehicle software licence |
+| That no public Toyota source for these units was found | Worked out | one web search on 24 Nov 2026 |
+| Panasonic's source pages under `car.panasonic.jp/oss/` | Read in a document | one page opened on 25 Nov 2026; the page gives no entry in sources for it |
+| The DENSO pointers in two Toyota manuals | Read in a document | OM0E140U and OM62086U, by page; the addresses weren't requested |
+| What the DENSO `ivi/toyota`, `ivi/tmot` and `tm/toyota` pages list | Read in a document | pastes of page text and saved files, not fetched; links weren't seen, and the `tm/toyota` page text wasn't pasted |
+| What is inside DENSO's archives and licence lists | Read in a document | the files themselves, read and never run; upstream tarballs weren't opened |
+| What platform each DENSO set is, which entry it belongs to, and how it relates to Entune 3.0 | Worked out | file names, patch names and counts; the pages don't say which entry a file belongs to |
+| Denso-Ten's `oem/17`, `14f` and `gi3` pages | Read in a document | the pages and the files in them; `14f` only by file list and four members, `gi3` only by licence lists; that Fujitsu Ten became Denso-Ten is marked general knowledge |
+| That `17CY` is a label more than one maker carries, and that `gi3` is the nearest to Pioneer's release | Worked out | strings in Denso-Ten's and Pioneer's files; nothing read ties either to a Toyota unit |
+| The software information item in a 2018 manual | Read in a document | OM52L19U, page 42 of the PDF; which car it's for wasn't read |
+| What the 2020 Corolla's Software Information screen says | Seen on a real unit | one 2020 Corolla's Audio unit; this page doesn't say whose car, and the screen is in [software-information](software-information.md) |
+| Pioneer's file list, boards, tarballs, ReadMe and apps archives | Read in a document | Pioneer's own source release, read and never run |
+| The kernel settings, the Android drivers, SELinux and the `.kwi` search results | Read in a document | the settings files and searches in that release |
+| That the release isn't AGL's own distribution | Worked out | no AGL word in the release and the security settings; the page says AGL code could still sit elsewhere in the shipped system |
+| The branch names in the `FETCH_HEAD` files | Read in a document | five library folders in the apps archives; they are labels, not code |
+| That those branch names fit the `17` in the Model IDs | Worked out | the page itself calls this reading, not a stated link |
+| Which board the Corolla's Audio unit is | Worked out | the kernel image size, the Wi-Fi driver and the `7794` lid; the page says "probably" and not proof |
+| What the boot files and flash layout say, and the U-Boot reading | Read in a document | Pioneer's 2017 U-Boot source; it doesn't show what the shipped U-Boot checks |
+| That the update file's sizes fit those slots, and that `UBOOT` may be one whole side | Worked out | the arithmetic; the page calls the last step a guess |
+| That `SNAPSHOT` is a quick-boot image | Worked out | `snapshot-module`, `imgutil` and a U-Boot comment in the release, tied to the update file's part by name |
+| The other parts of Pioneer's layer | Read in a document | each recipe's own description |
+| That one platform archive sits behind three of Pioneer's pages | Worked out | sizes and tags the server reports; nothing was downloaded |

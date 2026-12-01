@@ -158,3 +158,32 @@ The Dione column is Pioneer's board files, not a reading of the car's own unit, 
 | Pioneer's `PF.zip` | From the `dione` tarball: the 2017 copies of `r8a7794-alt.dts`, `r8a7794-dione.dts`, `r8a7794-dione.dtsi` and `pioneer-board.dtsi`, U-Boot's `include/configs/alt.h` and `dione.h`, `board/renesas/alt/alt.c` and `board/pioneer/dione/dione.c`. |
 | SILK hardware manual, Rev 1.01 | silo.tips' page text: the contents, the mode-pin, QSPI, eMMC and debug-serial sections. |
 | eLinux | Archived copies of the Alt page (last edited 10 November 2017) and the SILK page (captured 21 September 2019). The live pages ask a browser to pass a bot check. |
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| That part `86140-12350` is filed as `AJDK102` | Seen on a real unit | the labels on two used units, from two sellers' photos; neither is the car's own unit |
+| That the `7794` lid is the R8A7794 | Worked out | four digits on a lid in the filings' photos, with no "R8A" or maker's name printed |
+| Pioneer's four boards, their chips and Renesas's names for them | Read in a document | Pioneer's source release, Renesas's product pages and the Linux kernel's lists |
+| That the Corolla's Audio unit is probably Dione and an E2 | Worked out | the `7794` lids and the board pointers on [software](software.md#which-board-is-the-corollas-audio-unit); the lids are on the lab's units, not the car's |
+| Where i.MX 6 chips turn up | Worked out | a summary of other pages; each carries its own grade, and nothing read ties one to a Toyota FCC ID |
+| The table of five kinds of document | Worked out | the page gives no source for who each kind is for; only the E2 manual's own account of its set is cited |
+| Document numbers, revisions and page counts | Read in a document | the manuals and datasheets named in the table |
+| Which documents are open, behind a login or not found | Worked out | attempts to fetch them on 25 Nov 2026; the Gen2 address was guessed, and NXP's pages were read through a fetch tool |
+| What the R-Car E2 has, block by block | Read in a document | Renesas's E2 manual, by page |
+| That the Audio DSP and CAN fit Pioneer's `adsp-module` and a kernel with no CAN | Worked out | the E2 manual set beside Pioneer's files and Keen Lab; the page says nothing read names the DSP |
+| Why the RZ/G1 chips count as siblings | Read in a document | the Linux kernel's pin-control files; the RZ/G1N pairing is by name only |
+| The 18 blocks the RZ/G1E lacks, and the pin table comparison | Worked out | the two manuals compared; checked on rendered pages for a few pins, and the page says it doesn't prove one ball map |
+| What the RZ/G1 manuals say on booting, and the common manual's size and contents | Read in a document | the RZ/G manuals, by section and page |
+| That the common manual is the nearest free stand-in for the locked one | Worked out | shared kernel drivers; the page says how near isn't known |
+| The RZ/G1M and RZ/G1N | Read in a document | the G1M's block diagram and package pages; only the G1N's cover was read |
+| The Alt and SILK columns of the board table | Read in a document | Linux and U-Boot board files, device trees and Pioneer's `PF.zip` |
+| The SILK manual's boot-device table | Secondhand | silo.tips' page text of a preliminary revision, not Renesas's own file |
+| What eLinux said about the SILK and Alt pages | Secondhand | archived wiki pages; the live pages weren't read |
+| Dione's console pins `GP3_30` and `GP3_31` | Worked out | the register values in Pioneer's U-Boot file, decoded with Pioneer's kernel tables and checked against the E2 manual |
+| That no schematic was found | Worked out | the dead eLinux links and the archive's 404 pages |
+| The i.MX 6 datasheet entries | Read in a document | NXP's two automotive datasheets, in the parts listed under "What was read" |
+| That DiPlay-Pioneer's chip may be a 6Quad | Worked out | the notes' "DualLite" and "4× Cortex-A9" set against the datasheets; the notes themselves are secondhand |
