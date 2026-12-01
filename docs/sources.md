@@ -57,6 +57,8 @@ Model coverage in the Covers lines is from each bulletin's applicability box or,
   Read 2026-11-25 06:43 UTC. Covers: Panasonic. 2020–2022 4Runner, Camry, Camry HV, Highlander, Highlander HV, Sequoia; 2021–2022 Sienna HV, Venza HV; 2020–2021 Tundra. Replaces T-SB-0066-20. Revision notice dated 7 January 2022.
 - Toyota Motor Sales, USA. (2021c, July 9). *Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0053-21). https://static.nhtsa.gov/odi/tsbs/2021/MC-10201368-9999.pdf  
   Read 2026-11-25 01:47 UTC. Covers: Panasonic. Camry, Sienna.
+- Toyota Motor Sales, USA. (2023, June 30). *Audio head unit software update (Denso Ten)* (Technical Service Bulletin T-SB-0041-23). https://static.nhtsa.gov/odi/tsbs/2023/MC-10240070-9999.pdf  
+  Read 2026-12-01 22:56 UTC. Covers: Denso-Ten. 2023 GR Corolla, Prius, Prius Prime, RAV4, RAV4 HV, RAV4 Prime, Venza HV. Its update files are `rb_update` zips, not `.kwi`. Market USA and Mexico.
 
 ### The flat-file sweep
 

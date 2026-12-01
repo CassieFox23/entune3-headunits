@@ -50,6 +50,8 @@ The Panasonic bulletin [T-SB-0046-20](sources.md#bulletins) adds a step first: t
 
 Update files are named `<Model ID>_<version>.kwi`. The versions in the file names line up with the bulletin text: T-SB-0071-20 is for Audio units on version 1009 or earlier, and its Audio files end in `_1010`.
 
+Not every Toyota head unit takes a `.kwi`. [T-SB-0041-23](sources.md#bulletins), dated 30 June 2023, is a Denso-Ten update for some 2023 GR Corolla, Prius, Prius Prime, RAV4, RAV4 HV, RAV4 Prime and Venza HV units, and its update files are zips with names like `rb_update_2023_PRIUS_NP_HU_C_01586.zip`. It says to copy the zip onto a blank USB drive without unzipping it, and the install won't start if two files beginning `rb_update` sit on the same drive. The drive has to be 4 to 32 GB, USB 2.0 or newer, and FAT32, where Toyota's owner-portal guide asks for 2 GB or more ([the owner portal](#the-owner-portal)). The bulletin doesn't name the multimedia system, and none of its zips was downloaded. So what's inside them, and whether other newer models also moved off `.kwi`, wasn't checked.
+
 No public write-up on the format turned up. One GitHub project, [CD-I_ADPCM_audio_codec_KIWI_122](https://github.com/profi-max/CD-I_ADPCM_audio_codec_KIWI_122), plays sound from a `VOICEDAT.KWI` Toyota navigation file. That's navigation data, and it may have nothing to do with these update files.
 
 ### The header, byte by byte
@@ -319,6 +321,7 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 |---|---|---|
 | What the owner portal asks for and offers, and what its page showed for one 2020 Corolla | Read in a document | Toyota's portal page and download guide, read 24 Nov 2026 |
 | That the bulletins list `.kwi` files by relative path, and that the older bulletins use the same pattern | Read in a document | the bulletins named in the text |
+| That T-SB-0041-23's 2023 units take `rb_update` zips, and its USB drive rules | Read in a document | the bulletin's applicability box, file table and download notes, read 1 Dec 2026; none of the zips was downloaded |
 | That Toyota's service site answers those paths with a login redirect | Read in a document | the site's own reply, checked 25 Nov 2026; the page doesn't say how the reply was read |
 | That the bulletins send you to TIS for the USB drive requirements | Read in a document | the bulletins' own wording; getting into TIS, and its cost, wasn't checked |
 | The steps in the car, and the warnings | Read in a document | T-SB-0071-20 Rev1, T-SB-0046-20 and T-SB-0044-20 |
