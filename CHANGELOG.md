@@ -7,6 +7,8 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 ### Fixed
 
 - `docs/diagrams.md`: the explorable HTML files keep their dark colours when set to light as well. The page had said only dark mode carried them.
+- After two outside reads of the public repo: the README's voice-data line says only some update files carry voice data; the tier rule names the `19` exception in the README, the glossary and the milestones; "nobody has opened one up" now says rooted or dumped, as `docs/related.md` does; the years run to 2022, as the T-SB-0043-21 table does.
+- `docs/identify.md`: three links that skipped the reference list now cite it. `SECURITY.md` says what the pages do describe. The Q&A form gets a title like the other two.
 
 ## 2026-11-25
 
@@ -62,7 +64,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - The chip-manuals diagram leaves out the manuals behind a login.
 - The README is lighter: two or three sentences per finding, four of the diagrams between them, and a one-line version of each open question. The end-of-life detail moved to a new section in `docs/updates.md`, "Toyota's sunset notices".
 - `docs/sources.md` gives each source the UTC time it was read, taken from the research sessions' logs, and writes document dates one way.
-- The navigation file's XOR value is left out, here and in the history. The method that finds it stays in `docs/updates.md`.
+- The navigation file's XOR value isn't printed. The method that finds it stays in `docs/updates.md`.
 - The README and `CONTRIBUTING.md` said the maintainer writes every change. They now say what `AI_POLICY.md` says: Claude writes each change for the maintainer, who owns it.
 - `docs/updates.md` and `docs/related.md` use no em dashes, like the other pages, and the navigation section's tone is plainer: no "worthless", no scare quotes around "encryption".
 - `LEGAL.md` links more of what it names: the repo page behind each row, the licence texts, and each project's own licence file. The trademark list is as it was.

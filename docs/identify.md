@@ -115,7 +115,7 @@ Toyota's [2021 connected-services table](sources.md#toyota-pages) gives the seda
 
 That's 2021 only. The 2020 table lists the tiers without trims.
 
-**Android Auto came with the 2021 cars.** Toyota's [announcement](https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/) of the 2021 Corolla, from July 2020, says: "All models gain Android Auto compatibility, joining the Apple CarPlay and Amazon Alexa compatibility that were already standard on the 2020 model." So a 2020 Corolla's unit left the factory without it. Nothing read here offers it to the 2020 `17…` units, and the notes for their 1010 update don't mention it ([updates](updates.md#the-corollas-own-file)).
+**Android Auto came with the 2021 cars.** Toyota's [announcement](https://pressroom.toyota.com/2021-toyota-corolla-apex-edition-aims-for-the-curves-in-bold-style/) of the 2021 Corolla, from July 2020, says: "All models gain Android Auto compatibility, joining the Apple CarPlay and Amazon Alexa compatibility that were already standard on the 2020 model" ([sources](sources.md#toyota-pages)). So a 2020 Corolla's unit left the factory without it. Nothing read here offers it to the 2020 `17…` units, and the notes for their 1010 update don't mention it ([updates](updates.md#the-corollas-own-file)).
 
 ## Corolla Hatchback
 
@@ -307,7 +307,7 @@ The radio runs off 3.3 V and 1.8 V in both, through a U.FL antenna connector. Th
 
 ### What the board photos show
 
-The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, memory chips beside it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels.
+The internal photos for [`AJDK101`](https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838) and [`AJDK102`](https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380) show main boards that look alike: one large processor, memory chips beside it, and a shielded radio module at one edge. The `AJDK102` board has three coloured connectors where the `AJDK101` board has one. The photos inside the exhibits are 797 by 531 and 1280 by 853 pixels ([sources](sources.md#fcc-filings)).
 
 The close-ups show the processor's lid. For `AJDK101` and `AJDK102` it was read from the photos' own image files inside the exhibits. `AJDK099` and `AJDK104` store their photos as thin strips, so theirs were read from the pages rendered at 600 dpi.
 
@@ -322,7 +322,7 @@ The close-ups show the processor's lid. For `AJDK101` and `AJDK102` it was read 
 
 The same close-ups of `AJDK099`, `AJDK102` and `AJDK104` show an SK hynix `H5TQ4G63CFR`, which the distributor LCSC lists as a 4 Gbit DDR3 chip, and a Toshiba e-MMC whose number starts `THGBMHG6C1LBA`. LCSC lists the `THGBMHG6C1LBAIL` version as 8 GB; the end of the number isn't clear in every photo ([sources](sources.md#parts-for-sale)). The radio module's lid has no model name, only a logo and codes like `D635`.
 
-Pioneer's 2020 filings [`AJDK114`](https://fccid.io/AJDK114) (Pioneer's name SA211) and [`AJDK115`](https://fccid.io/AJDK115) (SN211), each a "Car Audio with Bluetooth/WLAN", are a different design. Their exhibits use the same board photos. The processor's lid shows Telechips' name, with the part number hidden under a pen mark. The radio module is labelled `Model: LBEE6ZZ1CL` and `FCC ID: VPYLB1CL`, which fccid.io lists as a Murata Manufacturing communication module, and the chip under its shield is printed `88W8887`. Which cars these two went into wasn't looked up.
+Pioneer's 2020 filings [`AJDK114`](https://fccid.io/AJDK114) (Pioneer's name SA211) and [`AJDK115`](https://fccid.io/AJDK115) (SN211), each a "Car Audio with Bluetooth/WLAN", are a different design. Their exhibits use the same board photos. The processor's lid shows Telechips' name, with the part number hidden under a pen mark. The radio module is labelled `Model: LBEE6ZZ1CL` and `FCC ID: VPYLB1CL`, which fccid.io lists as a Murata Manufacturing communication module, and the chip under its shield is printed `88W8887`. Which cars these two went into wasn't looked up ([sources](sources.md#fcc-filings)).
 
 ## Every identifier, side by side
 

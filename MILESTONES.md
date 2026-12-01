@@ -6,7 +6,7 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 
 ### The information
 
-- **Which unit is which.** The first eight characters of a Model ID give the tier, as the bulletins pair them. The file names also point to who built the unit, but that's a pattern seen across the bulletins, not something Toyota states ([what the ID means](docs/identify.md#what-the-id-means), [who built it](docs/identify.md#who-built-it)).
+- **Which unit is which.** The first eight characters of a Model ID give the tier, as the bulletins pair them, with one exception: on the newer `19` units a `1` can also mean Audio with SiriusXM. The file names also point to who built the unit, but that's a pattern seen across the bulletins, not something Toyota states ([what the ID means](docs/identify.md#what-the-id-means), [who built it](docs/identify.md#who-built-it)).
 - **Model ID tables.** The 2020 and 2021 Corolla, the Corolla Hatchback, the 2019 RAV4 and other models, from the bulletins opened so far on NHTSA's site. More bulletins exist than were opened ([identify](docs/identify.md#other-models)).
 - **How an owner updates one.** The owner portal, the dealer route, the steps in the car and the bulletins' warnings ([updates](docs/updates.md#the-owner-portal)).
 - **One real install.** A 2020 Corolla's Audio unit, updated from a USB stick, from 1005 to 1010 ([updates](docs/updates.md#installing-it-on-a-real-unit)).
@@ -17,7 +17,7 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 
 ### The research
 
-- **The Audio update file, part by part.** The header is read byte by byte, and the voice data is plain. The bootloader, kernel and system look encrypted, and nothing tried opens them ([updates](docs/updates.md#inside-one-update-file)).
+- **The Audio update file, part by part.** The header is read byte by byte, and the 2018 Camry file's voice data is plain (the Corolla's file has none). The bootloader, kernel and system look encrypted, and nothing tried opens them ([updates](docs/updates.md#inside-one-update-file)).
 - **The navigation update file's outer layer.** A 32-byte repeating XOR, undone in one pass. What's under it isn't identified: it may be KIWI ([the XOR](docs/updates.md#its-payload-is-a-repeating-key-xor), [what's under it](docs/updates.md#under-the-xor-what-the-data-looks-like)).
 - **Pioneer's source release, read.** Four boards on Renesas R-Car Gen2 chips, kernel 3.10, a Yocto Project build and no AGL layer. That doesn't rule out AGL code elsewhere in the shipped system. The apps half is libraries, and names no `.kwi` ([software](docs/software.md#pioneers-source-release)).
 - **A probable board for the Corolla's Audio unit.** Probably Pioneer's Dione, going by the kernel's size in its update file and by `7794` on the processor in the FCC photos for `AJDK102`, the label on two used units with the car's part number. Those are other units, not the car's, and none of it is proof ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).

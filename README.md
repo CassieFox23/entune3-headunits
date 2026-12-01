@@ -1,6 +1,6 @@
 # entune3-headunits
 
-Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: how to tell which one you have, how it gets updated, what runs inside, and what the licences and the law let an owner do with it. It started with one question about a 2020 Corolla.
+Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2022: how to tell which one you have, how it gets updated, what runs inside, and what the licences and the law let an owner do with it. It started with one question about a 2020 Corolla.
 
 ![Boxes for the bootloader, kernel, system and apps of an Entune 3.0 Audio unit, with the three chips its drivers point at, coloured by where each fact comes from](docs/diagrams/inside-the-unit.png)
 
@@ -8,7 +8,7 @@ Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2021: 
 
 **What's in**: Model ID tables for the Corolla and fourteen other models, the update path, what's inside three update files and the headers of seven more, Pioneer's source release, the chips, and what the licences and the law say. What's still open is under [open questions](#open-questions) and in the [roadmap](ROADMAP.md).
 
-The short of it: you can update the unit yourself for free, but you can't read most of what you install. The system half of the update file looks encrypted, and as far as a search found, nobody has opened one of these units up in public.
+The short of it: you can update the unit yourself for free, but you can't read most of what you install. The system half of the update file looks encrypted, and as far as a search found, nobody has rooted one of these units or dumped its software in public.
 
 New to this? Start with [identify](docs/identify.md) to find out which unit you have, or walk the six steps in [check your own unit](docs/check-your-unit.md).
 
@@ -16,13 +16,13 @@ New to this? Start with [identify](docs/identify.md) to find out which unit you 
 
 ## What it found (short version)
 
-- **Every unit shows a Model ID.** Menu → Setup → General → Software Update. The first eight characters give the tier: `17TDT0NA` is Audio, `17TDT1NA` Audio Plus, `17TDT2NA` Premium Audio. All three 2020 Corolla tiers are in Toyota's Pioneer bulletin. See [identify](docs/identify.md).
+- **Every unit shows a Model ID.** Menu → Setup → General → Software Update. The first eight characters give the tier: `17TDT0NA` is Audio, `17TDT1NA` Audio Plus, `17TDT2NA` Premium Audio. On the newer `19` units a `1` can also mean Audio with SiriusXM. All three 2020 Corolla tiers are in Toyota's Pioneer bulletin. See [identify](docs/identify.md).
 
 - **Owners can get updates free.** [toyota.com/firmware-updates](https://www.toyota.com/firmware-updates) takes a VIN and gives that car's update file, if there is one. Check the Model ID in it before installing: one lookup for a Corolla gave a 2018 Camry's file. See [updates](docs/updates.md).
 
 ![A path from reading the Model ID in the car, to Toyota's owner portal, to a file on a USB stick, and back to the car for the install](docs/diagrams/update-workflow.png)
 
-- **The update file is only half readable.** Its header and voice data are plain. The bootloader, kernel and system look encrypted, and nothing tried here opens them. See [inside one update file](docs/updates.md#inside-one-update-file).
+- **The update file is only half readable.** Its header is plain, and so is the voice data in the files that have it: the 2018 Camry's file does, the Corolla's doesn't. The bootloader, kernel and system look encrypted, and nothing tried here opens them. See [inside one update file](docs/updates.md#inside-one-update-file).
 
 ![A tree of two update files, each split into a plain header with its parts table and an unreadable system section, and one with a readable voice data section](docs/diagrams/kwi-files.png)
 
@@ -32,7 +32,7 @@ New to this? Start with [identify](docs/identify.md) to find out which unit you 
 
 - **The Corolla's Audio unit is probably Pioneer's Dione board, on a Renesas R-Car E2 chip.** The kernel's size in its update file and the `7794` on the processor in its FCC photos both point there. See [identify](docs/identify.md#which-one-the-audio-unit-is) and [chips](docs/chips.md).
 
-- **Nobody has opened one up in public**, as far as a search found. The closest is a security lab's 2020 teardown of a related Lexus unit. See [related](docs/related.md).
+- **Nobody has rooted one or dumped its software in public**, as far as a search found. The closest is a security lab's 2020 teardown of a related Lexus unit. See [related](docs/related.md).
 
 - **Toyota has moved on.** Its online apps (App Suite) were switched off around 30 October 2023, and the 2020 Corolla is on Toyota's list. On 24 Nov 2026 the newest update the portal had for the Corolla's Audio unit was from 31 August 2021. No end-of-life notice for the head unit itself turned up. See [Toyota's sunset notices](docs/updates.md#toyotas-sunset-notices).
 
