@@ -15,6 +15,8 @@ The bulletins are public on NHTSA's site, and each names its market as USA. They
 
 Model coverage in the Covers lines is from each bulletin's applicability box or, where that wasn't read, its file table. The date in each reference is the one printed at the top of the bulletin. Where a bulletin has a revision notice, its date is in the Covers line.
 
+- Lexus, a Division of Toyota Motor Sales, USA. (2014, October 23). *Head unit does not recognize downloaded multimedia software file* (Tech Tip L-TT-0168-14). https://static.nhtsa.gov/odi/tsbs/2014/SB-10061359-2273.pdf  
+  Read 2026-12-01 23:35 UTC. Covers: 2014 CT 200h, GX 460, IS 250, IS 350. A one-page Lexus tech tip, not a bulletin: the USB drive holds a single `.kwi` file, with a timestamp the download adds to the name deleted first. Its example file is `13LHENNA-AB01_1050.kwi`. Market USA.
 - Toyota Motor Sales, USA. (2016, May 11). *Entune Audio head unit software update (Panasonic)* (Technical Service Bulletin T-SB-0035-16). https://static.nhtsa.gov/odi/tsbs/2016/MC-10140580-9999.pdf  
   Read 2026-11-25 06:34 UTC. Covers: Panasonic, earlier head units. 2014–2015 4Runner, Highlander, Highlander HV, Sequoia, Tacoma, Tundra; 2015 Avalon, Avalon HV, Prius V, Sienna, Venza. Its files are named `13T…-DA…`.
 - Toyota Motor Sales, USA. (2017a, July 7). *Entune Audio head unit software update (Fujitsu Ten)* (Technical Service Bulletin T-SB-0234-17 Rev2). https://static.nhtsa.gov/odi/tsbs/2018/MC-10143941-9999.pdf  

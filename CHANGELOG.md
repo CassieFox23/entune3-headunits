@@ -6,6 +6,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 ### Added
 
+- `docs/updates.md`: the `.kwi` name goes back to 2014 and to Lexus. Tech tip L-TT-0168-14 is for 2014 CT 200h, GX 460, IS 250 and IS 350 units, and says a timestamp the download adds to the file name has to be deleted first. `docs/sources.md` lists it.
 - `docs/updates.md`: not every Toyota head unit takes a `.kwi`. Denso-Ten's 2023 bulletin T-SB-0041-23 ships `rb_update` zips for 2023 GR Corolla, Prius, RAV4 and Venza units, with its own USB drive rules. `docs/sources.md` lists the bulletin, and the glossary's `.kwi` entry points to it.
 - `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
 - `docs/social-preview.png`, the card GitHub shows when the repo is linked: ENTUNE 3 / HEADUNITS in block letters, made with the owner's wordmark tool.
