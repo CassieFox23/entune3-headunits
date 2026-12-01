@@ -6,7 +6,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 ### Added
 
-- `docs/updates.md`: not every Toyota head unit takes a `.kwi`. Denso-Ten's 2023 bulletin T-SB-0041-23 ships `rb_update` zips for 2023 GR Corolla, Prius, RAV4 and Venza units, with its own USB drive rules. `docs/sources.md` lists the bulletin.
+- `docs/updates.md`: not every Toyota head unit takes a `.kwi`. Denso-Ten's 2023 bulletin T-SB-0041-23 ships `rb_update` zips for 2023 GR Corolla, Prius, RAV4 and Venza units, with its own USB drive rules. `docs/sources.md` lists the bulletin, and the glossary's `.kwi` entry points to it.
 - `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
 - `docs/social-preview.png`, the card GitHub shows when the repo is linked: ENTUNE 3 / HEADUNITS in block letters, made with the owner's wordmark tool.
 - `docs/wordmark.png`, the same lettering at the top of the README, in greys that stay readable on GitHub's light and dark themes.

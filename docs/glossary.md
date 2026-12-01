@@ -10,7 +10,7 @@ The terms these notes lean on, in plain words. Each meaning is the one the linke
 - **Entune 3.0.** Toyota's name for the head unit system in the US cars these notes cover, from about 2018 to 2022 ([README](../README.md)).
 - **FCC ID.** The code on a US radio approval. A head unit with Bluetooth or Wi-Fi needs one, and the filing behind it is public ([identify](identify.md#fcc-ids)).
 - **Head unit.** The unit in the dash with the screen and the radio.
-- **`.kwi`.** The ending of an update file's name, as in `17TDT0NA-EA62_1010.kwi`: the Model ID, then the software version ([identify](identify.md#read-the-model-id)).
+- **`.kwi`.** The ending of an update file's name, as in `17TDT0NA-EA62_1010.kwi`: the Model ID, then the software version ([identify](identify.md#read-the-model-id)). Not every Toyota head unit takes one: a 2023 bulletin's update files are `rb_update` zips instead ([updates](updates.md#the-kwi-files)).
 - **KIWI.** A map data format for car navigation that Toyota and several navigation makers began developing in 1996. The navigation update file's packed contents may be KIWI; that isn't confirmed ([updates](updates.md#under-the-xor-what-the-data-looks-like)).
 - **MEU.** Multimedia Extension Unit, which supplies map data. Premium Audio units take a second update file for it. The long name is from the same Keen Security Lab write-up ([identify](identify.md#what-the-id-means)).
 - **Model ID.** The code a unit shows on its Software Update screen, such as `17TDT0NA-EA12`. It gives the tier, and it's the start of the update file's name ([identify](identify.md#read-the-model-id)).
