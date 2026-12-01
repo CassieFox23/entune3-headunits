@@ -266,8 +266,10 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   Read 2026-11-25 01:50 UTC. Used for: the 2018 Camry as the first Toyota on the US market with the AGL-based system, and Toyota's pledge to share code.
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering  
   Read 2026-11-25 01:50 UTC, through GitHub's API. Used for: the reverse-engineering repo for wireless CarPlay dongles, which the related page points to.
-- morluto. (2026). *rea* (Version 6.10.1) [Computer software]. GitHub. https://github.com/morluto/rea  
+- morluto. (2026a). *rea* (Version 6.10.1) [Computer software]. GitHub. https://github.com/morluto/rea  
   Run 2026-12-01 22:00 UTC, from its command line. The repository's details and its 6.10.1 release were read at 22:06 UTC, through GitHub's API. Used for: the format check, the block entropy and the binwalk candidates in the REA part of the updates page.
+- morluto. (2026b). *rea* (Version 7.0.0) [Computer software]. GitHub. https://github.com/morluto/rea  
+  Run 2026-12-01 from 22:28 UTC, from its command line. Its 7.0.0 release was read at 22:38 UTC, through GitHub's API. Used for: the same three checks run again, which gave the same numbers as 6.10.1.
 - Murata, K. (n.d.). *Development of worldwide map data format (KIWI format) for car navigation system* (Paper IPC2001/F122) [Conference paper abstract]. FISITA. Retrieved November 25, 2026, from https://go.fisita.com/store/papers/IPC2001/F122  
   Read 2026-11-25 18:00 UTC. Used for: the abstract only (the paper is sold, and wasn't bought): Murata writes for Toyota, says Toyota and several navigation makers worked on KIWI from 1996, that version 1.22 dates from May 2000, and that they "have made the map format and specification open". The page prints no date; the code IPC2001 suggests 2001, which is unverified.
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  

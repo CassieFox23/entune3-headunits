@@ -270,7 +270,7 @@ The payloads begin with the same four bytes in all three files. Their entropy is
 
 ## Checked again with REA
 
-On 1 Dec 2026 the nine update files above were run through [REA](sources.md#other-pages) 6.10.1, a reverse-engineering toolkit made for AI agents, from its command line. The copies sat in an empty scratch folder, and nothing in them was run. It's the first time REA was used on these notes. The earlier reads were done with `xxd`, binwalk, unblob and short Python scripts. Three of its commands were used:
+On 1 Dec 2026 the nine update files above were run through [REA](sources.md#other-pages) 6.10.1, a reverse-engineering toolkit made for AI agents, from its command line. They went through REA 7.0.0 the same day, and every number below came out the same. The copies sat in an empty scratch folder, and nothing in them was run. It's the first time REA was used on these notes. The earlier reads were done with `xxd`, binwalk, unblob and short Python scripts. Three of its commands were used:
 
 - `inspect-artifact` turned all nine down as an "unsupported binary format". REA has no reader for `.kwi` files.
 - `inspect-byte-entropy` measured each whole file in 64 KiB blocks.
@@ -324,7 +324,7 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | What the numbers in the header mean (header length, section end, sizes) | Worked out | lining up the fields across files; the page marks several as "purpose not established" |
 | That the 256 unexplained bytes may be an RSA signature | Worked out | their size alone, and the Pioneer aftermarket format in [related](related.md); the page says it is unproven |
 | That the payloads look encrypted | Worked out | entropy, chi-square, repeated-block and shift measurements the notes ran on the files; the page says they can't prove it |
-| What REA reported on the nine files: the format check, the block entropy and binwalk's candidates | Worked out | REA 6.10.1's own reports, run on 1 Dec 2026 without running anything in the files |
+| What REA reported on the nine files: the format check, the block entropy and binwalk's candidates | Worked out | the reports from REA 6.10.1 and 7.0.0, which match, run on 1 Dec 2026 without running anything in the files |
 | That the binwalk candidates that need `--search-all` are chance matches | Worked out | none of them shows up without that option on the same 128 MiB pieces, and in the Audio files they sit in blocks measuring 7.9959 or more; they weren't checked one by one |
 | That the part sizes are unpacked sizes, and how a loader would use them | Worked out | adding the sizes up; the loader steps are the usual pattern, not read from the unit |
 | That `SNAPSHOT` is a quick-boot image | Worked out | Keen Security Lab's teardown of a different unit and Pioneer's source release; the page calls it likely, not checked |
