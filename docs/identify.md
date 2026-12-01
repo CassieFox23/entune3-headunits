@@ -240,6 +240,15 @@ From [T-SB-0146-19 Rev2](sources.md#bulletins), for 2020–2021 cars.
 - **Audio is always Pioneer** in these bulletins. Audio Plus and Premium Audio are Pioneer's in some cars (Avalon, C-HR, the Corollas) and Panasonic's or Denso-Ten's in others.
 - More bulletins exist than were opened. They're listed in [sources](sources.md#the-flat-file-sweep).
 
+### If your Model ID isn't here
+
+The tables cover the bulletins opened for these notes, so a missing ID doesn't mean anything is wrong with your unit.
+
+- **It may be in a bulletin nobody opened yet.** The ones found but not read are listed in [sources](sources.md#the-flat-file-sweep).
+- **The owner portal is the other way to look.** It takes a VIN and shows any update for that car, and an update file's name starts with its Model ID ([updates](updates.md#the-owner-portal)). Leave the VIN out of anything you post.
+- **Lexus and cars sold outside the US aren't in the tables.** They come from US Toyota bulletins only.
+- **Post what your screen shows.** A Model IDs post in [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions) adds a row under [Seen on real cars](#seen-on-real-cars), even when the ID is already in a table.
+
 ## Seen on real cars
 
 The tables above are what Toyota's bulletins say. This one is for units a person has read off a real car's own screens, so each row is a reading. New rows come from Model IDs posts in [Discussions](https://github.com/CassieFox23/entune3-headunits/discussions). A row from a post links to the post and names nobody. Every row matches a bulletin's table unless it's also listed under the next heading.

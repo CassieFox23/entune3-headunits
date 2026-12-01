@@ -2,6 +2,8 @@
 
 Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2022: how to tell which one you have, how it gets updated, what runs inside, and what the licences and the law let an owner do with it. It started with one question about a 2020 Corolla.
 
+New to this? Walk the six steps in [check your own unit](docs/check-your-unit.md), done parked, or start with [identify](docs/identify.md) to find out which unit you have. Words like Model ID, `.kwi`, Dione and R-Car E2 are explained in the [glossary](docs/glossary.md).
+
 ![Boxes for the bootloader, kernel, system and apps of an Entune 3.0 Audio unit, with the three chips its drivers point at, coloured by where each fact comes from](docs/diagrams/inside-the-unit.png)
 
 <sub>Drawn with [archify](https://github.com/tt-a1i/archify) (MIT). Each diagram has an explorable version on the [diagrams](docs/diagrams.md) page.</sub>
@@ -9,8 +11,6 @@ Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2022: 
 **What's in**: Model ID tables for the Corolla and fourteen other models, the update path, what's inside three update files and the headers of seven more, Pioneer's source release, the chips, and what the licences and the law say. What's still open is under [open questions](#open-questions) and in the [roadmap](ROADMAP.md).
 
 The short of it: you can update the unit yourself for free, but you can't read most of what you install. The system half of the update file looks encrypted, and as far as a search found, nobody has rooted one of these units or dumped its software in public.
-
-New to this? Start with [identify](docs/identify.md) to find out which unit you have, or walk the six steps in [check your own unit](docs/check-your-unit.md).
 
 **Read off a car by its owner so far:** one unit, the Audio unit in a 2020 Corolla. Its screens gave Model ID `17TDT0NA-EA12`, Parts No. `86140-12350`, and software `1005`, then `1010` after an update, on 24 Nov 2026 ([identify](docs/identify.md#seen-on-a-real-unit)). What's true of that unit may not be true of yours.
 

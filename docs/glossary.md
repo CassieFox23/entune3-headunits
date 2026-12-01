@@ -11,6 +11,7 @@ The terms these notes lean on, in plain words. Each meaning is the one the linke
 - **FCC ID.** The code on a US radio approval. A head unit with Bluetooth or Wi-Fi needs one, and the filing behind it is public ([identify](identify.md#fcc-ids)).
 - **Head unit.** The unit in the dash with the screen and the radio.
 - **`.kwi`.** The ending of an update file's name, as in `17TDT0NA-EA62_1010.kwi`: the Model ID, then the software version ([identify](identify.md#read-the-model-id)).
+- **KIWI.** A map data format for car navigation that Toyota and several navigation makers began developing in 1996. The navigation update file's packed contents may be KIWI; that isn't confirmed ([updates](updates.md#under-the-xor-what-the-data-looks-like)).
 - **MEU.** Multimedia Extension Unit, which supplies map data. Premium Audio units take a second update file for it. The long name is from the same Keen Security Lab write-up ([identify](identify.md#what-the-id-means)).
 - **Model ID.** The code a unit shows on its Software Update screen, such as `17TDT0NA-EA12`. It gives the tier, and it's the start of the update file's name ([identify](identify.md#read-the-model-id)).
 - **Owner portal.** Toyota's website where an owner gets the update file for a car ([updates](updates.md)).
@@ -20,3 +21,5 @@ The terms these notes lean on, in plain words. Each meaning is the one the linke
 - **T-SB.** A Toyota technical service bulletin, numbered like T-SB-0071-20. The ones read here are on NHTSA's site ([sources](sources.md#bulletins)).
 - **TIS.** Toyota's service site, which the bulletins name. Only its login page was reached ([sources](sources.md#toyota-pages)).
 - **Touch 2.** Toyota's name for its head units in Europe, after Touch & Go. Whether it shares anything with Entune 3.0 isn't known ([related](related.md#toyota-head-units)).
+- **XOR scramble.** A simple way to hide data: each byte is combined with a byte from a short key that repeats. It isn't real encryption. The navigation update file is scrambled this way, worked out from the file itself ([updates](updates.md#its-payload-is-a-repeating-key-xor)).
+- **Yocto Project.** A set of open source tools for building a custom Linux system for a device. Pioneer's published source for these units is a Yocto build ([software](software.md#pioneers-source-release)).
