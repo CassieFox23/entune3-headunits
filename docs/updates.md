@@ -232,6 +232,28 @@ Seven more `.kwi` files were read on 25 Nov 2026: their headers and a few measur
 
 `17TMT2NA-DA50_0066.kwi` (433,995,218 bytes, SHA-256 `365b4a9859109627836f54f01216f51a9afe82f98f219df33a144c1b288303d3`) has the same shape as the `DA02` file ([above](#the-navigation-meu-update)). The header is 466 bytes, with `Navigation`, `program`, version `01150` and the release notes "Navigation : Improved stability" and "Various bug fixes". The payload opens on `RPRO`. About 23% of the 16-byte blocks in the first 8 MB repeat (22% for `DA02`), and the shifted entropy dips at shifts of 32 and 64 only: 6.70 and 5.62, against 7.91 at the other shifts (`DA02`: 7.73 and 7.68, against 7.97). So it carries the same kind of 32-byte repeating scramble. That it's the same key wasn't tested, and the payload wasn't unscrambled or opened. In both files the number at byte 4 of the header is larger than the file, by 21,088,000 bytes here and 17,943,296 for `DA02`. Why wasn't checked.
 
+### One more `17T` Audio file
+
+`17TDT2NA-EA02_1101.kwi` (294,609,490 bytes, SHA-256 `abe9dba8df1e1f93285a18f92dad42b80dbe661998b6554f14a2aeb4e62ee282`) is the Audio DCU that the portal's "With Navigation" page lists for a 2020 Corolla ([above](#the-navigation-meu-update)). Its header was read in full and measured again on 1 Dec 2026, in an empty scratch folder with a short Python script, and nothing was run or unpacked.
+
+- **Header.** It is 658 bytes, the same layout and length as the `EA12` file's ([the header, byte by byte](#the-header-byte-by-byte)). It holds the Model ID `17TDT2NA-EA02` twice, `Audio`, `program`, the version 1101, a payload of 294,608,832 bytes at offset 658, and the release notes "Audio : Improved operation stability" and "Various bug fixes".
+- **Five parts**, with the same names as the `EA12` file's:
+
+| Part | Version | Number after it (looks like a size) |
+|---|---|---|
+| `KERNEL` | `01203300` | 3,658,546 |
+| `RAMDISK` | `01203300` | 10,885,916 |
+| `SYSTEM` | `01203300` | 469,762,560 |
+| `SNAPSHOT` | `01203300` | 162,525,696 |
+| `UBOOT` | `01000200` | 651,776 |
+
+- **Kernel size.** The `KERNEL` number is 3,658,546, the same as the `EA12` file's, though this file is the Premium Audio tier's and its version string differs (`01203300` against `01202300`). So a second Corolla tier's file sits the same 512 bytes from the kernel Pioneer built for Dione ([software](software.md#which-board-is-the-corollas-audio-unit)). Whether both tiers run the same kernel build isn't checked.
+- **Sizes.** The number at byte 4 of the header equals the file's size, so the header and payload account for every byte. The payload is a multiple of 16 bytes (18,413,052 blocks of 16). The five part numbers add up to 647,484,494, about 2.2 times the payload, as in the `EA12` file.
+- **Measurements**, on the first 1 MiB of payload, or the first 8 MiB for the block count. Entropy is 7.9998 bits per byte. None of the 524,288 blocks of 16 bytes repeats an earlier one. The payload XORed with itself at every shift from 1 to 128 stays at 7.9998 or 7.9999, with no dip at 32 or 64. So nothing here suggests a repeating key, and this file looks as locked as the other Audio files.
+- **Start of payload.** It begins on the same 32 bytes as the `EA12`, `EAP8` and `EAP7` files (compared by hash on 1 Dec 2026, not printed here).
+
+Not checked: the file against a checksum, and where it was downloaded from.
+
 ### Two newer Audio files
 
 `19TDT1NA-EAP8_1790.kwi` (306,460,125 bytes, SHA-256 `957c13ae1e99b6ac4e7a94355d7adb4e6335478df029b8eda6bddb59cc7fa017`) and `19TDT2NA-EAP7_1790.kwi` (300,804,701 bytes, SHA-256 `c56b9cc2a942ba614a2084333e5d9acac9f5bfa9cb53bfa17060ae96efe566c3`) carry Pioneer's `EA…` letters. Both have a 653-byte header (the `17T` files' was 658), the release notes "Audio : Improved product appeal" and "Various bug fixes", and the same five parts, `KERNEL`, `RAMDISK`, `SYSTEM`, `SNAPSHOT` and `UBOOT`. Their versions are `03016700`, with `01000300` for `UBOOT` (the Corolla file's were `01202300` and `01000200`). The payload entropy is 8.000, no 16-byte block repeats and nothing dips at any shift, the same as the Audio files above, so nothing here suggests these are any less locked.
@@ -261,3 +283,33 @@ A search on 25 Nov 2026 found no official end-of-life notice for the head unit i
 - It also says a software update to remove the App Suite icons would come out on 30 October 2023 "for certain models and model years". On 24 Nov 2026 the newest file the owner portal had for the Corolla's Audio unit was released on 31 August 2021 ([the Corolla's own file](#the-corollas-own-file)), so that update wasn't on the portal for it then.
 - Toyota announced its next multimedia system on 11 June 2021, to debut late that year. The announcement doesn't name Entune, though Wikipedia cites it for Entune being phased out from 2021 ([sources](sources.md#other-pages)).
 - Whether a 2020 Corolla can still sign up for Safety Connect today isn't answered by anything read.
+
+## How each part is known
+
+The grades are the four that [sources](sources.md) defines. A part that mixes two has a row for each.
+
+| Part of this page | Grade | Rests on |
+|---|---|---|
+| What the owner portal asks for and offers, and what its page showed for one 2020 Corolla | Read in a document | Toyota's portal page and download guide, read 24 Nov 2026 |
+| That the bulletins list `.kwi` files by relative path, and that the older bulletins use the same pattern | Read in a document | the bulletins named in the text |
+| That Toyota's service site answers those paths with a login redirect | Read in a document | the site's own reply, checked 25 Nov 2026; the page doesn't say how the reply was read |
+| That the bulletins send you to TIS for the USB drive requirements | Read in a document | the bulletins' own wording; getting into TIS, and its cost, wasn't checked |
+| The steps in the car, and the warnings | Read in a document | T-SB-0071-20 Rev1, T-SB-0046-20 and T-SB-0044-20 |
+| The header fields, part table and file sizes of the Corolla's `EA12` file, the Camry's `EA00` file and the `EA02` file | Read in a document | each file's own header, read without running it; the page doesn't say a checksum was checked |
+| What the numbers in the header mean (header length, section end, sizes) | Worked out | lining up the fields across files; the page marks several as "purpose not established" |
+| That the 256 unexplained bytes may be an RSA signature | Worked out | their size alone, and the Pioneer aftermarket format in [related](related.md); the page says it is unproven |
+| That the payloads look encrypted | Worked out | entropy, chi-square, repeated-block and shift measurements the notes ran on the files; the page says they can't prove it |
+| That the part sizes are unpacked sizes, and how a loader would use them | Worked out | adding the sizes up; the loader steps are the usual pattern, not read from the unit |
+| That `SNAPSHOT` is a quick-boot image | Worked out | Keen Security Lab's teardown of a different unit and Pioneer's source release; the page calls it likely, not checked |
+| That the Camry-named file may not be the Corolla's | Worked out | its Model ID against the bulletins; why the portal gave it isn't known |
+| The installation on the 2020 Corolla | Seen on a real unit | the repo's owner's unit and photos, 24 Nov 2026 |
+| What the encryption protects | Worked out | Keen's teardown and the Pioneer aftermarket write-ups, which are about other units; the Corolla's own unit wasn't checked |
+| The navigation file's header | Read in a document | the file's own header, read without running it, 25 Nov 2026 |
+| The navigation file's scrambling, and what lies under it | Worked out | measurements the notes ran on the file; what the payload holds, and the link to KIWI, wasn't settled |
+| The KIWI format and the club-lexus.ru tool list | Read in a document | the FISITA abstract, the GitHub project and the archive's listing; nothing from the archive was downloaded |
+| The `DA50`, `EAP8`, `EAP7` and `CA01` files' headers | Read in a document | each file's own header; where each was downloaded wasn't recorded |
+| The measurements on those files, and what they suggest | Worked out | the notes' own tests; whether the `CA01` payloads are encrypted wasn't tested |
+| Which maker goes with the `CA` letters | Worked out | the bulletins' titles; Toyota doesn't state it |
+| What Toyota retired, and when | Read in a document | Toyota's US and Canadian pages |
+| That no end-of-life notice for the head unit exists | Worked out | one search on 25 Nov 2026, which shows only that none turned up |
+| That Entune was phased out from 2021 | Secondhand | Wikipedia's Entune page, citing Toyota's announcement, which doesn't name Entune |

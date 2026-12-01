@@ -8,9 +8,12 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 - `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
 - `docs/identify.md`: what to do when your Model ID isn't in the tables. `docs/glossary.md`: KIWI, the XOR scramble and the Yocto Project.
+- Every page now ends with a "How each part is known" table in the four grades, as `docs/identify.md` did: `docs/software.md`, `docs/software-information.md`, `docs/chips.md`, `docs/rights.md`, `docs/updates.md` and `docs/related.md`.
+- `docs/updates.md`: the seventh extra update file, `17TDT2NA-EA02`, the 2020 Corolla's Premium Audio file, read and measured. Its kernel size matches the Audio file's.
 
 ### Changed
 
+- Long paragraphs in `docs/software.md` and `docs/related.md` are split into short lists, with nothing dropped.
 - The README sends newcomers to the six owner steps and the glossary before its findings, which use terms like Dione and R-Car E2.
 
 ### Fixed
