@@ -79,7 +79,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 - What unpacks a `.kwi`? Neither half of Pioneer's source release names one. The apps half is libraries, with a few Pioneer-side additions and no separate application ([software](docs/software.md#quick-boot-what-snapshot-is)).
 - What is in the navigation unit's payload, and can it be read? It may be KIWI map data, but that isn't confirmed, and reading it would take a custom parser ([updates](docs/updates.md#under-the-xor-what-the-data-looks-like)).
 - Where's the source for the Panasonic and Denso-Ten units? Pioneer's is linked from the unit's own screen. Denso-Ten publishes source per product, and the packs opened there (a Linux 3.10 one, a 2.6.35 one, and licence lists naming a 3.10 kernel) haven't been tied to a Toyota unit. DENSO's own Toyota page, in the entries opened, offers source for older Intel systems and a 2022 set with a hypervisor and Yocto-style Linux, and only licence lists for its displays ([software](docs/software.md#open-source-notices)).
-- Which tier is FCC ID `AJDK101`? The Corolla's Audio unit is `AJDK102` ([identify](docs/identify.md#which-one-the-audio-unit-is)).
+- Which tier is FCC ID `AJDK101`? The Corolla's Audio unit is probably `AJDK102`, going by two used units' labels ([identify](docs/identify.md#which-one-the-audio-unit-is)).
 - Are the slides or a video from the 2019 "Tuning Entune" talk online ([related](docs/related.md))?
 
 ## Looked for, not found

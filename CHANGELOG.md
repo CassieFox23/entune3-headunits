@@ -11,7 +11,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/updates.md`: the Camry section's reading of its two header numbers agrees with what the Corolla section settled, and "What the encryption protects" says Keen's Lexus unit has a different chip from the Corolla's probable one, so its missing secure boot isn't assumed here.
 - What's printed from the update files is listed as it really is, in the README, `DISCLAIMER.md` and `docs/rights.md`. `docs/rights.md` and `ROADMAP.md` say the navigation file's scramble is described without its value, as `DISCLAIMER.md` already did.
 - `docs/rights.md`: the licence count says 47 of the 51 entries had a version read, and the rule's history lists every change in its source note, read from the 2025 printed edition (new entry in `docs/sources.md`).
-- `docs/identify.md`: three links that skipped the reference list now cite it. `SECURITY.md` says what the pages do describe. The Q&A form gets a title like the other two.
+- `docs/identify.md`: three links that skipped the reference list now cite it. The README says the Corolla's Audio unit is probably `AJDK102`, as `docs/identify.md` grades it, and `docs/updates.md` says plainly which file the portal offered for the Corolla. `SECURITY.md` says what the pages do describe. The Q&A form gets a title like the other two.
 
 ## 2026-11-25
 

@@ -96,7 +96,7 @@ The five part sizes add up to 634,218,504 bytes, more than twice the 287,178,000
 
 ### Inside one update file
 
-On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` unit on version 1005 this file: `17TDT0NA-EA00_1030.kwi`, 815,569,988 bytes. It was read here without being run or installed, with `xxd`, `binwalk` 3.1.0 (signature scan only) and a short entropy script. It wasn't checked against a checksum, and it isn't in this repo.
+On 24 Nov 2026 the owner portal offered this file, `17TDT0NA-EA00_1030.kwi` (815,569,988 bytes), for a 2020 Corolla whose unit was a `17TDT0NA-EA12` on version 1005. It was read here without being run or installed, with `xxd`, `binwalk` 3.1.0 (signature scan only) and a short entropy script. It wasn't checked against a checksum, and it isn't in this repo.
 
 **It may not be the Corolla's file.** Its Model ID is `17TDT0NA-EA00`, not the car's `EA12`. In Toyota's bulletins, `EA00` is the **2018 Camry's** Entune 3.0 Audio unit: [T-SB-0274-17](sources.md#bulletins) (`_1021`), [T-SB-0052-18](sources.md#bulletins) (`_1022`), and the Phase 3 zip `17TDT0NA-EA00_1990.zip` in T-SB-0055-19 and T-SB-0044-20. T-SB-0044-20 also lists 1030 among the versions those Camry and Sienna units ran before Phase 3. That first lookup also named a 2020 Corolla at the top, but showed a single box, "Audio", where a second lookup of the same car the same night showed the two boxes above. Why the first one gave a Camry file isn't known. Version numbers also aren't one sequence across units: this 1030 is older than the Camry's Phase 3 version 1990.
 
