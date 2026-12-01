@@ -6,7 +6,7 @@ Conventions:
 
 - **Read line.** Under each reference, the first line gives the time it was read, in UTC (`Read 2026-11-25 03:32 UTC`). The times are taken from the research sessions' own logs. All reads to date fall on 25 November 2026 (UTC), apart from one on 1 December 2026. Software that was run has a `Run` line in its place, and the first-hand material under [A real unit](#a-real-unit) has none. The [trademark records](#trademark-records) keep their read times in a table.
 - **What counts as a read.** The page or file itself came back whole, by one of these routes: a command naming its address, a loop that built its address, GitHub's API, a fetch agent, or another address for the same document (an old link that redirects, or the PDF behind an FCC exhibit page). Some reads were made by the repo's owner in a browser: of pages that load only by script, the TMview searches among them, and of pages on sites that refuse automated fetches, or that weren't tried because the site had refused others. Each such entry says which. A status check that discarded the page, a search result and a failed fetch do not count. More than half of the times come from a loop or another address, not from a command naming the exact address.
-- **How sure a claim is.** Four grades, in these exact words. So far [identify](identify.md#how-each-part-is-known) uses them in two tables, and the [glossary](glossary.md) and [check your own unit](check-your-unit.md) name them where a meaning or a step is worked out or secondhand. The other pages still say it in their own words. **Seen on a real unit:** read off a unit's own screen or label by the person reporting it, or from their photo of it, and the note says whose unit and when. A seller's photo of a used unit's label counts, as a unit that isn't the car's own. **Read in a document:** stated by a source about its own thing, in a document read here and listed below. That covers Toyota's bulletins, manuals and press releases, a maker's source release, a filing with the photos and test reports inside it, and a lab's write-up of its own teardown. **Secondhand:** a source relaying someone else's thing, which wasn't itself read here. That covers a wiki table, a forum post quoting a bulletin, a news story, and a database's or a seller's own summary of a filing or a part. **Worked out:** a conclusion these notes draw from the other three, which says what it rests on. Anything else is said to be not known. The first diagram's colours are a finer cut of the same idea: its screen and source colours are the first two grades, "Implied by a driver, not seen" is worked out, and "Not known" is not known.
+- **How sure a claim is.** Four grades, in these exact words. Each subject page ends with a "How each part is known" table in them: [identify](identify.md#how-each-part-is-known), [updates](updates.md#how-each-part-is-known), [software](software.md#how-each-part-is-known), [software-information](software-information.md#how-each-part-is-known), [chips](chips.md#how-each-part-is-known), [rights](rights.md#how-each-part-is-known) and [related](related.md#how-each-part-is-known). The [glossary](glossary.md) and [check your own unit](check-your-unit.md) name them where a meaning or a step is worked out or secondhand. **Seen on a real unit:** read off a unit's own screen or label by the person reporting it, or from their photo of it, and the note says whose unit and when. A seller's photo of a used unit's label counts, as a unit that isn't the car's own. **Read in a document:** stated by a source about its own thing, in a document read here and listed below. That covers Toyota's bulletins, manuals and press releases, a maker's source release, a filing with the photos and test reports inside it, and a lab's write-up of its own teardown. **Secondhand:** a source relaying someone else's thing, which wasn't itself read here. That covers a wiki table, a forum post quoting a bulletin, a news story, and a database's or a seller's own summary of a filing or a part. **Worked out:** a conclusion these notes draw from the other three, which says what it rests on. Anything else is said to be not known. The first diagram's colours are a finer cut of the same idea: its screen and source colours are the first two grades, "Implied by a driver, not seen" is worked out, and "Not known" is not known.
 - **Dates.** A date printed on a document is written like 20 July 2018. Where APA asks for a retrieval date, for a page that carries no date of its own, it is the UTC date of the read.
 
 ## Bulletins
@@ -142,25 +142,25 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 ## Other pages
 
 - Automotive Grade Linux. (n.d.-a). *Automotive Grade Linux*. Retrieved November 25, 2026, from https://www.automotivelinux.org/  
-  Read 2026-11-25 04:03 UTC.
+  Read 2026-11-25 04:03 UTC. Used for: the link to AGL, which the software page names as the system for this generation, and what AGL is.
 - Automotive Grade Linux. (n.d.-b). *Automotive Grade Linux* [GitHub organisation]. GitHub. Retrieved November 25, 2026, from https://github.com/automotive-grade-linux  
   Read 2026-11-25 03:46 UTC, through GitHub's API. Used for: the organisation's own description says its main code is at gerrit.automotivelinux.org.
 - Automotive Grade Linux. (n.d.-c). *Gerrit Code Review*. Retrieved November 25, 2026, from https://gerrit.automotivelinux.org/gerrit/  
-  Read 2026-11-25 04:03 UTC.
+  Read 2026-11-25 04:03 UTC. Used for: where AGL's main code is kept, the Gerrit server the software page links.
 - Automotive Grade Linux. (n.d.-d). *LICENSE - agl-service-hvac - hvac service* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/agl-service-hvac/tree/LICENSE  
-  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC. Used for: the Apache 2.0 licence of agl-service-hvac, one of three AGL apps the software page opened.
 - Automotive Grade Linux. (n.d.-e). *LICENSE - flutter-ics-homescreen - New flutter-based homescreen implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/flutter-ics-homescreen/tree/LICENSE  
-  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC. Used for: the Apache 2.0 licence of flutter-ics-homescreen, one of three AGL apps the software page opened.
 - Automotive Grade Linux. (n.d.-f). *LICENSE - homescreen - AGL Home Screen reference implementation* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/apps/homescreen/tree/LICENSE  
-  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC. Used for: the Apache 2.0 licence of the homescreen app, one of three AGL apps the software page opened.
 - Automotive Grade Linux. (n.d.-g). *LICENSE - meta-agl - meta-agl layer (core AGL)* [Source code file]. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/AGL/meta-agl/tree/LICENSE  
-  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC.
+  Read 2026-11-25 04:08 UTC, through Gerrit's REST interface; the page at this address at 04:39 UTC. Used for: the licence note of meta-agl, AGL's core layer, which calls it a mix of MIT and GPLv2.
 - Automotive Grade Linux. (n.d.-h). *Platform*. AGL Documentation. Retrieved November 25, 2026, from https://docs.automotivelinux.org/en/quillback/03_Architecture_Guides/02_Security_Blueprint/06_Platform/  
   Read 2026-11-25 06:14 UTC. Used for: the Security Blueprint names Smack as AGL's mandatory access control layer. The page is from the Quillback release's documentation.
 - Automotive Grade Linux. (n.d.-i). *Repositories*. Automotive Linux git repositories. Retrieved November 25, 2026, from https://git.automotivelinux.org/  
   Read 2026-11-25 04:09 UTC. Used for: AGL's browsable index of its git repositories.
 - cantcs. (2024). *HKG_Gen5W_ReverseEngineer* [Source code]. GitHub. https://github.com/cantcs/HKG_Gen5W_ReverseEngineer  
-  Read 2026-11-25 01:50 UTC, through GitHub's API.
+  Read 2026-11-25 01:50 UTC, through GitHub's API. Used for: an example of another maker's head unit firmware being reverse engineered (Hyundai, Kia and Genesis Gen5W), on the related page.
 - Club-Lexus.ru. (n.d.). *Библиотеки и утилиты KIWI* [KIWI libraries and utilities] [File archive]. Retrieved November 25, 2026, from https://club-lexus.ru/fileserver/index.php?folder=3412  
   Read 2026-11-25 18:00 UTC. Used for: the list of KIWI tools for Lexus (a disc unpacker, command-line utilities, source code and a note on how navigation discs are compressed). The page says only registered users can download them. The files were not downloaded.
 - CVE Program. (n.d.-a). *CNAsList.json* [Data file behind the list of partners on cve.org]. GitHub. Retrieved November 25, 2026, from https://github.com/CVEProject/cve-website/blob/dev/src/assets/data/CNAsList.json  
@@ -176,7 +176,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - DENSO Corporation. (n.d.-d). *sourcecode_to13001_00.zip* [Source code archive]. Downloaded by hand from the Navigation page above; the file's own address wasn't recorded.  
   Read 2026-11-25 19:31 UTC by its file list and by streaming parts of it. 397,129,935 bytes, 164 entries, SHA-256 `7b8519dcf6645dd73a4d9fff32adffa84bdd44be0fcc53890fcd748ceb92980b`, `unzip -t` clean. Used for: its contents (source RPMs under `PF/`, a Bluetooth `bt_hci.c`, a `pcie/` module), the kernel's spec file, and a search of every RPM's specs, patches and small source files for Toyota, Lexus, Entune and DENSO (19:46 UTC). Never run, and not in this repo. Which of the page's two entries it belongs to isn't stated; its name says 2013.
 - DENSO Corporation. (n.d.-e). *sourcecode_to15001_00.zip* [Source code archive]. Downloaded by hand from the Navigation page above; the file's own address wasn't recorded.  
-  Read 2026-11-25 19:31 UTC, the same way. 406,383,564 bytes, 158 entries, SHA-256 `c42ec8310ca5a1c05e5feb80eae2b3af1a25f86eba9548441ccdf9aaa4f6967f`, `unzip -t` clean. Never run, and not in this repo. Which entry it belongs to isn't stated; its name says 2015.
+  Read 2026-11-25 19:31 UTC, the same way. 406,383,564 bytes, 158 entries, SHA-256 `c42ec8310ca5a1c05e5feb80eae2b3af1a25f86eba9548441ccdf9aaa4f6967f`, `unzip -t` clean. Never run, and not in this repo. Which entry it belongs to isn't stated; its name says 2015. Used for: its contents, a folder of source RPMs on an Intel MeeGo-era kernel, which the software page says is neither Yocto nor AGL.
 - DENSO Corporation. (n.d.-f). *license_to15001_00.txt* [Licence texts]. Saved by hand from the Display page above; the file's own address wasn't recorded.  
   Read 2026-11-25 19:42 UTC. 100,290 bytes, 1,960 lines, SHA-256 `c2cdfcb82ee08904908d69e44ba915dc9b57b2f3bd89b7007fc4eae0437a3267`. Used for: its eT-Kernel and BSD-style notices. A search result (secondhand) lists a Navigation licence file with this same name, `license_to15001_00.txt`, so the name can't place a file; the contents do, since this one holds eT-Kernel notices and no Intel ones. Not in this repo.
 - DENSO Corporation. (n.d.-g). *license_to17001_00.txt* [Licence texts]. Saved by hand from the Display page above; the file's own address wasn't recorded.  
@@ -242,7 +242,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Innovation Platform Agency, Japan. (n.d.). *Information Security Early Warning Partnership*. Retrieved November 25, 2026, from https://www.ipa.go.jp/en/security/vulnerabilities/partnership.html  
   Read 2026-11-25 21:39 UTC. Used for: a finder reports to IPA and, for a software product, JPCERT/CC contacts the developer; the report forms are marked "Japanese Only"; and the guideline covers "software products widely used in Japan". The page prints the agency's name as "Innovation Platform Agency, Japan (IPA)".
 - JPCERT/CC & IPA. (2020, March 30). *JVNVU#99396686: A vulnerability in TOYOTA MOTOR's DCU (Display Control Unit)*. Japan Vulnerability Notes. https://jvn.jp/en/vu/JVNVU99396686/  
-  Read 2026-11-25 03:39 UTC.
+  Read 2026-11-25 03:39 UTC. Used for: the '2017 Model Year DCUs' the advisory names, and the Lexus and Toyota models it lists, Camry and Sienna among them.
 - JPCERT/CC & IPA. (2025, October 6). *JVN#95806263: The installers of DENSO TEN drive recorder viewer may insecurely load Dynamic Link Libraries*. Japan Vulnerability Notes. https://jvn.jp/en/jp/JVN95806263/  
   Read 2026-11-25 21:39 UTC. Used for: its credit lines, which say the finder reported the flaw to IPA and JPCERT/CC coordinated with the developer, and its vendor link to DENSO TEN Limited's notice.
 - Kirloskar Proprietary Limited. (n.d.). *Kirloskar Group: Welcome to the official website of Kirloskar* [Home page]. Retrieved November 25, 2026, from https://kirloskar.com/  
@@ -263,9 +263,9 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - Linux Foundation. (n.d.-b). *Trademarks*. Retrieved November 25, 2026, from https://www.linuxfoundation.org/legal/trademarks  
   Read 2026-11-25 20:26 UTC. Used for: "Automotive Grade Linux®" in the list headed "The Linux Foundation has the following registered trademarks in the United States and/or other countries". The page says it was last updated on November 19, 2024. It is the Foundation's own list, and no register record for that mark was read.
 - Linux Foundation. (2017, May 31). *Automotive Grade Linux platform debuts on the 2018 Toyota Camry* [Press release]. https://www.linuxfoundation.org/press/press-release/automotive-grade-linux-platform-debuts-on-the-2018-toyota-camry  
-  Read 2026-11-25 01:50 UTC.
+  Read 2026-11-25 01:50 UTC. Used for: the 2018 Camry as the first Toyota on the US market with the AGL-based system, and Toyota's pledge to share code.
 - ludwig-v. (2026). *wireless-carplay-dongle-reverse-engineering* [Source code]. GitHub. https://github.com/ludwig-v/wireless-carplay-dongle-reverse-engineering  
-  Read 2026-11-25 01:50 UTC, through GitHub's API.
+  Read 2026-11-25 01:50 UTC, through GitHub's API. Used for: the reverse-engineering repo for wireless CarPlay dongles, which the related page points to.
 - Murata, K. (n.d.). *Development of worldwide map data format (KIWI format) for car navigation system* (Paper IPC2001/F122) [Conference paper abstract]. FISITA. Retrieved November 25, 2026, from https://go.fisita.com/store/papers/IPC2001/F122  
   Read 2026-11-25 18:00 UTC. Used for: the abstract only (the paper is sold, and wasn't bought): Murata writes for Toyota, says Toyota and several navigation makers worked on KIWI from 1996, that version 1.22 dates from May 2000, and that they "have made the map format and specification open". The page prints no date; the code IPC2001 suggests 2001, which is unverified.
 - National Highway Traffic Safety Administration. (2026). *Manufacturer communications* [Data set]. Retrieved November 25, 2026, from https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2015-2019.zip and https://static.nhtsa.gov/odi/ffdd/tsbs/TSBS_RECEIVED_2020-2024.zip  
@@ -289,9 +289,9 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
 - RUVDS.com. (2020, July 30). *Как расшифровать прошивку автомобиля в неизвестном формате* [How to decrypt a car's firmware in an unknown format]. Habr. https://habr.com/ru/companies/ruvds/articles/513036/  
   Read 2026-11-25 03:35 UTC. Used for: the reverse-engineered obfuscation and LZF compression on a Toyota ECU calibration file. The page's metadata doesn't name an individual author.
 - sgayou. (2020). *subaru-starlink-research* [Source code]. GitHub. https://github.com/sgayou/subaru-starlink-research  
-  Read 2026-11-25 01:50 UTC, through GitHub's API.
+  Read 2026-11-25 01:50 UTC, through GitHub's API. Used for: an example of another brand's head unit research, persistent root code execution on Subaru's StarLink unit.
 - shihabal3amri. (2026). *DiPlay* [Source code]. GitHub. https://github.com/shihabal3amri/DiPlay  
-  Read 2026-11-25 01:50 UTC, through GitHub's API.
+  Read 2026-11-25 01:50 UTC, through GitHub's API. Used for: the CarPlay receiver that DiPlay-Pioneer adapts.
 - *Source-Code_CCU_2022.zip* [Source code archive]. (n.d.-b). Retrieved November 25, 2026, from https://www.denso.com/global/en/-/media/Global/opensource/ivi/toyota/navi_2022model_rev/Source-Code_CCU_2022.zip  
   The address is the one the browser's download list gave, supplied by hand (its `rev` and `hash` query is left off); it wasn't fetched here. The file was saved with spaces in its name instead of hyphens. Which page section links to it isn't stated.
   Read 2026-11-25 19:58 UTC, by its file list. 731,663,227 bytes, 193 entries, SHA-256 `1086f05c2487f0ee57e3fddf16a9e5c4c617042295262f44c64d5fde63aeabb6`, `unzip -t` clean. Used for: its folders and file names. Never run, and not in this repo.
@@ -299,7 +299,7 @@ A bulletin's PDF sits at `https://static.nhtsa.gov/odi/tsbs/<year>/MC-<NHTSA ID>
   The address is the one the browser's download list gave, supplied by hand (it carried a `rev` and a `hash` in its query, left off here); it wasn't fetched here, and which page section links to it isn't stated.
   Read 2026-11-25 19:58 UTC, by its file list, and at 19:59 UTC a search of its RPMs' specs, patches and small source files for Toyota, Lexus, Entune and DENSO. 370,151,876 bytes, 117 entries, SHA-256 `55efb9b139e039eb326df0ed317551322142e1923388eb7b5f2700dc4425774a`, `unzip -t` clean. Used for: its contents, and the kernel RPM's spec and patch names. Never run, and not in this repo.
 - Tencent Keen Security Lab. (2020, March 30). *Tencent Keen Security Lab: Experimental security assessment on Lexus cars*. Keen Security Lab Blog. https://keenlab.tencent.com/en/2020/03/30/Tencent-Keen-Security-Lab-Experimental-Security-Assessment-on-Lexus-Cars/  
-  Read 2026-11-25 03:34 UTC.
+  Read 2026-11-25 03:34 UTC. Used for: the teardown and Bluetooth root of a 2017 Lexus NX300 head unit, which the software page calls the closest public teardown.
 - Toyota Corolla Forum. (2019a, October 30). *Navigationssoftware-Update der Multimedia Extension Unit* [Navigation software update of the Multimedia Extension Unit] [Forum thread, page 1]. https://www.toyota-corolla-forum.de/forum/thread/129-navigationssoftware-update-der-multimedia-extension-unit/  
   Read 2026-11-25 19:36 UTC. Used for: an owner's guide that says the Technical Service Bulletins are looked up on Toyota-Tech.eu with an account and a valid subscription. It is an owner's guide, not a Toyota page.
 - Toyota Corolla Forum. (2019b, November 5). *Software / Kartenupdates für die MEU & DCU des Toyota Corolla MM17 / MM19* [Software and map updates for the MEU and DCU of the Toyota Corolla MM17 / MM19] [Forum thread]. https://www.toyota-corolla-forum.de/forum/thread/135-software-kartenupdates-f%C3%BCr-die-meu-dcu-des-toyota-corolla-mm17-mm19/  
@@ -371,13 +371,13 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - Panasonic Corporation of North America. (2013, July 4). *Bluetooth module assy, FCC ID ACJ932YEAP01A727* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/ACJ932YEAP01A727  
   Read 2026-11-25 06:38 UTC. Used for: what the FCC ID in manual OM52L19U belongs to.
 - Pioneer Corporation. (2016a, October 18). *Main unit, FCC ID AJDK099* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK099  
-  Read 2026-11-25 03:40 UTC.
+  Read 2026-11-25 03:40 UTC. Used for: the filing's date, 18 October 2016, and its FCC ID in the FCC ID table.
 - Pioneer Corporation. (2016b, October 18). *Test report(DSS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DSS-3167002  
   Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
 - Pioneer Corporation. (2016c, October 18). *Test report(DTS), FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Test-Report/Test-report-DTS-3167033  
   Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
 - Pioneer Corporation. (2017a, February 8). *Main unit, FCC ID AJDK101* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK101  
-  Read 2026-11-25 03:40 UTC.
+  Read 2026-11-25 03:40 UTC. Used for: the filing's date, 8 February 2017, and the bands fccid.io lists for AJDK101.
 - Pioneer Corporation. (2017b, February 8). *Test report(DSS), FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Test-Report/Test-report-DSS-3278824  
   Read 2026-11-25 07:47 UTC. Used for: sections 2 and 4: the unit, its radio, its country of mass production and what was on the test bench.
 - Pioneer Corporation. (2017c, April 17). *Internal photos, FCC ID AJDK099* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK099/Internal-Photos/Internal-photos-3167038  
@@ -387,7 +387,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - Pioneer Corporation. (2017e, August 3). *03 FCC Test Report_DTS, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Test-Report/03-FCC-Test-Report-DTS-3495366  
   Read 2026-11-25 07:47 UTC. Used for: sections 2 and 4: the Wi-Fi radio and its power settings.
 - Pioneer Corporation. (2017f, August 3). *Main unit, FCC ID AJDK102* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK102  
-  Read 2026-11-25 03:34 UTC.
+  Read 2026-11-25 03:34 UTC. Used for: the filing's date, 3 August 2017, and the bands fccid.io lists for AJDK102.
 - Pioneer Corporation. (2017g, August 7). *Internal photos, FCC ID AJDK101* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK101/Internal-Photos/Internal-photos-3278838  
   Read 2026-11-25 03:43 UTC. Used for: the internal photos for AJDK101: page 2, and, at 2026-11-25 07:52 UTC, the processor's lid in the close-up's own image file.
 - Pioneer Corporation. (2017h, September 18). *03 FCC Test Report_DSS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DSS-3567505  
@@ -395,7 +395,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 - Pioneer Corporation. (2017i, September 18). *03 FCC Test Report_DTS, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Test-Report/03-FCC-Test-Report-DTS-3567538  
   Read 2026-11-25 07:47 UTC. Used for: whether it names the radio module.
 - Pioneer Corporation. (2017j, September 18). *Main unit, FCC ID AJDK104* [Equipment authorization filing]. Federal Communications Commission. https://fccid.io/AJDK104  
-  Read 2026-11-25 03:40 UTC.
+  Read 2026-11-25 03:40 UTC. Used for: the filing's date, 18 September 2017, in the FCC ID table.
 - Pioneer Corporation. (2018a, January 31). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK102* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK102/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3495380  
   Read 2026-11-25 03:43 UTC. Used for: the internal photos for AJDK102: page 2, and, at 2026-11-25 07:52 UTC, the processor's lid and memory chips in the close-up's own image file.
 - Pioneer Corporation. (2018b, March 18). *04 (Short-Term Confidential) Internal Photo, FCC ID AJDK104* [Equipment authorization filing exhibit]. Federal Communications Commission. https://fccid.io/AJDK104/Internal-Photos/04-Short-Term-Confidential-Internal-Photo-3567534  
@@ -412,7 +412,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 ## Trademark records
 
 - United States Patent and Trademark Office. (n.d.). *Trademark Status and Document Retrieval* [Database]. Retrieved November 25, 2026, from https://tsdr.uspto.gov/  
-  Read 2026-11-25 between 19:42 and 20:25 UTC, one status page per record. The table gives each time and links each page. Each record was found by a web search for the mark and its owner, or in one case from the TMview list, then read on the register itself. The register wasn't searched by name, so other records for the same word, live or dead, may exist. Owners are as the register prints them, and addresses and representatives are left out.
+  Read 2026-11-25 between 19:42 and 20:25 UTC, one status page per record. The table gives each time and links each page. Each record was found by a web search for the mark and its owner, or in one case from the TMview list, then read on the register itself. The register wasn't searched by name, so other records for the same word, live or dead, may exist. Owners are as the register prints them, and addresses and representatives are left out. Used for: the US owner and status of the marks the trademark list names.
 
 | Mark | Record | Owner as printed | Status | Read (UTC) | Notes |
 |---|---|---|---|---|---|
@@ -446,7 +446,7 @@ Read on fccid.io, which mirrors the FCC's records. For each one: the listing pag
 | [Shield design] | [Reg. 5461890](https://tsdr.uspto.gov/statusview/rn5461890) | Toyota Tsusho Corporation | Live, registered 8 May 2018 | 19:44 | A red and gray shield with no words. The words "Toyota Tsusho" are covered by the TMview search below. |
 
 - European Union Intellectual Property Office. (n.d.). *TMview* [Database]. Retrieved November 25, 2026, from https://www.tmdn.org/tmview/  
-  Read on 2026-11-25 by the repo's owner in a browser, one search per line below. The site loads only by script, so each result list was read from the owner's copy, and each time is when that copy was handed over. Only the result lists were read, not each office's own record, apart from the one US row noted in the table above.
+  Read on 2026-11-25 by the repo's owner in a browser, one search per line below. The site loads only by script, so each result list was read from the owner's copy, and each time is when that copy was handed over. Only the result lists were read, not each office's own record, apart from the one US row noted in the table above. Used for: the Entune, R-Car, Toyota Kirloskar Motor and Toyota Tsusho search results the trademark list reports.
   - "ENTUNE", 20:36 UTC. Three of the rows for the word alone are Toyota's: registered in Australia (1423654, applied 10 May 2011, classes 9, 12 and 42) to "Toyota Motor Corporation Australia Limited"; ended in the US (85136328, applied 23 September 2010), which is the cancelled record in the table above; and expired in New Zealand (967712, applied 25 October 2012) under "TOYOTA JIDOSHA KABUSHIKI KAISHA (also trading as TOYOTA MOTOR CORPORATION)". The other rows for the word alone belong to other owners, among them registrations at the EU office, WIPO and Benelux to "Itility B.V.", and one each in China and Japan to two more companies. The copy held 30 rows, 16 of them for the word alone and the rest for longer or similar words. It may be one page of a longer list.
   - "R-CAR", 20:39 UTC. Renesas's rows: registered at the EU office (009554858, applied 26 November 2010, classes 7, 9, 16, 37, 40, 41 and 42) and in the UK (UK00909554858) to "Renesas Electronics Corporation"; in India (2046941, applied 29 October 2010) to "RENESAS ELECTRONICS CORPORATION"; and in China as seven registrations applied for on 12 October 2010 (8732269 to 8732273, 8732285 and 8732286), one class each. Two more are ended: the US one (85202967), which is the cancelled record in the table above, and one in the Republic of Korea. Other owners hold R-CAR too, among them a live US registration in class 6 to "Azenco US". The copy held 30 rows, which may be one page of a longer list, and none was from Japan.
   - "TOYOTA KIRLOSKAR MOTOR", 20:16 UTC. Three Indian registrations of the words TOYOTA KIRLOSKAR MOTOR, each applied for on 23 December 1999, shown as registered and due to expire on 23 December 2029, with the applicant printed as "TOYOTA KIRLOSKAR MOTOR PRIVATE LIMITED": 893588 in class 12, for vehicles, 893592 in class 16 and 893606 in class 34. The copy held these three rows, and whether the search returned more wasn't seen. India's own register wasn't read.
@@ -477,3 +477,4 @@ Listings for used head units and for the chips on the boards. The photos aren't 
 - The owner's word that this car was sold in the United States, given 2026-11-25 22:49 UTC.
 - The owner's word that the head unit is the one the car was built with, given 2026-11-25 22:51 UTC.
 - The navigation unit's update file from the owner portal, `17TMT2NA-DA02_0055.kwi`, read without running it from 2026-11-25 06:18 UTC. The file isn't in this repo.
+- The Premium Audio update file `17TDT2NA-EA02_1101.kwi` (294,609,490 bytes, SHA-256 `abe9dba8df1e1f93285a18f92dad42b80dbe661998b6554f14a2aeb4e62ee282`), read without running it from 2026-12-01 20:40 UTC. Where it was downloaded from wasn't recorded. The file isn't in this repo.

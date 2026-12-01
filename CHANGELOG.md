@@ -10,6 +10,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 - `docs/identify.md`: what to do when your Model ID isn't in the tables. `docs/glossary.md`: KIWI, the XOR scramble and the Yocto Project.
 - Every page now ends with a "How each part is known" table in the four grades, as `docs/identify.md` did: `docs/software.md`, `docs/software-information.md`, `docs/chips.md`, `docs/rights.md`, `docs/updates.md` and `docs/related.md`.
 - `docs/updates.md`: the seventh extra update file, `17TDT2NA-EA02`, the 2020 Corolla's Premium Audio file, read and measured. Its kernel size matches the Audio file's.
+- `docs/sources.md`: "Used for" on the twenty references that lacked it, and an entry for the `EA02` file. The bulletins keep their own "Covers" line.
 
 ### Changed
 
