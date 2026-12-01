@@ -63,7 +63,7 @@ It's notes, not tools. There's no firmware or Toyota code in here.
 | [`docs/chips.md`](docs/chips.md) | The Renesas and NXP chips, which of their manuals are open, and what the open ones say, with two diagrams |
 | [`docs/related.md`](docs/related.md) | Other projects: Toyota, other brands, and wireless CarPlay dongles |
 | [`docs/rights.md`](docs/rights.md) | What the open source licences, Toyota's own licence and the US law on digital locks each say you can and can't do |
-| [`docs/diagrams.md`](docs/diagrams.md) | Six diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, a map of the research, and where an owner starts |
+| [`docs/diagrams.md`](docs/diagrams.md) | Five diagrams of what's known so far: inside the unit, the update path, two update files, a timeline, and a map of the research |
 | [`docs/glossary.md`](docs/glossary.md) | The terms the notes lean on, in plain words, each linked to the page that explains it |
 | [`docs/sources.md`](docs/sources.md) | Every bulletin and page used, as an APA 7 reference list, and the four grades for how sure a claim is |
 | [`DISCLAIMER.md`](DISCLAIMER.md) | Not affiliated, not legal advice, your car your risk, and what's in here and what isn't |
