@@ -8,6 +8,7 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 - `CITATION.cff`, so GitHub shows a "Cite this repository" button with an APA and a BibTeX entry for the notes.
 - `docs/social-preview.png`, the card GitHub shows when the repo is linked: ENTUNE 3 / HEADUNITS in block letters, made with the owner's wordmark tool.
+- `docs/wordmark.png`, the same lettering at the top of the README, in greys that stay readable on GitHub's light and dark themes.
 - A sixth picture on the diagrams page, "Where an owner starts": where each of the six owner steps leads, with the glossary on it. The research map can't hold the two owner pages, so its snapshot note now points here.
 - `docs/identify.md`: what to do when your Model ID isn't in the tables. `docs/glossary.md`: KIWI, the XOR scramble and the Yocto Project.
 - The pages on the units now end with a "How each part is known" table in the four grades, as `docs/identify.md` did: `docs/software.md`, `docs/software-information.md`, `docs/chips.md`, `docs/rights.md`, `docs/updates.md` and `docs/related.md`.

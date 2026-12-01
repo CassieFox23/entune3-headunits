@@ -1,4 +1,4 @@
-# entune3-headunits
+<p align="center"><img src="docs/wordmark.png" alt="entune3-headunits" width="600"></p>
 
 Notes on **Toyota's Entune 3.0** head units in US cars from about 2018 to 2022: how to tell which one you have, how it gets updated, what runs inside, and what the licences and the law let an owner do with it. It started with one question about a 2020 Corolla.
 
