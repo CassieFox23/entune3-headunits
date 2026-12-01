@@ -218,6 +218,8 @@ Probably Dione. Two things point there, and neither is proof:
 - **The kernel's size.** An update file's header gives a number for each part that looks like its size ([updates](updates.md#the-header-byte-by-byte)). For `KERNEL` it's 3,658,546 in the Corolla's Audio file and 3,658,242 in the 2018 Camry's Audio file. The kernel image Pioneer built for Dione, device tree included, is 3,658,034 bytes: 512 and 208 bytes less. The other three boards' images are about 21,000, 35,000 and 141,000 bytes away.
 - **Wi-Fi.** The Corolla unit's own list names `dhd`, Broadcom's wireless driver ([software-information](software-information.md)). Titan's kernel is built without it. That only rules Titan out if the list is this unit's own. The source page it points to serves all four boards, so the list may be one notice they share.
 
+The 2020 Corolla's Premium Audio file, `17TDT2NA-EA02`, which goes with a navigation box, gives the same `KERNEL` number as the Audio file, 3,658,546 ([updates](updates.md#one-more-17t-audio-file)). That's still nearest Dione's, not Mimas's or Rhea's, the two boards whose USB network drivers would fit a navigation box. So either the Premium Audio unit runs a Dione kernel too, or the size test can't tell the boards apart as well as it seems. Which one isn't known; this is worked out, not checked.
+
 Why it isn't proof: the kernels in those update files are later builds than the one in this release, and a size can match by chance. A boot log or a chip marking on the car's own unit would settle it.
 
 There's a third pointer. Used units with the same part number are labelled `AJDK102`, and the processor in that FCC filing's board photos has a lid reading `7794`, which matches the E2's R8A7794 on four digits ([identify](identify.md#what-the-board-photos-show)). Of the four boards here, only Dione uses an E2. That's the lab's unit, not the car's.
@@ -296,7 +298,7 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | That Entune 3.0 is AGL-based and earlier Entune ran QNX | Secondhand | Wikipedia's Entune page |
 | AGL's licences (`meta-agl`, three apps, 209 projects) | Read in a document | AGL's own `LICENSE` files and Gerrit's list; three apps are a sample, not a survey |
 | What those licences mean for a head unit | Worked out | the licence files above; the page gives no further source for the step from them to the head unit |
-| The Android Camry unit | Secondhand | one developer's notes on the DiPlay-Pioneer repo; nothing in them was checked here |
+| The Android Camry unit | Read in a document | one developer's notes on the DiPlay-Pioneer repo, about the unit it was tested on; nothing in them was checked here |
 | What Keen Lab found in the Lexus NX300 | Read in a document | Keen Lab's write-up of its own teardown; it's a relative, not the Corolla |
 | Toyota's reply to Keen Lab | Read in a document | Toyota's own statement |
 | Which Camry and Sienna units had the Bluetooth flaw | Secondhand | a Japanese advisory relaying the affected models; Toyota's own list wasn't read |

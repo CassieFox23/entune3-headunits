@@ -186,4 +186,4 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | Dione's console pins `GP3_30` and `GP3_31` | Worked out | the register values in Pioneer's U-Boot file, decoded with Pioneer's kernel tables and checked against the E2 manual |
 | That no schematic was found | Worked out | the dead eLinux links and the archive's 404 pages |
 | The i.MX 6 datasheet entries | Read in a document | NXP's two automotive datasheets, in the parts listed under "What was read" |
-| That DiPlay-Pioneer's chip may be a 6Quad | Worked out | the notes' "DualLite" and "4× Cortex-A9" set against the datasheets; the notes themselves are secondhand |
+| That DiPlay-Pioneer's chip may be a 6Quad | Worked out | the notes' "DualLite" and "4× Cortex-A9" set against the datasheets; the notes are one developer's own, not checked here |

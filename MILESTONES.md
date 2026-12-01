@@ -26,7 +26,7 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 - **Pioneer's source release, read.** Four boards on Renesas R-Car Gen2 chips, kernel 3.10, a Yocto Project build and no AGL layer. That doesn't rule out AGL code elsewhere in the shipped system. The apps half is libraries, and names no `.kwi` ([software](docs/software.md#pioneers-source-release)).
 - **A probable board for the Corolla's Audio unit.** Probably Pioneer's Dione, going by the kernel's size in its update file and by `7794` on the processor in the FCC photos for `AJDK102`, the label on two used units with the car's part number. Those are other units, not the car's, and none of it is proof ([software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - **The chips and which manuals are open.** Which of the Renesas and NXP manuals are open, and what the open ones say ([chips](docs/chips.md#whats-open-and-what-isnt)).
-- **A second tier's update file.** The 2020 Corolla's Premium Audio file gives the same kernel size as its Audio file, so both point to Dione ([updates](docs/updates.md#one-more-17t-audio-file)).
+- **A second tier's update file.** The 2020 Corolla's Premium Audio file gives the same kernel size as its Audio file. Whether that means the same board or a test too blunt to tell isn't known ([updates](docs/updates.md#one-more-17t-audio-file), [software](docs/software.md#which-board-is-the-corollas-audio-unit)).
 - **What others have done.** A security lab's teardown of a related Lexus unit, and other projects on Toyota firmware, Pioneer's aftermarket units and other brands' head units ([software](docs/software.md#inside-a-related-unit), [related](docs/related.md)).
 
 ## Next
