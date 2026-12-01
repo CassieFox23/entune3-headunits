@@ -15,7 +15,7 @@ Checkpoints in the research and in the notes: the ones reached, and the ones nex
 - **Toyota's end of life.** A search found no official end-of-life notice for the head unit itself. What Toyota retired is the online services ([updates](docs/updates.md#toyotas-sunset-notices)).
 - **Every source in one list.** An APA 7 reference list, each entry with the UTC time it was read ([sources](docs/sources.md)).
 - **Units seen on real cars, side by side.** A table of units read off real cars' own screens, and one row per unit lining up every identifier ([seen on real cars](docs/identify.md#seen-on-real-cars), [side by side](docs/identify.md#every-identifier-side-by-side)).
-- **How sure each claim is.** Four grades, defined once, and a table at the end of every subject page that grades its parts ([sources](docs/sources.md)).
+- **How sure each claim is.** Four grades, defined once, and a table at the end of each page on the units that grades its parts ([sources](docs/sources.md)).
 - **A way in for owners.** Six steps to check your own unit, done parked, a glossary, and what to do when your Model ID isn't in the tables ([check your own unit](docs/check-your-unit.md), [glossary](docs/glossary.md), [identify](docs/identify.md#if-your-model-id-isnt-here)).
 - **What was looked for and not found.** The searches that came up empty, so nobody repeats them blind ([README](README.md#looked-for-not-found)).
 
