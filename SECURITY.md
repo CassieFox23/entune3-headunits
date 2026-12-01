@@ -1,6 +1,6 @@
 # Security
 
-There's no code, firmware or key here, so the repo itself holds nothing to exploit. Some pages do describe how these units boot and store their software, all of it from Pioneer's public source release and other published work. Two kinds of problem still matter.
+There's no code, firmware or key here, so the repo itself holds nothing to exploit. Some pages do describe how these units boot and store their software, drawn from Pioneer's public source release and other published work. Two kinds of problem still matter.
 
 ## Something personal in the repo
 
