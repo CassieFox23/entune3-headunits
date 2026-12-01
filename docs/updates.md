@@ -268,6 +268,29 @@ The header has a different layout from the `17T` and `19T` files: 848 bytes for 
 
 The payloads begin with the same four bytes in all three files. Their entropy is about 7.44 over the first megabyte, against 8.000 for the Audio files, about 1% of the 16-byte blocks repeat, and the shift tests dip only slightly at 32 and 64 (7.96 and 7.97, against 7.99), nothing like the navigation files. So they aren't built like the `17T` and `19T` files. Whether they're encrypted, compressed or neither wasn't tested.
 
+## Checked again with REA
+
+On 1 Dec 2026 the nine update files above were run through [REA](sources.md#other-pages) 6.10.1, a reverse-engineering toolkit made for AI agents, from its command line. The copies sat in an empty scratch folder, and nothing in them was run. It's the first time REA was used on these notes. The earlier reads were done with `xxd`, binwalk, unblob and short Python scripts. Three of its commands were used:
+
+- `inspect-artifact` turned all nine down as an "unsupported binary format". REA has no reader for `.kwi` files.
+- `inspect-byte-entropy` measured each whole file in 64 KiB blocks.
+- `inspect-firmware-regions` hands the file to binwalk 3.1.0 ([ReFirmLabs, 2024](sources.md#other-pages)). It takes files up to 128 MiB, so the six bigger files went through in 128 MiB pieces.
+
+The table counts the full 64 KiB blocks after the first one, which holds the header.
+
+| Files | Blocks under 7.99 bits per byte | Lowest block | binwalk candidates |
+|---|---|---|---|
+| Audio: `EA12`, `EA02`, `EAP8`, `EAP7` | none | 7.9959 | 297 to 354 per file |
+| Navigation: `DA02`, `DA50` | 42% and 38% | 4.7264 | 440 and 486 |
+| Older: the three `CA01` files | 57% to 87% | 0 | 23 to 103 per file |
+
+- The Audio files measure random-looking all the way through, as [the Corolla's own file](#the-corollas-own-file) did by hand. For `EA02`, `EAP8` and `EAP7` that now covers the whole file. Before, only the first megabyte of each was measured.
+- About two in five of the navigation files' blocks dip below 7.99, and none goes under 4.7264. A 32-byte key over zero bytes gives at most 32 different byte values, which is 5 bits per byte, so that floor fits [the XOR scramble](#its-payload-is-a-repeating-key-xor). The block map shows the dips but not the 32-byte period. That took the shift test above.
+- The older files are the least random of the three groups, as their first megabyte was ([above](#three-older-denso-ten-pattern-files)).
+- binwalk returned 2,397 candidates across the nine files, mostly zlib, GPG and Motorola S-record signatures. REA runs binwalk with `--search-all`, which tries every signature at every offset. Without that option, binwalk found none in the first 128 MiB of the Corolla file, where REA's run found 179. In the Audio files every candidate sits in blocks measuring 7.9959 or more. S-record files are text, which can't be that random, so the S-record candidates there aren't real. The rest look like chance matches too, but they weren't checked one by one.
+
+Not run: REA's `extract-firmware`, because it needs unblob, and unblob isn't installed on the machine that did this. No REA decompiler was used. The Camry's `EA00` file wasn't on hand, so its voice data wasn't checked again.
+
 ## Toyota's sunset notices
 
 A search on 25 Nov 2026 found no official end-of-life notice for the head unit itself. What Toyota has retired is the online services ([sources](sources.md#toyota-pages)):
@@ -299,6 +322,8 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | What the numbers in the header mean (header length, section end, sizes) | Worked out | lining up the fields across files; the page marks several as "purpose not established" |
 | That the 256 unexplained bytes may be an RSA signature | Worked out | their size alone, and the Pioneer aftermarket format in [related](related.md); the page says it is unproven |
 | That the payloads look encrypted | Worked out | entropy, chi-square, repeated-block and shift measurements the notes ran on the files; the page says they can't prove it |
+| What REA reported on the nine files: the format check, the block entropy and binwalk's candidates | Worked out | REA 6.10.1's own reports, run on 1 Dec 2026 without running anything in the files |
+| That the binwalk candidates in the Audio files are chance matches | Worked out | they appear only with `--search-all`, and they sit in blocks measuring 7.9959 or more; they weren't checked one by one |
 | That the part sizes are unpacked sizes, and how a loader would use them | Worked out | adding the sizes up; the loader steps are the usual pattern, not read from the unit |
 | That `SNAPSHOT` is a quick-boot image | Worked out | Keen Security Lab's teardown of a different unit and Pioneer's source release; the page calls it likely, not checked |
 | That the Camry-named file may not be the Corolla's | Worked out | its Model ID against the bulletins; why the portal gave it isn't known |
