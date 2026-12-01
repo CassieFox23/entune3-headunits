@@ -8,6 +8,9 @@ Format after [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). These are
 
 - `docs/diagrams.md`: the explorable HTML files keep their dark colours when set to light as well. The page had said only dark mode carried them.
 - After two outside reads of the public repo: the README's voice-data line says only some update files carry voice data; the tier rule names the `19` exception in the README, the glossary and the milestones; "nobody has opened one up" now says rooted or dumped, as `docs/related.md` does; the years run to 2022, as the T-SB-0043-21 table does.
+- `docs/updates.md`: the Camry section's reading of its two header numbers agrees with what the Corolla section settled, and "What the encryption protects" says Keen's Lexus unit has a different chip from the Corolla's probable one, so its missing secure boot isn't assumed here.
+- What's printed from the update files is listed as it really is, in the README, `DISCLAIMER.md` and `docs/rights.md`. `docs/rights.md` and `ROADMAP.md` say the navigation file's scramble is described without its value, as `DISCLAIMER.md` already did.
+- `docs/rights.md`: the licence count says 47 of the 51 entries had a version read, and the rule's history lists every change in its source note, read from the 2025 printed edition (new entry in `docs/sources.md`).
 - `docs/identify.md`: three links that skipped the reference list now cite it. `SECURITY.md` says what the pages do describe. The Q&A form gets a title like the other two.
 
 ## 2026-11-25

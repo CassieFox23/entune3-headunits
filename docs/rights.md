@@ -20,7 +20,7 @@ These are notes, not legal advice. Nobody with legal training has checked them. 
 
 ## The open source licences
 
-**What they cover.** The unit's own Software Information screen lists its open source parts with a licence beside each one: 51 were read off it, under the GPL version 2, the LGPL version 2.0 or 2.1, or one of those "or later" ([software-information](software-information.md)). None of the 51 is listed under version 3 of either licence. The licences cover those parts and nothing else on the unit.
+**What they cover.** The unit's own Software Information screen lists its open source parts with a licence beside each one: 51 entries were read off it ([software-information](software-information.md)). For 47 a version was read: the GPL version 2 (17), the LGPL version 2.1 (26) or the LGPL version 2.0 (4), a few of them "or later" and some marked unsure. Two show only "LGPL", with no version read, and two show no licence read. None of the 47 is under version 3 of either licence; the other four can't be said. The licences cover those parts and nothing else on the unit.
 
 **The GPL, version 2** ([text](https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt)):
 
@@ -89,7 +89,7 @@ What to know about them:
 - **They aren't a shield against other laws.** Both vehicle entries end: "Eligibility for this exemption is not a safe harbor from, or defense to, liability under other applicable laws". The security research entry says the same and names the Computer Fraud and Abuse Act.
 - **Each has a purpose built in.** Repair, diagnosis or "lawful modification of a vehicle or vessel function". Getting at "operational data". Good-faith security research. Whether reading a head unit's software out of curiosity fits any of them isn't something this page can say.
 - **Head units aren't singled out.** Some news write-ups say the vehicle exemption leaves out entertainment systems. The word "entertainment" isn't in the section as it stands. In the [2024 rule](https://www.federalregister.gov/documents/2024/10/28/2024-24563/exemption-to-prohibition-on-circumvention-of-copyright-protection-systems-for-access-control) that set it, the word turns up once, in the name of a trade group that opposed a different exemption. What it does leave out is "programs accessed through a separate subscription service". What earlier versions of the section said wasn't checked.
-- **They can change.** The section's history shows new versions in 2015, 2018, 2021 and 2024. In 2024 the repair and security research entries were renewed with nobody opposing.
+- **They can change.** The section's source note lists changes on 27 Oct 2000 (the first rule), 31 Oct 2003, 27 Nov 2006, 27 Oct 2009, 27 Jul 2010, 6 Aug 2010, 26 Oct 2012, 25 Aug 2014, 28 Oct 2015, 26 Oct 2018, 28 Oct 2021 and 28 Oct 2024 ([sources](sources.md#other-pages)). That list is from the 2025 printed edition; eCFR's current page wasn't compared. In 2024 the repair and security research entries were renewed with nobody opposing.
 
 **Written into the law itself.** Section 1201(f) lets someone who "has lawfully obtained the right to use a copy of a computer program" get past a lock on part of it "for the sole purpose of identifying and analyzing those elements of the program that are necessary to achieve interoperability of an independently created computer program with other programs". Section 1201(j) covers security testing done "with the authorization of the owner or operator" of the computer.
 
@@ -114,8 +114,8 @@ None of those is settled here.
 
 ## What this repo holds
 
-- Notes, with a source on every claim. No firmware, no keys, and no tool for getting past a lock.
-- From the update files read here: names, version strings, release notes, sizes, and measurements of the parts that can't be read. The navigation file's scrambling was undone to test it ([updates](updates.md#its-payload-is-a-repeating-key-xor)); the value that undoes it isn't printed, and nothing from under it is quoted.
+- Notes, with a source on every claim. No firmware, no keys and no tool for getting past a lock. The one scramble that was undone is described in [updates](updates.md#its-payload-is-a-repeating-key-xor), without its value.
+- From the update files read here: the readable header fields (Model IDs, versions, part names, sizes, release notes, offsets and the raw bytes of a few header numbers), the first two bytes of one payload and the magic words of two containers, a few file and voice names and one certificate's subject from the readable voice data, each file's SHA-256 hash, and measurements of the parts that can't be read. The navigation file's scrambling was undone to test it ([updates](updates.md#its-payload-is-a-repeating-key-xor)); the value that undoes it isn't printed, and nothing from under it is quoted.
 - From Pioneer's source release: notes on source Pioneer itself published, under the GPL, the LGPL and a few BSD-licensed files.
 - Links to other people's projects ([related](related.md)). Some of those are tools for other head units, and the page says what each one does. None is copied in here.
 

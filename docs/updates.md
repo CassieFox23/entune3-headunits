@@ -121,7 +121,7 @@ On 24 Nov 2026 the owner portal offered a 2020 Corolla with a `17TDT0NA-EA12` un
 
 A U-Boot bootloader, a kernel, a ramdisk and a system image is the usual layout for embedded Linux. Android devices use the same pieces, so this doesn't settle [AGL or Android](software.md). `SNAPSHOT` is most likely a quick-boot image: Keen Security Lab found "a snapshot image of Linux system that is used to enable quick boot" beside the kernel and ramdisk on a 2017 Lexus unit ([software](software.md#inside-a-related-unit)). That's a different unit, so it's a likely match, not a checked one. Pioneer's own source release says what kind of thing it is: its `snapshot-module` is quick-boot code from Ubiquitous Corp., with a tool that keeps snapshot images in numbered banks ([software](software.md#quick-boot-what-snapshot-is)). What `PMCSVP` is isn't known.
 
-**Section one: the system parts, unreadable.** Two numbers near the top of the header add up to the end of this section. The second, `0x105bbad0`, looks like the payload's length, and the first, `0x105bbdd4`, is that plus `0x304`, so the payload seems to start at byte `0x304`. That leaves 256 bytes between the end of the readable header (`0x204`) and `0x304`. That's the size of an RSA-2048 signature, but nothing here proves it is one.
+**Section one: the system parts, unreadable.** Two numbers in the header fix where this section ends: `0x105bbdd4` is its end, and `0x105bbad0` looks like the payload's length. They differ by `0x304` (772), so the payload seems to start at byte `0x304`, and that is the header's length. (The first reading of this page took these two for the two numbers at the very top of the header. [The Corolla's file](#the-corollas-own-file) corrects that: the top two are the header's length and the section's end, so `0x105bbad0` sits elsewhere in the header. Where the Camry header holds each of these numbers wasn't re-checked.) That leaves 256 bytes between the end of the readable header (`0x204`) and `0x304`. That's the size of an RSA-2048 signature, but nothing here proves it is one.
 
 From `0x204` to `0x105bbdd4` (about 262 MiB) the bytes look random all the way through:
 
@@ -165,9 +165,9 @@ Those two checks were run on 24 Nov 2026 with a short Python script, reading a c
 
 ### What the encryption protects
 
-The lock is on the *update file*, not on the running system.
+The lock is on the *update file*. Whether it is also on the running system hasn't been checked on this unit.
 
-Keen Security Lab's teardown of a same-era R-Car unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). So the encryption here guards the copy Toyota hands out, not the software once it's installed. The realistic way to read a unit's actual software is a hardware dump of its own eMMC or NOR flash, not decrypting a `.kwi`. Keen desoldered the SPI-NOR and read it with `flashrom`.
+Keen Security Lab's teardown of a 2017 Lexus unit found it has no secure boot, and that the system on its eMMC is plain ext4 filesystems ([software](software.md#inside-a-related-unit)). That unit's chip is not the Corolla's probable one. Keen's has two Cortex-A15 cores. The Corolla's Audio unit is probably the Dione board, an R8A7794 with two Cortex-A7 cores ([software](software.md#which-board-is-the-corollas-audio-unit)). Whether the Corolla's unit also has no secure boot hasn't been checked. If it is like Keen's, the encryption guards the copy Toyota hands out, not the software once it's installed, and a hardware dump of the unit's own eMMC or NOR flash would be the way to read it, not decrypting a `.kwi`. Keen desoldered the SPI-NOR and read it with `flashrom`.
 
 One Toyota firmware's obfuscation has been broken in public, but it was a different, weaker thing: a reversible scramble on an ECU calibration file, breakable because equal input blocks gave equal output blocks ([related](related.md#other-toyota-firmware-reverse-engineered)). This file's payload shows none of that (no repeated 16-byte blocks in 287 MB), so that method doesn't apply, and no public tool decrypts a head-unit `.kwi`.
 

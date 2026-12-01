@@ -107,7 +107,7 @@ I'm not affiliated with Toyota at all. Nobody there asked for this, helped with 
 
 Toyota is a trademark of Toyota Motor Corporation, and Entune is the name Toyota gave these systems. The names are only here because that's what this is about. [LEGAL.md](LEGAL.md#trademarks) lists the trademarks the notes name.
 
-There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From the update files read here, only part names, version strings, release notes and a few file names are quoted. No update file is in here. From one unit's Software Information screen, what's listed is the names, versions and licences of its open source parts.
+There's no Toyota firmware or code in this repo. What's quoted from the bulletins is file names, menu paths and short warnings, each linked back to the bulletin on NHTSA's site. From the update files read here, [updates](docs/updates.md) prints their readable header fields, a few file and voice names, one certificate's subject, each file's hash and measurements of the parts that can't be read, and none of the unreadable or scrambled contents. No update file is in here. From one unit's Software Information screen, what's listed is the names, versions and licences of its open source parts.
 
 ## Help
 

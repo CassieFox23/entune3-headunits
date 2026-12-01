@@ -21,6 +21,6 @@ The questions the notes can't answer yet are in the README's [open questions](RE
 ## Not coming
 
 - Toyota firmware, update files or code, in here or linked from here.
-- A tool that gets past the lock on the Audio unit's update file, or instructions for one ([rights](docs/rights.md)).
+- A tool or key that gets past the lock on the Audio unit's update file, or instructions for one. Nothing here gets past that lock. The navigation file's scramble is described in [updates](docs/updates.md#its-payload-is-a-repeating-key-xor) without its value ([rights](docs/rights.md)).
 - Copies of the chip makers' manuals. The references link to them.
 - Anything that needs a VIN.
