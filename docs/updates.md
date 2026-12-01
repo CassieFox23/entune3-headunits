@@ -287,9 +287,11 @@ The table counts the full 64 KiB blocks after the first one, which holds the hea
 - The Audio files measure random-looking all the way through, as [the Corolla's own file](#the-corollas-own-file) did by hand. For `EA02`, `EAP8` and `EAP7` that now covers the whole file. Before, only the first megabyte of each was measured.
 - About two in five of the navigation files' blocks dip below 7.99, and none goes under 4.7264. A 32-byte key over zero bytes gives at most 32 different byte values, which is 5 bits per byte, so that floor fits [the XOR scramble](#its-payload-is-a-repeating-key-xor). The block map shows the dips but not the 32-byte period. That took the shift test above.
 - The older files are the least random of the three groups, as their first megabyte was ([above](#three-older-denso-ten-pattern-files)).
-- binwalk returned 2,397 candidates across the nine files, mostly zlib, GPG and Motorola S-record signatures. REA runs binwalk with `--search-all`, which tries every signature at every offset. Without that option, binwalk found none in the first 128 MiB of the Corolla file, where REA's run found 179. In the Audio files every candidate sits in blocks measuring 7.9959 or more. S-record files are text, which can't be that random, so the S-record candidates there aren't real. The rest look like chance matches too, but they weren't checked one by one.
+- binwalk returned 2,397 candidates across the nine files, mostly zlib, GPG and Motorola S-record signatures. REA runs binwalk with `--search-all`, which tries every signature at every offset. Run without that option on the same 128 MiB pieces, binwalk found none in the Audio and navigation files, where REA's run found 2,222.
+- In the older files, binwalk without `--search-all` found 12 of REA's 175: ten CRC-32 tables and two copyright strings.
+- In the Audio files every candidate sits in blocks measuring 7.9959 or more. S-record files are text, which can't be that random, so the S-record candidates there aren't real. The rest of the 2,385 that need `--search-all` look like chance matches too, but they weren't checked one by one.
 
-Not run: REA's `extract-firmware`, because it needs unblob, and unblob isn't installed on the machine that did this. No REA decompiler was used. The Camry's `EA00` file wasn't on hand, so its voice data wasn't checked again.
+Not run: REA's `extract-firmware`, because REA needs unblob installed on the machine, and it isn't on the one that did this. The earlier unblob run used a container image. No REA decompiler was used. The Camry's `EA00` file wasn't on hand, so its voice data wasn't checked again.
 
 ## Toyota's sunset notices
 
@@ -323,7 +325,7 @@ The grades are the four that [sources](sources.md) defines. A part that mixes tw
 | That the 256 unexplained bytes may be an RSA signature | Worked out | their size alone, and the Pioneer aftermarket format in [related](related.md); the page says it is unproven |
 | That the payloads look encrypted | Worked out | entropy, chi-square, repeated-block and shift measurements the notes ran on the files; the page says they can't prove it |
 | What REA reported on the nine files: the format check, the block entropy and binwalk's candidates | Worked out | REA 6.10.1's own reports, run on 1 Dec 2026 without running anything in the files |
-| That the binwalk candidates in the Audio files are chance matches | Worked out | they appear only with `--search-all`, and they sit in blocks measuring 7.9959 or more; they weren't checked one by one |
+| That the binwalk candidates that need `--search-all` are chance matches | Worked out | none of them shows up without that option on the same 128 MiB pieces, and in the Audio files they sit in blocks measuring 7.9959 or more; they weren't checked one by one |
 | That the part sizes are unpacked sizes, and how a loader would use them | Worked out | adding the sizes up; the loader steps are the usual pattern, not read from the unit |
 | That `SNAPSHOT` is a quick-boot image | Worked out | Keen Security Lab's teardown of a different unit and Pioneer's source release; the page calls it likely, not checked |
 | That the Camry-named file may not be the Corolla's | Worked out | its Model ID against the bulletins; why the portal gave it isn't known |
